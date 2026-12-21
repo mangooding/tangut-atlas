@@ -13,3 +13,9 @@
 
 - 同词取件据 [tinbreaker 的 tangutdata](https://github.com/tinbreaker/tangutdata/tree/b97b82f2dd10a42776e3ae4e0b739a4e8e262d76) 的词目次序。使用时请保留原数据出处。仓库只列与这项分析有关的编号、关系和统计，不转载整个词表或释义。原文件 tangutdata.json 的 SHA-256 为 `573bd4b7075b0a053e300c18e8f75d04a4b3f997ea5c46c2e6e0e4d422f6aa6d`。
 - 校字所据为 Andrew West 2023 年的 [WG2 N5206](https://www.unicode.org/wg2/docs/n5206-Tangut-glyph-correction.pdf) 和 Andrew West、Viacheslav Zaytsev 2025 年的 [WG2 N5303](https://www.unicode.org/wg2/docs/n5303-additionalTangut.pdf)。另参照 [WG2 N4522](https://www.unicode.org/wg2/docs/n4522.pdf) 与[韵书对照表](https://github.com/nkay0/Tangut-rhyme-dictionaries-data/tree/5feb1ef399041c2749a5c007f4850c6bd53a0c65)。页面字体、字形拆分和写本可能互有出入。四项校记仅在本次再考中使用，原始字形表与第一版的分析没有随之改动。
+
+## 再订稿所据材料
+
+- 《同音》背隐、《文海宝韵》及《圣立义海》等定位沿用上列合编转录的书类和字位。只发布研究所需的定位、取件和统计。双字词序沿用增订稿，`joins.tsv` 与 `changes.tsv` 的数字可按相同版本复检。
+- U+18D1A 对读 Andrew West, [Proposal to Encode 2 Tangut Components and 28 Tangut Ideographs](https://www.unicode.org/wg2/docs/n5217r2-Tangut-components-ideographs.pdf#page=42), JTC1/SC2/WG2 N5217R, 2023-10-02, §4.26, Fig. 37。俄罗斯科学院东方文献研究所藏 Tang. 35/1，叶 31B。聂鸿音的录字据该页转引。试拟 kh- 出自本次构件比较。库内不附影印页。
+- 本版新增手编考按与构件分组。常用汉译为检索方便而简写，待核义与不同训释均须回查原条。公开的材料以及所附许可不延及来源站点的整部字典。

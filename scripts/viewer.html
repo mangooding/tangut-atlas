@@ -155,12 +155,17 @@ const hints6={
  '𘅱':'校后可按 𘄹 与 𗅔 取形，后字读法与所用音表不合。'
 };
 const basis=index(D.basis);
+const U=index(D.third),joins=group(D.joins),chg=group(D.changes),remarks=index(D.judgments),onsets=index(D.onsets),lost=group(D.lost),recur=group(D.recut);
+const family=D.series.flatMap(r=>[...(r[2]+r[6])].map(x=>[x,r]));
+const fam=new Map(family),related7=group(D.smallsets.flatMap(r=>[...r[2]].map(x=>[x,...r]))),ends=group(D.rime_sets.flatMap(r=>[...r[8]].map(x=>[x,...r])));
+Object.assign(gloss,{'𘍜':'蹦','𗬲':'达','𘇈':'怛','𘈷':'子','𗈮':'死','𗙏':'声','𗒮':'恰','𗷈':'底','𗉳':'锄','𗏦':'鞍'});
 const sets=[
  ['考释',[...new Set(['𗅿','𘆾','𘜊','𘜋','𗖯','𗲅',...D.proposals.map(z=>z[0])])]],
  ['对照',['𗾡','𘀈',...[...C.keys()].filter(x=>!'𗾡𘀈'.includes(x))]],
  ['复核',[...R.keys()]],['起点',[...heads]],['全谱',X],
  ['辞例',X.filter(x=>witness(x).length||refs(x).length)],
- ['再考',[...new Set(['𗄅','𗄂','𗄗','𘟟','𗷒',...J.keys()])]],['基础',[...basis.keys()]]
+ ['再考',[...new Set(['𗄅','𗄂','𗄗','𘟟','𗷒',...J.keys()])]],['基础',[...basis.keys()]],
+ ['续考',uniq([...'𘍜𘈶𗴪𗉳𗬲𘇈𗷊𗄇',...U.keys()])],['声母族',[...fam.keys()]]
 ];
 const filters=[
  [['全部候选',x=>1],['仅一对来源',x=>uniq(proposals(x).map(r=>r[3]+r[4])).length===1],['多组来源',x=>uniq(proposals(x).map(r=>r[3]+r[4])).length>1],['反切候选',x=>proposals(x)[0][1]!=='释文取件']],
@@ -170,9 +175,11 @@ const filters=[
  [['全部码位',x=>1],['纳入构形比较',x=>I.get(x)[2]==='纳入'],['待校或未拆',x=>I.get(x)[2]!=='纳入'],['初筛无连线',x=>I.get(x)[4]!=='-1'],['合编无中文内容',x=>I.get(x)[7]!=='合编有中文']],
  [['有例句或底本栏位',x=>1],['合编例句',x=>witness(x).length],['掌中珠底本',x=>refs(x).length]],
  [['全部再考',x=>1],['无可比反切和释文',x=>J.get(x)[1]!=='丙'],['QY 组',x=>J.get(x)[3]==='1'],['QY 音形相合',x=>J.get(x)[3]==='1'&&snd(x).length],['组外音形线索',x=>J.get(x)[3]==='0'&&snd(x).length],['同词取件',x=>lex(x).length],['至少两表有同音参照',x=>J.get(x)[11]+J.get(x)[12]],['韵表未收',x=>un.has(x)],['试拟声母',x=>J.get(x)[13]],['两法仍未拼全',x=>!snd(x).length&&!lex(x).length]],
- [['全部例组',x=>1],...['表音','表意','构件'].map(n=>[n,x=>basis.get(x)[1]===n])]
+ [['全部例组',x=>1],...['表音','表意','构件'].map(n=>[n,x=>basis.get(x)[1]===n])],
+ [['续考全部',x=>1],['疑难组',x=>U.get(x)[1]==='难'],['两字取件',x=>joins(x).length],['疑难组取件',x=>U.get(x)[1]==='难'&&joins(x).length],['仅有构件关系',x=>!joins(x).length&&chg(x).length],['两类皆无',x=>!joins(x).length&&!chg(x).length],['异声同余音',x=>ends(x).some(r=>r[5].includes(x))],['附录三待考',x=>U.get(x)[1]==='难'&&U.get(x).slice(3,6).every(a=>a==='0')&&!joins(x).length&&!chg(x).length],['少见构件',x=>related7(x).some(r=>r[2]>1)]],
+ [['全部六族',x=>1],...D.series.map(r=>[r[1]+'-　'+r[0],x=>fam.get(x)[0]===r[0]]),['试拟声母',x=>fam.get(x)[6].includes(x)]]
 ];
-const help=['同一来源对可以有不止一种取法。','遮住拆字原录，检验回推能否重获原对。','在前几次筛选后留待核查的 409 字。','三法保留的五个起点，供音方向仍须考证。','少数新补字用十六进制码位代示。','列出书名、字位及词字与注音的区别。','检索原考察未拼全的字，音形候选不作传本反切。','按功能选列代表字。点击参看字核查，顺序不代表年代。'];
+const help=['同一来源对可以有不止一种取法。','遮住拆字原录，检验回推能否重获原对。','在前几次筛选后留待核查的 409 字。','三法保留的五个起点，供音方向仍须考证。','少数新补字用十六进制码位代示。','列出书名、字位及词字与注音的区别。','检索原考察未拼全的字，音形候选不作传本反切。','按功能选列代表字。点击参看字核查，顺序不代表年代。','续考 336 字。取件、换件与共用末段各有条件，均不表示确知来源。','按首两件分族。试拟只及声母，末段的读法可另查。'];
 let mode=0,subset=0,at=0,current='𗅿',pool=[],trail=[];
 const size=()=>innerWidth>720?36:innerWidth>380?16:12;
 function nav(){
@@ -221,6 +228,24 @@ function card(x){
   sec('再考　·　增订',b?'<div class="proof6">'+b+'</div>':'');
  }
  const pair6=(r,d)=>'<div class="scheme">'+box(r[d],r[d+2],'jade')+'<span class="op">＋</span>'+box(r[d+1],r[d+3],'red')+'<span class="op">→</span>'+box(x,'<span class="jade">'+r[d+2]+'</span><span class="red">'+r[d+3]+'</span>','')+'</div>';
+ if(U.has(x)){
+  const [,g,z,n,b,h]=U.get(x),r=remarks.get(x);
+  sec('续考　·　'+(g==='难'?'疑难组':'其余组'),'<div class="proof6"><p class="t">'+z+'</p><p class="meta">字书单元 '+n+'　双字词伴 '+b+'　同音参照 '+h+'</p><p>'+(r?esc(r[1]+'　'+r[2]):chg(x).length?'可考察两字的局部对应，取件方向待考。':'现有材料未得两字拼法或指定的换件等关系。')+'</p></div>');
+  sec('续考取件　·　仅供比对',joins(x).map(r=>pair6(r,2)+'<div class="ref">'+esc(r[1]+'　'+r[6]+'　'+r[7])+'</div>').join(''));
+  sec('换件、移位与增省',chg(x).map(([,rel,y,z,p,loc])=>'<p>'+esc(rel)+'　'+button(y)+' <span class="t">'+p+' ／ '+z+'</span>　'+esc(loc)+'</p>').join(''));
+ }
+ if(fam.has(x)){
+  const [h,o,a,n,d,m,e]=fam.get(x),u=onsets.get(x);
+  let html='<p><span class="t">'+h+'</span>　'+o+'-　'+n+' 个有读字，不计调有 '+m+' 种余音。</p><p>'+buttons([...a])+'</p>';
+  if(e)html+='<p>试拟　'+buttons([...e])+'</p>';
+  if(x.codePointAt(0)===0x18d1a)html+='<p>《新集锦合辞》卷末。与 𗒩 的关系待考。<a href="https://www.unicode.org/wg2/docs/n5217r2-Tangut-components-ideographs.pdf#page=42">N5217R 图 37</a></p>';
+  if(u&&u[2])html+='<p>后段 <span class="t">'+u[2]+'</span>　'+esc(u[3]||'未收')+'　限后字声母 '+u[7]+'，余音连同韵调计 '+u[8]+' 种。'+(u[9]?(u[9]==='1'?'含已知读法。':'未含已知读法。'):'')+'</p>';
+  sec('首两件与声母',html);
+  sec('后字备选　·　非原切',lost(x).map(([,y,p,l,a,b])=>'<p>'+button(y)+' '+esc(p+'　'+l)+(a?'　另作 '+button(a)+' 下字 '+esc(b):'')+'</p>').join(''));
+ }
+ sec('实录反切与本次取形',recur(x).map(([,loc,u,v,a,b,c])=>'<p>'+esc(loc)+'　'+button(u)+button(v)+'　'+(c==='1'?'两段合形':a==='1'?'只合首段':b==='1'?'只合后段':'两段均不合')+'</p>').join(''));
+ sec('同末段异声母',ends(x).map(([,h,y,t,r,a,f,g,n,p])=>'<p><span class="t">'+h+'</span>　'+esc(y+'/'+t+'　'+r)+'　'+buttons([...a])+'</p><p class="ref">同末段可比较的全部字　'+buttons([...p])+'</p>').join(''));
+ sec('至多五字共用的构件或连续片段',related7(x).map(([,k,n,ys])=>'<p><span class="t">'+k+'</span>　'+(n==='1'?'仅见本字':buttons([...ys]))+'</p>').join(''));
  sec('音形候选　·　'+snd(x).length,snd(x).length?'<p class="ref">按拟音检索，未据此补写原书反切。'+('乙丙'.includes(snd(x)[0][1])?'组外匹配仅作弱线索。':'')+'</p>'+snd(x).map(r=>pair6(r,2)+'<div class="ref">'+r[7]+'（'+r[11]+'） ＋ '+r[8]+'（'+r[12]+'） → '+r[6]+'　综合韵 '+r[9]+'</div>').join(''):'');
  sec('同词取件　·　'+lex(x).length,lex(x).map(r=>pair6(r,1)+'<div class="ref">词序 '+r[5]+' ／ '+r[6]+'　两段分别见于 '+r[7]+'、'+r[8]+' 字</div>').join(''));
  sec('以本字供音或供件的候选',buttons(cited6(x).map(r=>r[1])));
