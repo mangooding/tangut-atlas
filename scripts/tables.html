@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>研究附表 · 西夏文造字谱</title>
+<style>
+@font-face{font-family:Tang;src:url("assets/NotoSerifTangut.ttf") format("truetype");font-display:swap;unicode-range:U+17000-18DFF}
+*{box-sizing:border-box}body{margin:0;background:#ede8df;color:#203542;font:16px/1.65 Tang,"Songti SC",SimSun,serif}main{max-width:1440px;margin:auto;background:#fffdf6;min-height:100vh}header{background:#193f40;color:#f7efdf;display:flex;gap:20px;align-items:baseline;padding:17px 3%;flex-wrap:wrap}
+h1{font-size:23px;font-weight:500;letter-spacing:2px;margin:0 auto 0 0}a{color:inherit;text-underline-offset:.23em}section{padding:18px 3%}
+.controls,nav{display:flex;gap:12px;align-items:center;flex-wrap:wrap}input,select,button{font:inherit;border:1px solid #c5bba7;background:white;color:inherit;padding:6px 10px;max-width:100%;border-radius:4px}
+input{flex:1;min-width:150px}button{background:#17635c;color:white;cursor:pointer}button:disabled{opacity:.45;cursor:default}nav{font-size:14px;margin:14px 0}#stats{margin-right:auto}#down{color:#834020}small{display:block;margin:14px 0;color:#5d6056}
+#box{overflow:auto;max-height:69vh;border:1px solid #c8c0ae}table{border-collapse:separate;border-spacing:0;min-width:100%;font-size:17px}th,td{padding:9px 13px;text-align:left;border-right:1px solid #ded7ca;border-bottom:1px solid #ded7ca;white-space:nowrap;background:#fffdf8}
+tr:nth-child(even) td{background:#f3efe6}th{color:#245550;background:#e6ebe2;position:sticky;top:0;z-index:2}td:first-child,th:first-child{position:sticky;left:0}td:first-child{z-index:1;color:#195a52;font-weight:500}th:first-child{z-index:3}
+td span{display:block;min-width:18em;max-width:32em;white-space:normal;overflow-wrap:anywhere}td b{font:24px/1.6 Tang,serif}td a{font-size:25px;text-decoration:none}mark{background:#f6de91}#warn{color:#a23826}td i{font:12px sans-serif;color:#9c4235}
+@media(max-width:640px){header{gap:10px}h1{width:100%}header a{font-size:14px}select{width:100%}section{padding:12px 3%}#box{max-height:64vh}td span{min-width:12em}th,td{padding:7px 8px}nav{gap:7px}}
+</style></head>
+<body><main><header><h1>西夏文造字谱　研究附表</h1><a href="index.html">查字谱</a><a href="paper/tangut.pdf">论文</a><a href="https://github.com/mangooding/tangut-atlas/blob/main/data/README.md">附表读法</a></header>
+<section><div class="controls"><select id="name" aria-label="选择附表"></select><input aria-label="筛选" id="q" placeholder="检索西夏字、U+ 码位、读音或汉字"><button id="clear">清除</button></div>
+<nav><span id="stats" aria-live="polite"></span><button id="prev">上一页</button><button id="next">下一页</button><a id="down" download>下载 TSV</a></nav>
+<div id="box" tabindex="0" aria-label="表格，可横向滚动"><table><thead></thead><tbody></tbody></table></div>
+<small id="warn"></small><small>字形由随附的 Noto Serif Tangut 显示。点单字可查考释。字库未收的 32 个码位以 U+ 标记，采录值保留在下载文件中。可左右滑动表格。</small></section></main>
+<script id="data" type="application/json"><!--DATA--></script>
+<script>
+const d=JSON.parse(document.getElementById('data').textContent),$=x=>document.getElementById(x);
+const size=50,names=Object.keys(d),heads=new Set(d.inventory[1].map(r=>r[0]));
+let rows=[],page=0;
+for(const k of names)$('name').add(new Option(d[k][0]+'　'+k+' · '+(d[k][1].length-1),k));
+const cp=x=>'U+'+x.codePointAt(0).toString(16).toUpperCase();
+const missing=/[\u{187F8}-\u{187FF}\u{18D09}-\u{18D20}]/gu;
+const show=x=>x.replace(missing,cp);
+function cell(tr,x,head){
+ const el=document.createElement(head?'th':'td');tr.append(el);
+ if(!head&&heads.has(x)){const a=document.createElement('a');a.href='index.html#'+cp(x);a.textContent=show(x);a.title=cp(x);el.append(a);return}
+ const text=document.createElement(!head&&x.length>27?'span':!head&&/^[\u{17000}-\u{18D20}]+$/u.test(x)?'b':'div');
+ text.textContent=show(x);el.append(text)
+}
+function paint(){
+ const tb=document.querySelector('tbody');tb.replaceChildren();
+ for(const r of rows.slice(page*size,(page+1)*size)){const tr=document.createElement('tr');for(const x of r)cell(tr,x,false);tb.append(tr)}
+ $('stats').textContent=rows.length+' 条　'+(rows.length?page+1:0)+' / '+Math.ceil(rows.length/size)+' 页';
+ $('prev').disabled=!page;$('next').disabled=(page+1)*size>=rows.length;$('box').scrollTop=0;
+}
+function filter(){
+ const x=$('q').value.trim().toLowerCase(),a=/^u\+([0-9a-f]{4,6})$/.exec(x);
+ const q=a&&parseInt(a[1],16)<=0x10ffff?String.fromCodePoint(parseInt(a[1],16)):x;
+ rows=d[$('name').value][1].slice(1).filter(r=>!q||r.some(v=>v.toLowerCase().includes(q)));page=0;paint()
+}
+function use(){
+ const k=$('name').value;
+ const tr=document.createElement('tr');document.querySelector('thead').replaceChildren(tr);
+ d[k][1][0].forEach(x=>cell(tr,x,true));$('down').href='data/'+k+'.tsv';$('q').value='';$('box').scrollLeft=0;filter()
+}
+function jump(){const k=location.hash.slice(1).replace(/\.tsv$/,'');$('name').value=names.includes(k)?k:names[0];use()}
+$('prev').onclick=()=>{page--;paint()};$('next').onclick=()=>{page++;paint()};
+$('q').oninput=filter;$('clear').onclick=()=>{$('q').value='';filter()};
+$('name').onchange=()=>{location.hash=$('name').value};window.addEventListener('hashchange',jump);jump();
+document.fonts.load('24px Tang','𗓭').then(a=>{if(!a.length)throw Error()}).catch(()=>{$('warn').textContent='字库未加载。请完整解压下载包并保留 assets 文件夹，或打开在线版。'})
+</script></body></html>

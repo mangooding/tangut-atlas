@@ -4,10 +4,10 @@
 <title>西夏文造字谱 · 万彬</title>
 <meta name="author" content="万彬">
 <style>
-@font-face{font-family:Tang;src:url("assets/NotoSerifTangut.ttf") format("truetype");font-display:swap}
+@font-face{font-family:Tang;src:url("assets/NotoSerifTangut.ttf") format("truetype");unicode-range:U+17000-18DFF;font-display:swap}
 *{box-sizing:border-box}
 :root{--ink:#213548;--rule:#d7cbb2;--red:#a53627;--pale:#f7f3e8;--muted:#5c635d;--jade:#20665c}
-body{margin:0;background:#e8e2d3;color:var(--ink);font:16px/1.75 "Songti SC",SimSun,"Noto Serif CJK SC",serif,Tang}
+body{margin:0;background:#e8e2d3;color:var(--ink);font:16px/1.75 Tang,"Songti SC",SimSun,"Noto Serif CJK SC",serif}
 main{max-width:1180px;margin:18px auto;background:var(--pale);box-shadow:0 6px 24px #18263218;border:1px solid #c9bea4}
 h1,h2,h3,p{margin:0}a{color:inherit;text-underline-offset:.28em}
 button,select,input{font:inherit;color:inherit;background:none;border:0;border-radius:0;padding:0;cursor:pointer}
@@ -33,7 +33,7 @@ form{display:flex;background:#fffdf5;border:1px solid #b7ad98}
 input{width:0;flex:1;padding:7px 11px;font-family:Arial,Tang,sans-serif}
 form button{padding:7px 14px;background:var(--ink);color:white}form button:hover{background:var(--red);color:white}
 select{width:100%;border-bottom:1px solid #b7ad98;padding:9px 2px;font-size:15px}
-small,.hint,.ref,footer,.paginate,.meta{font:13px/1.75 system-ui,Tang,sans-serif;color:var(--muted)}
+small,.hint,.ref,footer,.paginate,.meta{font:13px/1.75 Tang,system-ui,sans-serif;color:var(--muted)}
 .hint{margin:12px 0}
 .ref{overflow-wrap:anywhere}
 .grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));border-top:1px solid var(--rule);border-left:1px solid var(--rule)}
@@ -79,9 +79,9 @@ nav{padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}nav but
 @media(max-width:380px){.grid{grid-template-columns:repeat(6,minmax(0,1fr))}header{padding-left:31px;gap:7px}.seal{display:none}.op{font-size:17px}.block .t{font-size:18px}}
 .proof6{margin:10px 0;padding:8px 13px;border-left:3px solid var(--rule);background:#f3efe3;overflow-wrap:anywhere}
 .proof6 .t{font-size:22px}.proof6 p{margin:3px 0}.proof6 .meta{font-size:14px}.proof6 a{color:inherit}article{min-width:0}
-.square{width:100%;font:16px/1.7 Tang,serif;text-align:center}.square th{color:var(--jade)}.ref{overflow-wrap:anywhere}</style></head>
+.square{width:100%;font:16px/1.7 Tang,serif;text-align:center}.square th{color:var(--jade)}.ref{overflow-wrap:anywhere}header a+a{margin-left:15px} @media(max-width:560px){header{flex-wrap:wrap}header a,header a+a{margin-left:0}.seal{margin-left:auto}} .rareForm{color:#953f2b;line-height:1.6;font-size:14px}</style></head>
 <body><main>
-<header><div><h1>西夏文造字谱</h1><p>构形与文献对读　·　万彬</p></div><span class="seal">万彬</span><a href="paper/tangut.pdf">阅读论文 ↗</a></header>
+<header><div><h1>西夏文造字谱</h1><p>构形与文献对读　·　万彬</p></div><span class="seal">万彬</span><a href="tables.html">查附表</a><a href="paper/tangut.pdf">阅读论文 ↗</a></header>
 <nav id="nav" aria-label="样本范围"></nav>
 <div class="layout">
 <aside>
@@ -129,6 +129,7 @@ Object.assign(gloss,{'𗾡':'蜂','𘊏':'虫','𗿼':'鸟','𗲢':'虫','𘔥':
 note['𗾡']='原录第二字是 𘊏，按字形串回推却得到另一个虫字 𗲢。核对主检号 384，原来的全字在右边可以用窄形 𘥿 来解释。见论文表 4。';
 note['𘍀']='在“臈月”“老鼠”“老鴟”三条中，均见于西夏字注汉音一栏。这几条说明它能记音。';
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+const missingIDS={"𘴉":"⿰𘩍𘧓","𘴊":"⿰⿰𘤊𘠨⿲𘢌𘠁𘤘","𘴋":"⿰𘤊𘤕","𘴌":"⿰𘪎𘤘","𘴍":"⿰𘧇𘪗","𘴎":"⿲𘤐𘠞𘠢","𘴏":"⿲𘫾𘠣𘢌","𘴐":"⿱𘡩⿰𘡫𘤅","𘴑":"⿱𘡊⿰𘡒𘠡","𘴒":"⿰𘠐𘤻","𘴓":"⿱𘡩⿲𘤩𘠁𘤻","𘴔":"⿺𘢦⿰𘦢𘤃","𘴕":"⿰𘧍𘫽","𘴖":"⿰𘩂⿱𘡩𘣵","𘴗":"⿰𘣑⿱𘡩𘡰","𘴘":"⿰𘤕⿱𘠊⿰𘡤𘠢","𘴙":"⿰𘢌⿱𘣍⿰𘥍𘤾","𘴚":"⿱𘡊⿰𘢉𘧓","𘴛":"⿰𘠣𘣴","𘴜":"⿰𘢌⿰𘠈⿰𘠁𘠨","𘴝":"⿱𘡩⿰𘤧𘢌","𘴞":"⿲𘩂𘠣𘫾","𘴟":"⿰𘣑⿱𘡊⿰𘠣𘡤","𘴠":"⿰𘡫𘤳","𘟸":"⿱𘣍⿲𘠮𘫾𘦡","𘟹":"⿰𘫽𘡦","𘟺":"⿱𘡊⿰𘧤⿱𘡩𘤕","𘟻":"⿰𘧩𘤘","𘟼":"⿰𘡱𘤘","𘟽":"⿱𘣘⿰𘢌𘥦","𘟾":"⿰𘨆𘥾","𘟿":"⿰𘫟⿱𘢸𘢱"};
 const glyph=x=>x.codePointAt(0)>=0x187f8&&x.codePointAt(0)<=0x187ff||x.codePointAt(0)>=0x18d09?'<small>'+x.codePointAt(0).toString(16).toUpperCase()+'</small>':x;
 const button=x=>I.has(x)?'<button class="t" data-x="'+x+'" title="'+I.get(x)[1]+' '+(gloss[x]||'')+'">'+glyph(x)+'</button>':esc(x);
 const buttons=L=>uniq(L).map(button).join('');
@@ -213,6 +214,7 @@ function card(x){
  const [,cp,status,len,st,older,q,cn,merged,a]=I.get(x),w=R.get(x),old=C.get(x);
  let s='<div class="head"><div class="g">'+glyph(x)+'</div><div><h2>'+(gloss[x]||'')+' <code>'+cp+'</code></h2><div class="meta">'+(status==='纳入'?'末端构件 '+len+' 件':status)+'　·　'+cn+(merged==='1'?'（来源并列）':'')+'</div></div></div>';
  const sec=(t,b)=>{if(b)s+='<h3>'+t+'</h3>'+b};
+ if(missingIDS[x])sec('字库外字形　·　'+cp,'<div class="proof6"><p>结构式　<span class="t">'+missingIDS[x]+'</span></p><p class="rareForm">本字按码位显示，结构式供对照。'+(x.codePointAt(0)<=0x18d1c?'<a href="https://www.unicode.org/L2/L2023/23246-wg2-n5217r2.pdf">查 N5217R 原图</a>':'<a href="https://www.unicode.org/charts/PDF/U18D00.pdf">查编码字形</a>')+'</p></div>');
  if(basis.has(x)){
   const [,kind,piece,fn,others,evidence,limit]=basis.get(x);
   sec('基础例组　·　'+kind,'<div class="proof6"><p><span class="t">'+piece+'</span>　'+esc(fn)+'</p><p>参看　'+buttons([...others])+'</p><p>'+esc(evidence)+'</p><p class="meta">'+esc(limit)+'</p></div>');
@@ -348,5 +350,10 @@ $('find').onsubmit=e=>{e.preventDefault();const q=$('q').value.trim(),r=q.match(
  if(!I.has(x)){$('msg').textContent='未找到。可输入单个西夏字或五位十六进制码位。';return}enter(x)};
 $('files').innerHTML=[...Object.keys(D),'palm','hits','phonetic','exchange','whole_test','prefix_test','lex_test','offset','corner_counts','parallel'].map(n=>'<a download href="data/'+n+'.tsv">'+n+'</a>').join(' ');
 window.addEventListener('resize',()=>{at=Math.floor(pool.indexOf(current)/size());paint()});
-nav();enter(current,false,false);
+function byHash(){
+ const c=location.hash.match(/^#U\+([0-9A-F]{5})$/i);if(!c)return;
+ const x=String.fromCodePoint(parseInt(c[1],16));if(I.has(x))enter(x,false,true)
+}
+nav();enter(current,false,false);byHash();window.addEventListener('hashchange',byHash);
+document.fonts.load('24px Tang','𗓭').then(r=>{if(!r.length)throw Error()}).catch(()=>{$('msg').textContent='未能载入字库。请完整解压项目并保留 assets 文件夹。'})
 </script></body></html>

@@ -1,5 +1,9 @@
 # 西夏文造字谱
 
+[**在线查字谱**](https://mangooding.github.io/tangut-atlas/)　·　[**带字体的全部研究表**](https://mangooding.github.io/tangut-atlas/tables.html)　·　[**下载论文**](https://github.com/mangooding/tangut-atlas/releases/latest/download/tangut.pdf)
+
+> 西夏字显示成方框时，请点上面的在线版。查字谱和研究表自带字体，可输入西夏字或码位（如 U+1842D）。GitHub 自带的 TSV 和源码预览依赖本机字体。离线使用请解压整个项目后打开 `index.html` 或 `tables.html`，保留 assets 文件夹。也可[下载并安装 Noto Serif Tangut](https://raw.githubusercontent.com/mangooding/tangut-atlas/main/assets/NotoSerifTangut.ttf)。
+
 **万彬**　|　[阅读论文 PDF](paper/tangut.pdf) · [下载整个项目](https://github.com/mangooding/tangut-atlas/archive/refs/heads/main.zip) · [逐字候选](data/proposals.tsv) · [原录回验](data/control.tsv) · [数据说明](data/README.md)
 
 西夏文的“浊”可以用“不”和“清”各取一件来解释。把《文海》明写的拆字说解遮去，单读释义，还能认出原来引用的两个字吗？
@@ -12,15 +16,15 @@
 
 表 23 的六字若遮住一字，都能凭余下三字找回读音。把同一办法用于表外，前段表声母的检验另有 59 字可核，没有一字全合。倒过来让末段表声母，36 字中也没有一字全合。两项检验均以字计，缺形与无可比音分列，详见[逐路结果](data/corner.tsv)。
 
-在原表 11 的九个后字里，又有三个字恰好都去掉末件 𘢌。把留下的一段和前加的两件并读，得到另一组六字。每一对共有一段字形，位置相反。
+在原表 11 的九个后字里，又有三个字恰好都去掉末件 <img src="assets/type/1888C.png" width="29" height="28" align="absmiddle" alt="U+1888C">。把留下的一段和前加的两件并读，得到另一组六字。每一对共有一段字形，位置相反。
 
-| 共有部分 | 前加 𘠊𘡃 | 后加 𘢌 | 综合韵、调 |
+| 共有部分 | 前加 <img src="assets/type/1880A-18843.png" width="55" height="28" align="absmiddle" alt="U+1880A U+18843"> | 后加 <img src="assets/type/1888C.png" width="29" height="28" align="absmiddle" alt="U+1888C"> | 综合韵、调 |
 | --- | --- | --- | --- |
-| 𘡗𘠁 | 𗄃 tśjwow1 章 | 𗘌 śjwow1 | 58 平 |
-| 𘡱 | 𗄅 tśjwo2 筑 | 𗡮 śjwo2 | 53 上 |
-| 𘠣𘡵 | 𗄍 tśjwo1 长 | 𗋂 śjwo1 | 50 平 |
+| <img src="assets/type/18857-18801.png" width="55" height="28" align="absmiddle" alt="U+18857 U+18801"> | <img src="assets/type/17103.png" width="29" height="28" align="absmiddle" alt="U+17103"> tśjwow1 章 | <img src="assets/type/1760C.png" width="29" height="28" align="absmiddle" alt="U+1760C"> śjwow1 | 58 平 |
+| <img src="assets/type/18871.png" width="29" height="28" align="absmiddle" alt="U+18871"> | <img src="assets/type/17105.png" width="29" height="28" align="absmiddle" alt="U+17105"> tśjwo2 筑 | <img src="assets/type/1786E.png" width="29" height="28" align="absmiddle" alt="U+1786E"> śjwo2 | 53 上 |
+| <img src="assets/type/18823-18875.png" width="55" height="28" align="absmiddle" alt="U+18823 U+18875"> | <img src="assets/type/1710D.png" width="29" height="28" align="absmiddle" alt="U+1710D"> tśjwo1 长 | <img src="assets/type/172C2.png" width="29" height="28" align="absmiddle" alt="U+172C2"> śjwo1 | 50 平 |
 
-遍检 5,680 字，满足两行声母条件的四字组合有 175 组，严合的三组均出上表。还原“筑”的旧拆分，只余一组。去掉 QY 字，无一组保留。𗄆 和 𘂎 也能这样取形，读音却不合。见[不同条件的对照](data/offset.tsv)和[实字](data/offset_examples.tsv)。这些字在以前的供字表已有记录，新增的是对取件位置的检验。
+遍检 5,680 字，满足两行声母条件的四字组合有 175 组，严合的三组均出上表。还原“筑”的旧拆分，只余一组。去掉 QY 字，无一组保留。<img src="assets/type/17106.png" width="29" height="28" align="absmiddle" alt="U+17106"> 和 <img src="assets/type/1808E.png" width="29" height="28" align="absmiddle" alt="U+1808E"> 也能这样取形，读音却不合。见[不同条件的对照](data/offset.tsv)和[实字](data/offset_examples.tsv)。这些字在以前的供字表已有记录，新增的是对取件位置的检验。
 
 | 逐层包含的字群 | 主表试案 | 另案 | 仍缺两字式 |
 | --- | ---: | ---: | ---: |
@@ -28,9 +32,9 @@
 | 疑难 113 字 | 4 | 0 | 109 |
 | 旁证最少 40 字 | 2 | 0 | 38 |
 
-两案分别是 𗷊 借异形 𘈥 取件，𗦩 从倒序双字词和汉译取件。若仅收主表，仍缺 285 字。主表的 𗡻 又有句法上的疑问。三路遮读共二十个可核分界，仅 𗑽、𗲪 合读。另有 𗉦 可试读 phji，声调未定，参见[索氏转录栏及同号别字](data/spellings.tsv)。不凭试音补写字书原切。
+两案分别是 <img src="assets/type/17DCA.png" width="29" height="28" align="absmiddle" alt="U+17DCA"> 借异形 <img src="assets/type/18225.png" width="29" height="28" align="absmiddle" alt="U+18225"> 取件，<img src="assets/type/179A9.png" width="29" height="28" align="absmiddle" alt="U+179A9"> 从倒序双字词和汉译取件。若仅收主表，仍缺 285 字。主表的 <img src="assets/type/1787B.png" width="29" height="28" align="absmiddle" alt="U+1787B"> 又有句法上的疑问。三路遮读共二十个可核分界，仅 <img src="assets/type/1747D.png" width="29" height="28" align="absmiddle" alt="U+1747D">、<img src="assets/type/17CAA.png" width="29" height="28" align="absmiddle" alt="U+17CAA"> 合读。另有 <img src="assets/type/17266.png" width="29" height="28" align="absmiddle" alt="U+17266"> 可试读 phji，声调未定，参见[索氏转录栏及同号别字](data/spellings.tsv)。不凭试音补写字书原切。
 
-四订稿共 48 页，新增第三十二至四十一节及附录四。表 35 另检出 𗓜 的原切与取形相合，仍存于[表外复核](data/repairs.tsv)。基础例组现列 36 项，各有参看字和适用限制。离线打开 `index.html`，选择“五考”或“声韵复验”，可逐字读主表、另案、同位词对及推读失败的例子。
+四订稿共 48 页，新增第三十二至四十一节及附录四。表 35 另检出 <img src="assets/type/174DC.png" width="29" height="28" align="absmiddle" alt="U+174DC"> 的原切与取形相合，仍存于[表外复核](data/repairs.tsv)。基础例组现列 36 项，各有参看字和适用限制。离线打开 `index.html`，选择“五考”或“声韵复验”，可逐字读主表、另案、同位词对及推读失败的例子。
 
 ## 三订稿 v1.3.0
 
@@ -38,13 +42,13 @@
 
 论文第二十四至三十一节从字形检验声母和余音能否分写。下表六个记音字恰可交叉排列。例字按拟音表李栏列出，调号沿用资料中的 1、2。
 
-| 首件 | 末件 𘤘 | 末件 𘦛 |
+| 首件 | 末件 <img src="assets/type/18918.png" width="29" height="28" align="absmiddle" alt="U+18918"> | 末件 <img src="assets/type/1899B.png" width="29" height="28" align="absmiddle" alt="U+1899B"> |
 | --- | --- | --- |
-| 𘥇 | 𘆪 tja2 | 𘆷 tjar1 |
-| 𘦬 | 𘍬 xja2 | 𘍮 xjar1 |
-| 𘨟 | 𘗔 dja2 | 𘗘 djar1 |
+| <img src="assets/type/18947.png" width="29" height="28" align="absmiddle" alt="U+18947"> | <img src="assets/type/181AA.png" width="29" height="28" align="absmiddle" alt="U+181AA"> tja2 | <img src="assets/type/181B7.png" width="29" height="28" align="absmiddle" alt="U+181B7"> tjar1 |
+| <img src="assets/type/189AC.png" width="29" height="28" align="absmiddle" alt="U+189AC"> | <img src="assets/type/1836C.png" width="29" height="28" align="absmiddle" alt="U+1836C"> xja2 | <img src="assets/type/1836E.png" width="29" height="28" align="absmiddle" alt="U+1836E"> xjar1 |
+| <img src="assets/type/18A1F.png" width="29" height="28" align="absmiddle" alt="U+18A1F"> | <img src="assets/type/185D4.png" width="29" height="28" align="absmiddle" alt="U+185D4"> dja2 | <img src="assets/type/185D8.png" width="29" height="28" align="absmiddle" alt="U+185D8"> djar1 |
 
-在 5,680 个拟音和韵调可比的字中枚举 27,863 个四格组合，要求横向同声母、纵向同余音及韵调，且两行、两列各有区别。李栏严合的三组全部出于上表。限于两栏同收的 5,583 字，龚栏多一组，关键在 𗿚 的拟音。把第一件、声母、声调和 QY 归属固定后，三行两列同合的[换配期望数](data/square_control.tsv)为 1/108，实见一组。六个声母族另作逐字留验，只有 𘠊𘡃 一族能稳定选出 ś- 后字并找回九字余音。材料支持少数字群有规则地配合声、韵，不能据此推定全体字形的来源或造字时间。
+在 5,680 个拟音和韵调可比的字中枚举 27,863 个四格组合，要求横向同声母、纵向同余音及韵调，且两行、两列各有区别。李栏严合的三组全部出于上表。限于两栏同收的 5,583 字，龚栏多一组，关键在 <img src="assets/type/17FDA.png" width="29" height="28" align="absmiddle" alt="U+17FDA"> 的拟音。把第一件、声母、声调和 QY 归属固定后，三行两列同合的[换配期望数](data/square_control.tsv)为 1/108，实见一组。六个声母族另作逐字留验，只有 <img src="assets/type/1880A-18843.png" width="55" height="28" align="absmiddle" alt="U+1880A U+18843"> 一族能稳定选出 ś- 后字并找回九字余音。材料支持少数字群有规则地配合声、韵，不能据此推定全体字形的来源或造字时间。
 
 | 逐层包含的字群 | 有新两字式 | 另有同位换件 | 本轮两者皆无 | 仍缺两字式 |
 | --- | ---: | ---: | ---: | ---: |
@@ -53,7 +57,7 @@
 | 上轮两类皆无的 120 字 | 7 | 7 | 106 | 113 |
 | 其中旁证最少的 45 字 | 5 | 0 | 40 | 40 |
 
-在 45 字中，𘘁、𗬲、𘇈 的取件取决于拟音字段，𘑎 需省去后字中间一件，𘅼 还须放宽余音。同条中省、两栏对读、换件、异写和语境试训的证据各异，表内十字均作候选。𗬽 的检字号分歧、𗫝 在《德行集》的用例、𗮜 与 𗮿 的长短关系另见第二十九、三十节。三订稿基础例组列 27 项，含有反例的各项可逐字追查。
+在 45 字中，<img src="assets/type/18601.png" width="29" height="28" align="absmiddle" alt="U+18601">、<img src="assets/type/17B32.png" width="29" height="28" align="absmiddle" alt="U+17B32">、<img src="assets/type/181C8.png" width="29" height="28" align="absmiddle" alt="U+181C8"> 的取件取决于拟音字段，<img src="assets/type/1844E.png" width="29" height="28" align="absmiddle" alt="U+1844E"> 需省去后字中间一件，<img src="assets/type/1817C.png" width="29" height="28" align="absmiddle" alt="U+1817C"> 还须放宽余音。同条中省、两栏对读、换件、异写和语境试训的证据各异，表内十字均作候选。<img src="assets/type/17B3D.png" width="29" height="28" align="absmiddle" alt="U+17B3D"> 的检字号分歧、<img src="assets/type/17ADD.png" width="29" height="28" align="absmiddle" alt="U+17ADD"> 在《德行集》的用例、<img src="assets/type/17B9C.png" width="29" height="28" align="absmiddle" alt="U+17B9C"> 与 <img src="assets/type/17BBF.png" width="29" height="28" align="absmiddle" alt="U+17BBF"> 的长短关系另见第二十九、三十节。三订稿基础例组列 27 项，含有反例的各项可逐字追查。
 
 ## 再订稿 v1.2.0
 
@@ -67,9 +71,9 @@
 | 其余 194 字 | 20 | 26 | 148 | 174 |
 | 合计 | 32 | 36 | 268 | 304 |
 
-《同音》丁本 8B56 背隐的“子无”“子亡”可以解释两个称谓何以只换末件。𘍜 记“蹦”，若取 𘍚 和 𗪭 各两件，拟音也能相合。两字自有反切可查，合起来切“蹦”则是本文的推测。32 字中还包括有多种解法、只有间接词例或余音不尽合的例子，请连同考按引用。
+《同音》丁本 8B56 背隐的“子无”“子亡”可以解释两个称谓何以只换末件。<img src="assets/type/1835C.png" width="29" height="28" align="absmiddle" alt="U+1835C"> 记“蹦”，若取 <img src="assets/type/1835A.png" width="29" height="28" align="absmiddle" alt="U+1835A"> 和 <img src="assets/type/17AAD.png" width="29" height="28" align="absmiddle" alt="U+17AAD"> 各两件，拟音也能相合。两字自有反切可查，合起来切“蹦”则是本文的推测。32 字中还包括有多种解法、只有间接词例或余音不尽合的例子，请连同考按引用。
 
-首两件 𘠊𘡃 和 𘣘𘫿 分别见于 12、7 个有读字，声母各自相同。限于非 QY 字，前者只余 1 个有读字，后者有 3 个。另有 𘡊𘢉 四字同读 kh-，传本用 𗒯、𘊾 切 𗒮。卷末孤字 U+18D1A 也具此形，试拟 kh-，全音及词义未定。见[图版及前人异读](https://www.unicode.org/L2/L2023/23246-wg2-n5217r2.pdf#page=42)。[基础例组](data/basis.tsv)扩为 19 项，分别标出表意、表音和共用构件，不能据此排定造字年代。
+首两件 <img src="assets/type/1880A-18843.png" width="55" height="28" align="absmiddle" alt="U+1880A U+18843"> 和 <img src="assets/type/188D8-18AFF.png" width="55" height="28" align="absmiddle" alt="U+188D8 U+18AFF"> 分别见于 12、7 个有读字，声母各自相同。限于非 QY 字，前者只余 1 个有读字，后者有 3 个。另有 <img src="assets/type/1884A-18889.png" width="55" height="28" align="absmiddle" alt="U+1884A U+18889"> 四字同读 kh-，传本用 <img src="assets/type/174AF.png" width="29" height="28" align="absmiddle" alt="U+174AF">、<img src="assets/type/182BE.png" width="29" height="28" align="absmiddle" alt="U+182BE"> 切 <img src="assets/type/174AE.png" width="29" height="28" align="absmiddle" alt="U+174AE">。卷末孤字 U+18D1A 也具此形，试拟 kh-，全音及词义未定。见[图版及前人异读](https://www.unicode.org/L2/L2023/23246-wg2-n5217r2.pdf#page=42)。[基础例组](data/basis.tsv)扩为 19 项，分别标出表意、表音和共用构件，不能据此排定造字年代。
 
 ## 增订稿 v1.1.0
 
@@ -83,9 +87,9 @@
 | 有原条，按原法未合 | 203 | 6 | 3 | 194 |
 | 合计 | 385 | 43 | 6 | 336 |
 
-- 在 182 字中，最整齐的一组是韵表标作 QY 的 29 字。参校魏安的 [N5206](https://www.unicode.org/wg2/docs/n5206-Tangut-glyph-correction.pdf#page=3) 后，22 字能拼合，16 字仅一解。以 𗄅 为例，末件由 𘣑 改作 𘡱，才合 𗡮 的读音。九个字都从 𗄐 取开头两件，后字恰均读 ś 声母。
+- 在 182 字中，最整齐的一组是韵表标作 QY 的 29 字。参校魏安的 [N5206](https://www.unicode.org/wg2/docs/n5206-Tangut-glyph-correction.pdf#page=3) 后，22 字能拼合，16 字仅一解。以 <img src="assets/type/17105.png" width="29" height="28" align="absmiddle" alt="U+17105"> 为例，末件由 <img src="assets/type/188D1.png" width="29" height="28" align="absmiddle" alt="U+188D1"> 改作 <img src="assets/type/18871.png" width="29" height="28" align="absmiddle" alt="U+18871">，才合 <img src="assets/type/1786E.png" width="29" height="28" align="absmiddle" alt="U+1786E"> 的读音。九个字都从 <img src="assets/type/17110.png" width="29" height="28" align="absmiddle" alt="U+17110"> 取开头两件，后字恰均读 ś 声母。
 - 组外另有 21 字符合机械条件，证据弱得多。其中 6 字有可比原切，未找回一对完整的上下字。请将[音形拼法](data/sound_pairs.tsv)和[传本反切](data/fanqie.tsv)分开引用。
-- [同词取件](data/word_pairs.tsv)里，“削、宰割、砍切”三字共用的 𘫨 颇值得复查。试拟的声母是 𗄇 的 tś- 以及 𗷋、𗷒 的 t-。尚无材料给这三字定音，也不能把构件复用关系排成造字年表。
+- [同词取件](data/word_pairs.tsv)里，“削、宰割、砍切”三字共用的 <img src="assets/type/18AE8.png" width="29" height="28" align="absmiddle" alt="U+18AE8"> 颇值得复查。试拟的声母是 <img src="assets/type/17107.png" width="29" height="28" align="absmiddle" alt="U+17107"> 的 tś- 以及 <img src="assets/type/17DCB.png" width="29" height="28" align="absmiddle" alt="U+17DCB">、<img src="assets/type/17DD2.png" width="29" height="28" align="absmiddle" alt="U+17DD2"> 的 t-。尚无材料给这三字定音，也不能把构件复用关系排成造字年表。
 
 ## 查一个字
 
@@ -93,16 +97,16 @@
 
 | 字 | 码位 | 看什么 |
 | --- | --- | --- |
-| 𘈶 | U+18236 | “子无”“子亡”对举，表 15 |
-| 𗷈 底 | U+17DC8 | 两向反切，单向合形，表 18 |
-| 𘍜 蹦 | U+1835C | 供字自有反切，表 19 |
-| 𗄇 | U+17107 | 五种后字与失读字的声母，表 20 |
-| 𗅿 浊 | U+1717F | “不”和“清”取件，论文图 1 |
-| 𗾡 蜂 | U+17FA1 | 释文中另一“虫”字造成的别解，表 4 |
-| 𘜊 抛 | U+1870A | 反切上下字与左右件，表 7 |
-| 𗄅 筑 | U+17105 | 比较校前、校后，表 11、12 |
-| 𗷒 | U+17DD2 | 由首段试拟声母，表 13 |
-| 𘟟 砍切 | U+187DF | 两件分别见于 3 字和 431 字，表 14 |
+| <img src="assets/type/18236.png" width="29" height="28" align="absmiddle" alt="U+18236"> | U+18236 | “子无”“子亡”对举，表 15 |
+| <img src="assets/type/17DC8.png" width="29" height="28" align="absmiddle" alt="U+17DC8"> 底 | U+17DC8 | 两向反切，单向合形，表 18 |
+| <img src="assets/type/1835C.png" width="29" height="28" align="absmiddle" alt="U+1835C"> 蹦 | U+1835C | 供字自有反切，表 19 |
+| <img src="assets/type/17107.png" width="29" height="28" align="absmiddle" alt="U+17107"> | U+17107 | 五种后字与失读字的声母，表 20 |
+| <img src="assets/type/1717F.png" width="29" height="28" align="absmiddle" alt="U+1717F"> 浊 | U+1717F | “不”和“清”取件，论文图 1 |
+| <img src="assets/type/17FA1.png" width="29" height="28" align="absmiddle" alt="U+17FA1"> 蜂 | U+17FA1 | 释文中另一“虫”字造成的别解，表 4 |
+| <img src="assets/type/1870A.png" width="29" height="28" align="absmiddle" alt="U+1870A"> 抛 | U+1870A | 反切上下字与左右件，表 7 |
+| <img src="assets/type/17105.png" width="29" height="28" align="absmiddle" alt="U+17105"> 筑 | U+17105 | 比较校前、校后，表 11、12 |
+| <img src="assets/type/17DD2.png" width="29" height="28" align="absmiddle" alt="U+17DD2"> | U+17DD2 | 由首段试拟声母，表 13 |
+| <img src="assets/type/187DF.png" width="29" height="28" align="absmiddle" alt="U+187DF"> 砍切 | U+187DF | 两件分别见于 3 字和 431 字，表 14 |
 
 浏览器随附 Noto Serif Tangut 字体。少数新补字在页面上以十六进制码位代示。GitHub 的在线文件预览不运行交互网页，也可能显示不全西夏字。
 

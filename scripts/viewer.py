@@ -1,6 +1,7 @@
 """Build the offline atlas with Python 3.10+ and the public TSV files only."""
 from pathlib import Path
 import csv
+import re
 import json
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -25,6 +26,20 @@ def rows(name):
 
 def build():
     data = {name: list(rows(name)) for name in TABLES}
+    docs = (ROOT/'data'/'README.md').read_text('utf8')
+    names = {k:t.strip('。')[:24] for k,t in re.findall(
+        r'\]\((\w+)\.tsv\) *\|[^|]+\| *([^|。\n]+)', docs)}
+    featured = {'fifth':'第五轮 · 294 字','forty':'旁证最少的 40 字','basis':'基础字与构件',
+                'inventory':'总字目','bridges':'取件试案','offset_examples':'前后加件'}
+    sheets = {}
+    for k in list(featured)+sorted(p.stem for p in (ROOT/'data').glob('*.tsv') if p.stem not in featured):
+        with (ROOT/'data'/(k+'.tsv')).open(encoding='utf-8-sig',newline='') as f:
+            grid = list(csv.reader(f,delimiter='\t'))
+        assert grid and all(len(r)==len(grid[0]) for r in grid), k
+        sheets[k] = [featured.get(k,names.get(k,'附表')),grid]
+    template = Path(__file__).with_name('tables.html').read_text('utf8')
+    block = json.dumps(sheets,ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c')
+    (ROOT/'tables.html').write_text(template.replace('<!--DATA-->',block),encoding='utf8',newline='\n')
     for name, n in [('inventory', 6177), ('review', 409), ('proposals', 24), ('control', 90), ('recheck', 385), ('third', 336), ('judgments', 32), ('basis', 36), ('fifth', 294), ('forty', 40), ('strokes', 40), ('fourth', 304), ('rare_notes', 45)]:
         if len({r[0] for r in data[name]}) != n:
             raise ValueError(f'Check {name} and update the edition counts')

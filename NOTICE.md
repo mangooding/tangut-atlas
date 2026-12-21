@@ -24,7 +24,7 @@
 
 - 本轮用 [N4522 页 351–352](https://www.unicode.org/wg2/docs/n4522.pdf#page=351) 参校两形的检字号，编码提案的旧位置与现行码位分列。来源号按输入清单中 TangutSources 的 kTGT_MergedSrc 字段。
 - 省中一件的对照见 Andrew West，[N5217R 页 38–39](https://www.unicode.org/L2/L2023/23246-wg2-n5217r2.pdf#page=38)，图 33、34。U+18D16 的读法为魏安所拟，未作为传本原切。U+18D17 与 U+17D92 须分别查验。
-- 李栏、龚栏均指 [tangut-input 固定版本](https://github.com/mkpoli/tangut-input/tree/0d10b6020a7020000a53ee22b55c7eda646755f8/app/data) 中的字段。两栏共享韵表，不能作两个独立版本。𗿚 另参词目文件 GHC 栏，异读照存。合编转录《德行集》#10 按单元号核对，未以此宣称亲校写本。举例、译音和出处仍须按所引版本复核。
+- 李栏、龚栏均指 [tangut-input 固定版本](https://github.com/mkpoli/tangut-input/tree/0d10b6020a7020000a53ee22b55c7eda646755f8/app/data) 中的字段。两栏共享韵表，不能作两个独立版本。<img src="assets/type/17FDA.png" width="29" height="28" align="absmiddle" alt="U+17FDA"> 另参词目文件 GHC 栏，异读照存。合编转录《德行集》#10 按单元号核对，未以此宣称亲校写本。举例、译音和出处仍须按所引版本复核。
 
 ## 四订稿所据材料
 
