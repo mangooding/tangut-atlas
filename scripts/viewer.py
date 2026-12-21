@@ -7,7 +7,8 @@ ROOT = Path(__file__).resolve().parents[1]
 TABLES = (
     "inventory addition substitution near review proposals control "
     "cuts fanqie heads related palm_refs witness recheck sound_pairs word_pairs variants unplaced basis "
-    "third joins changes judgments onsets series lost recut smallsets rime_sets"
+    "third joins changes judgments onsets series lost recut smallsets rime_sets "
+    "fourth fourth_pairs fourth_reverse frames rare_index rare_notes squares tails family_test middle_test"
 ).split()
 
 
@@ -23,7 +24,7 @@ def rows(name):
 
 def build():
     data = {name: list(rows(name)) for name in TABLES}
-    for name, n in [('inventory', 6177), ('review', 409), ('proposals', 24), ('control', 90), ('recheck', 385), ('third', 336), ('judgments', 32), ('basis', 19)]:
+    for name, n in [('inventory', 6177), ('review', 409), ('proposals', 24), ('control', 90), ('recheck', 385), ('third', 336), ('judgments', 32), ('basis', 27), ('fourth', 304), ('rare_notes', 45)]:
         if len({r[0] for r in data[name]}) != n:
             raise ValueError(f'Check {name} and update the edition counts')
     src = Path(__file__).with_name('viewer.html').read_text('utf-8-sig')

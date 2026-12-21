@@ -17,5 +17,11 @@
 ## 再订稿所据材料
 
 - 《同音》背隐、《文海宝韵》及《圣立义海》等定位沿用上列合编转录的书类和字位。只发布研究所需的定位、取件和统计。双字词序沿用增订稿，`joins.tsv` 与 `changes.tsv` 的数字可按相同版本复检。
-- U+18D1A 对读 Andrew West, [Proposal to Encode 2 Tangut Components and 28 Tangut Ideographs](https://www.unicode.org/wg2/docs/n5217r2-Tangut-components-ideographs.pdf#page=42), JTC1/SC2/WG2 N5217R, 2023-10-02, §4.26, Fig. 37。俄罗斯科学院东方文献研究所藏 Tang. 35/1，叶 31B。聂鸿音的录字据该页转引。试拟 kh- 出自本次构件比较。库内不附影印页。
+- U+18D1A 对读 Andrew West, [Proposal to Encode 2 Tangut Components and 28 Tangut Ideographs](https://www.unicode.org/L2/L2023/23246-wg2-n5217r2.pdf#page=42), JTC1/SC2/WG2 N5217R, 2023-10-02, §4.26, Fig. 37。俄罗斯科学院东方文献研究所藏 Tang. 35/1，叶 31B。聂鸿音的录字据该页转引。试拟 kh- 出自本次构件比较。库内不附影印页。
 - 本版新增手编考按与构件分组。常用汉译为检索方便而简写，待核义与不同训释均须回查原条。公开的材料以及所附许可不延及来源站点的整部字典。
+
+## 三订稿所据材料
+
+- 本轮用 [N4522 页 351–352](https://www.unicode.org/wg2/docs/n4522.pdf#page=351) 参校两形的检字号，编码提案的旧位置与现行码位分列。来源号按输入清单中 TangutSources 的 kTGT_MergedSrc 字段。
+- 省中一件的对照见 Andrew West，[N5217R 页 38–39](https://www.unicode.org/L2/L2023/23246-wg2-n5217r2.pdf#page=38)，图 33、34。U+18D16 的读法为魏安所拟，未作为传本原切。U+18D17 与 U+17D92 须分别查验。
+- 李栏、龚栏均指 [tangut-input 固定版本](https://github.com/mkpoli/tangut-input/tree/0d10b6020a7020000a53ee22b55c7eda646755f8/app/data) 中的字段。两栏共享韵表，不能作两个独立版本。𗿚 另参词目文件 GHC 栏，异读照存。合编转录《德行集》#10 按单元号核对，未以此宣称亲校写本。举例、译音和出处仍须按所引版本复核。
