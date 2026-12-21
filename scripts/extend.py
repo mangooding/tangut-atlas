@@ -319,7 +319,7 @@ def check():
         assert tuple(PATCH[r['字']])==(r['旧序'],r['校序']) and n[r['字']]==int(r['校后拼法'])
     print('双全形对照',Counter((r['组'],r['同声母']+r['同余音']) for r in read('whole_test')))
     basis=read('basis')
-    assert len(basis)==len({r['代表字'] for r in basis})==27
+    assert len(basis)==len({r['代表字'] for r in basis})==36
     for r in basis:
         x,h,others=r['代表字'],r['所取'],r['参看字']
         assert x in VALID and set(others)<=VALID and all(0x18800<=ord(c)<=0x18aff for c in h)

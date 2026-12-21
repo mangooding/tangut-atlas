@@ -25,3 +25,10 @@
 - 本轮用 [N4522 页 351–352](https://www.unicode.org/wg2/docs/n4522.pdf#page=351) 参校两形的检字号，编码提案的旧位置与现行码位分列。来源号按输入清单中 TangutSources 的 kTGT_MergedSrc 字段。
 - 省中一件的对照见 Andrew West，[N5217R 页 38–39](https://www.unicode.org/L2/L2023/23246-wg2-n5217r2.pdf#page=38)，图 33、34。U+18D16 的读法为魏安所拟，未作为传本原切。U+18D17 与 U+17D92 须分别查验。
 - 李栏、龚栏均指 [tangut-input 固定版本](https://github.com/mkpoli/tangut-input/tree/0d10b6020a7020000a53ee22b55c7eda646755f8/app/data) 中的字段。两栏共享韵表，不能作两个独立版本。𗿚 另参词目文件 GHC 栏，异读照存。合编转录《德行集》#10 按单元号核对，未以此宣称亲校写本。举例、译音和出处仍须按所引版本复核。
+
+## 四订稿所据材料
+
+- 切语的“明载”“承自”取自 Mathieu Beaudouin, [The Digital Wenhai 1.2](https://doi.org/10.5281/zenodo.23956653)，经输入清单的 `wenhai.json.gz` 使用。甲、乙切表示《合编》转录的先后两栏，功能参照[韩小忙主持项目成果简介](https://www.nopss.gov.cn/GB/219506/219508/219527/14640253.html)的“注音”条。
+- [N4522 原表](https://www.unicode.org/wg2/docs/n4522.pdf)的旧拟位、笔码只列核对需要的单字资料。N5217R 图 21、24 见[编码提案第 26 页](https://www.unicode.org/L2/L2023/23246-wg2-n5217r2.pdf#page=26)及第 29 页。U+18D0C、U+18D0F 超出随附字体覆盖范围，在论文以码位和构件序指代。
+- 读音字段见既有固定版本 `entries.json.gz`。索氏栏是[维基词典相应转录栏](https://en.wiktionary.org/wiki/Module:txg/data/Sofronov1968)的转录资料，未校索氏原书。另核 [Miyake 数据表](https://www.amritas.com/Tangut/tangutdb-1-0.pdf#page=166)和[《同音》图版检索](https://www.babelstone.co.uk/Tangut/TongyinLookup.html)。字表重复采用某一读法不能计为多份原始证据。
+- 《大悲陀罗尼》例据[梵夏对读本](https://wikisource.org/w/index.php?oldid=909689)，所据录文有拟补。引例只用于核实记音用法。其他例证的字头、词序、字书条号均按原有清单定位。

@@ -162,6 +162,8 @@ Object.assign(gloss,{'𘍜':'蹦','𗬲':'达','𘇈':'怛','𘈷':'子','𗈮':
 const four=index(D.fourth),p4=group(D.fourth_pairs),frame4=group(D.frames),rev4=group(D.fourth_reverse),rn4=index(D.rare_notes),ri4=index(D.rare_index);
 const tails4=index(D.tails),family4=index(D.family_test),mid4=index(D.middle_test);
 const rectangle=D.squares.filter(r=>r[0]==='李');
+const f5=index(D.fifth),forty=index(D.forty),br=group(D.bridges),side=group(D.supplement),stroke5=index(D.strokes),sp=index(D.spellings),ct=group(D.contexts),co=group(D.corner,1),repair=group(D.repairs),lab=index(D.labials);
+const off=x=>D.offset_examples.filter(r=>r[0]==='校后'&&r.slice(6,8).includes(x));
 const square4=x=>rectangle.filter(r=>r.slice(5,9).includes(x));
 Object.assign(gloss,{'𘘁':'叟','𘆪':'低','𘆷':'谛','𘍬':'哈','𘍮':'胁','𘑎':'丁','𘅼':'都','𗬹':'丝','𗮜':'遇','𘇣':'搅和'});
 const sets=[
@@ -171,7 +173,8 @@ const sets=[
  ['辞例',X.filter(x=>witness(x).length||refs(x).length)],
  ['再考',[...new Set(['𗄅','𗄂','𗄗','𘟟','𗷒',...J.keys()])]],['基础',[...basis.keys()]],
  ['续考',uniq([...'𘍜𘈶𗴪𗉳𗬲𘇈𗷊𗄇',...U.keys()])],['声母族',[...fam.keys()]],
- ['四考',uniq([...'𘘁𘇈𗬲𘑎𘅼𗬽𗫝𗮜',...four.keys()])],['交叉对读',uniq([...'𘆪𘆷𘍬𘍮𘗔𘗘',...rectangle.flatMap(r=>r.slice(5,9))])]
+ ['四考',uniq([...'𘘁𘇈𗬲𘑎𘅼𗬽𗫝𗮜',...four.keys()])],['交叉对读',uniq([...'𘆪𘆷𘍬𘍮𘗔𘗘',...rectangle.flatMap(r=>r.slice(5,9))])],
+ ['五考',uniq([...'𗑽𗲪𘇨𗷊𗦩𗛽𗉦𘝝',...f5.keys()])],['声韵复验',uniq([...'𗄃𗄅𗄍𗘌𗡮𗋂𗄆𘂎𘴌𘴏𗓜𗸢',...lab.keys(),...D.corner.map(r=>r[1])])]
 ];
 const filters=[
  [['全部候选',x=>1],['仅一对来源',x=>uniq(proposals(x).map(r=>r[3]+r[4])).length===1],['多组来源',x=>uniq(proposals(x).map(r=>r[3]+r[4])).length>1],['反切候选',x=>proposals(x)[0][1]!=='释文取件']],
@@ -185,9 +188,11 @@ const filters=[
  [['续考全部',x=>1],['疑难组',x=>U.get(x)[1]==='难'],['两字取件',x=>joins(x).length],['疑难组取件',x=>U.get(x)[1]==='难'&&joins(x).length],['仅有构件关系',x=>!joins(x).length&&chg(x).length],['两类皆无',x=>!joins(x).length&&!chg(x).length],['异声同余音',x=>ends(x).some(r=>r[5].includes(x))],['附录三待考',x=>U.get(x)[1]==='难'&&U.get(x).slice(3,6).every(a=>a==='0')&&!joins(x).length&&!chg(x).length],['少见构件',x=>related7(x).some(r=>r[2]>1)]],
  [['全部六族',x=>1],...D.series.map(r=>[r[1]+'-　'+r[0],x=>fam.get(x)[0]===r[0]]),['试拟声母',x=>fam.get(x)[6].includes(x)]],
  [['本轮全表',x=>1],['原疑难组未得两字式',x=>four.get(x)[1]!=='余'],['重点组',x=>'难少'.includes(four.get(x)[1])],['旁证最少',x=>rn4.has(x)],['新增两字式',x=>p4(x).length],['同位换件',x=>frame4(x).length],['反用为切字',x=>rev4(x).length],['两类未合',x=>!p4(x).length&&!frame4(x).length]],
- [['两栏合看',x=>1],['三行两列',x=>square4(x).some(r=>r[9]==='1')],['受拟音影响',x=>square4(x).some(r=>r[9]==='0')]]
+ [['两栏合看',x=>1],['三行两列',x=>square4(x).some(r=>r[9]==='1')],['受拟音影响',x=>square4(x).some(r=>r[9]==='0')]],
+ [['294 字',x=>1],['疑难 113 字',x=>f5.get(x)[1]!=='余'],['旁证最少 40 字',x=>forty.has(x)],['新增试案',x=>f5.get(x)[5]],['另附两案',x=>side(x).length],['同位同译',x=>ct(x).some(r=>r[8]==='1')],['校音校号',x=>sp.has(x)],['仍缺两字式',x=>!f5.get(x)[5]]],
+ [['全部',x=>1],['换位三对',x=>off(x).some(r=>r[11]==='1')],['同形反例',x=>off(x).some(r=>r[11]==='0')],['据三字测第四字',x=>co(x).length],['正向全合',x=>co(x).some(r=>r[9]==='全合')],['合编两种末件',x=>lab.has(x)],['表外反切',x=>repair(x).length]]
 ];
-const help=['同一来源对可以有不止一种取法。','遮住拆字原录，检验回推能否重获原对。','在前几次筛选后留待核查的 409 字。','三法保留的五个起点，供音方向仍须考证。','少数新补字用十六进制码位代示。','列出书名、字位及词字与注音的区别。','检索原考察未拼全的字，音形候选不作传本反切。','按功能选列代表字。点击参看字核查，顺序不代表年代。','续考 336 字。取件、换件与共用末段各有条件，均不表示确知来源。','按首两件分族。试拟只及声母，末段的读法可另查。','本轮 304 字。重点 120 字中，旁证最少的 45 字均附考按。','横向比声母，纵向比余音。三个严合的四格来自同一组六字。'];
+const help=['同一来源对可以有不止一种取法。','遮住拆字原录，检验回推能否重获原对。','在前几次筛选后留待核查的 409 字。','三法保留的五个起点，供音方向仍须考证。','少数新补字用十六进制码位代示。','列出书名、字位及词字与注音的区别。','检索原考察未拼全的字，音形候选不作传本反切。','按功能选列代表字。点击参看字核查，顺序不代表年代。','续考 336 字。取件、换件与共用末段各有条件，均不表示确知来源。','按首两件分族。试拟只及声母，末段的读法可另查。','本轮 304 字。重点 120 字中，旁证最少的 45 字均附考按。','横向比声母，纵向比余音。三个严合的四格来自同一组六字。','每一试案都列出取件和限制。旁证最少组同时可查原提案拟位和笔画码。','三对字在共段前或后加件。遮读栏目逐条列出据三字推测第四字的成败。'];
 let mode=0,subset=0,at=0,current='𗅿',pool=[],trail=[];
 const size=()=>innerWidth>720?36:innerWidth>380?16:12;
 function nav(){
@@ -236,6 +241,26 @@ function card(x){
   sec('再考　·　增订',b?'<div class="proof6">'+b+'</div>':'');
  }
  const pair6=(r,d)=>'<div class="scheme">'+box(r[d],r[d+2],'jade')+'<span class="op">＋</span>'+box(r[d+1],r[d+3],'red')+'<span class="op">→</span>'+box(x,'<span class="jade">'+r[d+2]+'</span><span class="red">'+r[d+3]+'</span>','')+'</div>';
+ if(f5.has(x)){
+  const [,g,z,l,m,k,n,head,direct]=f5.get(x);
+  sec('第五轮　·　'+({余:'其余字',难:'疑难组',少:'旁证最少的 40 字'})[g],'<p class="t">'+z+'</p><p>李栏 '+esc(l||'—')+'　龚栏 '+esc(m||'—')+'</p><p>'+esc(k||'未得新两字式')+'</p><p class="ref">《文海》数字本'+(head==='0'?'未见字头':direct==='1'?'明列切语':'承前切语')+'　近形字同位词对 '+n+'</p>');
+  if(stroke5.has(x)){
+   const [,src,old,page,code,twin]=stroke5.get(x);
+   sec('N4522　·　旧拟位对校','<p>'+src+'　页 '+page+'　旧拟位 '+old+'</p><p><code>'+code+'</code>'+(twin?'　另见 '+twin:'')+'</p>');
+  }
+  if(sp.has(x)){
+   const [,,r,others,k,y,ref]=sp.get(x);
+   sec('索氏栏与检字号','<p>'+esc(r||'未列音')+'　'+esc(k||'')+'</p><p>'+buttons([...others])+'</p>'+(y?'<p>仅换一件 '+buttons([...y])+'</p>':'')+(ref?'<p>同号异字 '+buttons([...ref])+'　不据此合并</p>':''));
+  }
+  sec('取件试案',br(x).map(r=>pair6(r,3)+'<p class="ref">'+esc(r[2]+'　'+r[17])+'</p><p>'+esc(r[18])+'</p>').join(''));
+  sec('另案　·　限制较多',side(x).map(r=>pair6(r,2)+'<p>'+esc(r[1]+'　'+r[9]+'　'+r[10])+'</p>').join(''));
+  sec('另两字的同位词例',ct(x).map(([,a,b,z,t,pos,i,j,same])=>'<p>'+buttons([... (pos==='前'?t+a:a+t)])+' '+i+' ／ '+buttons([...(pos==='前'?t+b:b+t)])+' '+j+'　'+(same==='1'?'同译':'译文不同')+'</p>').join(''));
+ }
+ sec('共段前后加件',off(x).map(r=>'<p>'+button(r[6])+' '+esc(r[8])+' ／ '+button(r[7])+' '+esc(r[9])+'</p><p class="t">'+r[1]+'〔'+r[5]+'〕　〔'+r[5]+'〕'+r[2]+'</p><p>'+(r[11]==='1'?'余音相合':'形近而音不合')+'</p>').join(''));
+ sec('由三字推测第四字',co(x).map(r=>'<p>'+r[0]+'向　'+buttons(r.slice(2,5))+'　拟 '+esc(r[5])+'　'+r[9]+'</p>').join('')+(['𘴌','𘴏'].includes(x)?'<p>与 N5217R '+(x==='𘴌'?'图 21 同音组':'图 24 对音')+' 不合，拟读不取。</p>':''));
+ sec('表外字复核',repair(x).map(r=>'<p>字位 '+r[10]+'　'+buttons(r.slice(4,6))+' 切</p><p class="t">'+r[8]+' ＋ '+r[9]+'</p><p>'+r[2]+'，另计。</p>').join(''));
+ if(lab.has(x)){const r=lab.get(x);sec('《合编》第一切','<p>'+r[1]+'　'+buttons(r.slice(3,5))+' 切　'+(r[8]==='1'?'下字含末件':'下字不含末件')+'</p>')}
+
  if(four.has(x)){
   const [,g,z,id,n,s,,y,up,dn]=four.get(x);
   let info='<p class="meta">'+esc(id)+'　可比本切 '+n+'　作切上字 '+up+'　作切下字 '+dn+'</p>';
@@ -321,7 +346,7 @@ $('prev').onclick=()=>{at--;paint()};$('next').onclick=()=>{at++;paint()};
 $('find').onsubmit=e=>{e.preventDefault();const q=$('q').value.trim(),r=q.match(/^(?:U\+|0x)?([0-9A-F]{5})$/i);
  const x=r?String.fromCodePoint(parseInt(r[1],16)):I.has(q)?q:Object.keys(gloss).find(x=>gloss[x]===q);
  if(!I.has(x)){$('msg').textContent='未找到。可输入单个西夏字或五位十六进制码位。';return}enter(x)};
-$('files').innerHTML=[...Object.keys(D),'palm','hits','phonetic','exchange','whole_test','prefix_test','lex_test'].map(n=>'<a download href="data/'+n+'.tsv">'+n+'</a>').join(' ');
+$('files').innerHTML=[...Object.keys(D),'palm','hits','phonetic','exchange','whole_test','prefix_test','lex_test','offset','corner_counts','parallel'].map(n=>'<a download href="data/'+n+'.tsv">'+n+'</a>').join(' ');
 window.addEventListener('resize',()=>{at=Math.floor(pool.indexOf(current)/size());paint()});
 nav();enter(current,false,false);
 </script></body></html>
