@@ -1,0 +1,12 @@
+<p class="small">西夏文序 16 栏、汉文序 2 段、正文与题记 826 格。可在全书搜索汉字、西夏字和旧稿异读。每条可查原图、来源和分栏编号。</p>
+<div class="tabs"><button data-grid="5.1.0">西夏文序首栏</button><button data-grid="14.4.4">申酉缺文</button><button data-grid="33.1.2">閤門司补录</button><button data-grid="40.3.1">貧的两读</button><button data-save="raw5">导出 2,914 条原栏定位</button></div>
+<details id="alltext5"><summary>展开全书连续转写稿　／　按图号阅读</summary><div id="continuous5"></div></details>
+<details id="holes5"><summary>对照书影看四处方框</summary>
+<p>本稿显式留有四个方框，左注三个，右注一个。这里只统计已经标出的疑字，少刻、漏录、试读和异本分歧另看各格校记。</p>
+<div class="tabs"><button data-grid="12.1.2">图 12 右注</button><button data-grid="32.6.2">图 32 左注</button><button data-grid="35.5.2">图 35 左注</button><button data-grid="40.6.3">图 40 左注</button></div></details>
+<details><summary>底本、异本和转写符号</summary>
+<p>底本为清光山西厳寺、国文学研究资料馆所藏<a href="https://doi.org/10.20730/100354804">贻安堂本《番汉合时掌中珠》</a>（CC BY-NC 4.0）。收入 <a href="https://huggingface.co/datasets/FlagRain/TangutOCR-Bench/tree/fe7c0abadff5d96b3b6c6935a45b623a6e894510">FlagRain · TangutOCR-Bench</a> 的 luo_preface、luo_glossary 校录。与书影做灰度图像匹配并重排为本谱的 844 个位置，原始行号可复查。序文 248 字，正文分栏含西夏字 3,924 个。每个图号比数据页号大一。原条数、版面格数、词数与字数各有不同。</p>
+<p>俄藏对读采用 zzz_wb 所录《俄藏黑水城文献》第十册第 27–62 页，同一叶号主体及相同汉词或相同西夏词的项目列作对照。706 格可列俄藏参考条目，部分仅为同词。另检 zzz_typeset 研究排印本作索引线索。三种资料可能沿用同一套转写，不当作三次独立识字。本页限非商业学术研究使用，未收录俄藏影印图。汉文序与分栏稿所缺的汉文小字沿用原谱初录，旧稿末段参照 <a href="https://github.com/mkpoli/tangut-input/tree/62220c2b2816d796bfdafc94b9c02b39b326d2a4/data/readings/cells">mkpoli 的试读</a>。</p>
+<p>录为前人分栏录文，初为本谱汉文初录，校为据图修订，俄为俄藏异本补读，试为前稿试读，拟为据近形与音义暂拟，空为原空或不适用，题为编者描述。斜线表示合格内分词。方框表示字形待定。正文 822 格有西夏词字，812 格有西夏字注汉音。15 格至少有一栏参用俄藏补文。另有 4 格左注暂拟，2 格左注沿用旧读。点开旧读可查版本分歧。</p>
+<p>图 9 题句只见汉文。图 14 两处词栏原空，保留空栏并附异本。图 30 八瓣咒轮保留原图，未定读序。图 42 起为近代跋、正误表和补遗表等附录，未并入辞书正文。全书已做连续校读稿，仍有残形、错分和异体待核。机器候选不计入录文。</p>
+</details>

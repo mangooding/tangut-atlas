@@ -1,0 +1,34 @@
+"""Build the offline atlas with Python 3.10+ and the public TSV files only."""
+from pathlib import Path
+import csv
+import json
+
+ROOT = Path(__file__).resolve().parents[1]
+TABLES = (
+    "inventory addition substitution near review proposals control "
+    "cuts fanqie heads related palm_refs witness"
+).split()
+
+
+def rows(name):
+    with (ROOT / 'data' / (name + '.tsv')).open(encoding='utf-8-sig', newline='') as f:
+        reader = csv.reader(f, delimiter='\t')
+        size = len(next(reader))
+        for row in reader:
+            if len(row) != size:
+                raise ValueError(f'Check {name} line {reader.line_num}')
+            yield row
+
+
+def build():
+    data = {name: list(rows(name)) for name in TABLES}
+    for name, n in [('inventory', 6177), ('review', 409), ('proposals', 24), ('control', 90)]:
+        if len({r[0] for r in data[name]}) != n:
+            raise ValueError(f'Check {name} and update the edition counts')
+    src = Path(__file__).with_name('viewer.html').read_text('utf-8-sig')
+    payload = json.dumps(data, ensure_ascii=False, separators=(',', ':')).replace('<', r'\u003c')
+    (ROOT / 'index.html').write_text(src.replace('<!--TABLES-->', payload), encoding='utf-8', newline='\n')
+
+
+if __name__ == '__main__':
+    build()

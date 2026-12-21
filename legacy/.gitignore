@@ -1,0 +1,21 @@
+# Historical data and local builds must stay out of the public repository.
+__pycache__/
+node_modules/
+output/
+.tangut/
+*.pdf
+*.png
+*.jpg
+*.ttf
+*.parquet
+*.npy
+*.gz
+*.jsonl
+*.json
+!src/proof26.json
+*.tsv
+!inputs.tsv
+*.txt
+*.html
+!src/read.html
+!src/proof.html

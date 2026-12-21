@@ -1,0 +1,260 @@
+<!doctype html><html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>西夏文造字谱 · 从 6,169 个字形反推</title>
+<style>
+@font-face{font-family:Tang;src:url(data:font/ttf;base64,@@FONT@@) format('truetype');font-display:block}
+:root{--ink:#252f2a;--ink2:#49584e;--muted:#64655c;--thin:#cfcbbd;--paper:#f8f5eb;--card:#fffdf7;--teal:#11665e;--rd:#a33a22;--gold:#aa8340;--song:Georgia,"Songti SC",SimSun,serif;--ui:"Microsoft YaHei","PingFang SC",system-ui,sans-serif}
+*{box-sizing:border-box}body,h1,h2,h3,h4,p,figure,ul,ol,dl,dd{margin:0}body{background:var(--paper);font:16px/1.92 var(--ui);color:var(--ink)}html{scroll-padding-top:18px}a{color:var(--teal);text-underline-offset:.24em}button,input,select{color:inherit;font:inherit}button,select,summary{cursor:pointer}button{background:transparent;border:0;padding:0}button:focus-visible,summary:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-offset:2px}button:hover,a:hover{color:var(--rd)}.t{font-family:Tang;font-weight:400;line-height:1.08}svg.t{display:inline-block;width:1em;height:1em;vertical-align:-.14em}.wrap{max-width:1090px;width:90%;margin:auto}.bank{position:absolute;width:0;height:0;overflow:hidden}header,footer,.spread{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}header,footer{padding:17px 0;border-bottom:1px solid var(--ink);font-size:13px;letter-spacing:.08em}nav{display:flex;gap:23px}header a,footer a{text-decoration:none;color:inherit}
+.intro{padding:45px 0 26px;display:grid;grid-template-columns:1.1fr 1fr;gap:38px;align-items:center}h1,h2,h3,h4{font-family:var(--song);font-weight:700;line-height:1.42}h1{font-size:clamp(43px,5.35vw,72px);letter-spacing:.04em;margin:8px 0 5px}h2{font-size:clamp(27px,3.3vw,39px);margin:6px 0 18px}h3{font-size:23px;margin:14px 0 8px}h4{font-size:20px}p+p{margin-top:13px}.eyebrow{font-size:13px;letter-spacing:.12em;font-weight:bold;color:var(--rd)}.lead{font-size:17px;line-height:2}.lead strong,.teal{color:var(--teal)}.small,figcaption{font-size:14px;line-height:1.88;color:var(--muted)}.red{color:var(--rd)}.mid{max-width:800px;margin-inline:auto}.panel{background:var(--card);border-block:1px solid var(--thin);padding:27px 32px}.ink{--new:var(--rd)}.art{display:flex;align-items:center;justify-content:center;gap:2%;padding:12px 0}.art .character{width:17.5%;max-width:155px}.art .arrow{padding-bottom:55px;font-size:28px;color:#b5aa92}.character{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:7px;min-width:0}.character .t{font-size:clamp(54px,8vw,100px)}.character b{font:700 19px/1.4 var(--song)}.character small{font:13px/1.4 var(--ui);color:var(--muted)}.character .sep{font-size:13px;color:var(--rd);display:inline-flex;align-items:center;gap:5px}.character .sep .t{font-size:22px}.character:first-child .sep{color:var(--muted)}.art .from{border-right:1px dashed var(--thin);padding-right:15px}.switch,.outline{border:1px solid #aba99b;padding:6px 12px;font-size:14px;line-height:1.5;border-radius:3px}.switch[aria-pressed=true]{color:var(--teal);border-color:var(--teal)}.switch:before{content:"○";display:inline-block;margin-right:6px}.switch[aria-pressed=true]:before{content:"●";color:var(--rd)}.hint{text-align:center;margin:15px 0 0}
+section{padding:48px 0;border-bottom:1px solid var(--thin)}.kicker{color:var(--rd);font:600 13px/2 var(--ui);letter-spacing:.12em}.kicker:before{content:"";display:inline-block;vertical-align:middle;width:25px;height:2px;background:currentColor;margin-right:12px}.intro .small{margin-top:10px}.strip{display:grid;grid-template-columns:repeat(4,1fr);margin-top:29px;border-top:2px solid var(--teal);padding-top:12px;gap:20px}.strip .num{font:39px/1.35 Georgia,serif;display:block;color:var(--teal);font-variant-numeric:lining-nums}.strip small{font-size:13px;color:var(--muted)}.strip b{display:block;font-size:16px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0 15px}.tabs button{font-size:14px;padding:7px 15px;border:1px solid var(--thin);background:var(--card);border-radius:3px}.tabs button[aria-pressed=true],.primary{background:var(--teal);color:white;border-color:var(--teal)}.primary:hover{color:white;background:#204c46}.one{display:grid;grid-template-columns:1fr 1.1fr;gap:36px;align-items:center}.one .art .character{width:auto;flex:1}.one .character .t{font-size:clamp(52px,6.7vw,89px)}.one .character .sep .t{font-size:21px}.one .character b{font-size:17px}.route{margin-block:18px}.route .name{font-size:15px;line-height:1.8;color:var(--teal);margin-bottom:12px;font-weight:bold}.route p{font-size:16px;line-height:1.95}.route p+p{margin-top:12px}.subroute{border-top:1px dashed var(--thin);padding:15px 0 0;margin:18px 0 0}.note{font-size:15px;color:#3e5244;margin:22px 0 0;border-left:3px solid var(--teal);padding:6px 18px}.half{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 36px}.half p{font-size:15px}.edge{display:flex;align-items:center;justify-content:center;gap:9px;padding:12px 0}.edge .character{flex:1}.edge .character .t{font-size:clamp(41px,5vw,76px)}.edge .character b{font-size:16px}.edge .character small{font-size:12px}.edge>span{color:#938566}.edge .character .sep .t{font-size:21px}.minihead{display:flex;justify-content:space-between;gap:16px;align-items:center;margin:7px 0 15px;flex-wrap:wrap}.minihead h3{margin:0}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(100px,1fr));gap:8px;margin-top:14px}.tile{background:var(--card);border:1px solid var(--thin);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;min-height:120px;padding:13px 5px}.tile.selected,.tile:hover{border-color:var(--teal);color:var(--teal);background:#edf0e6}.tile .t{font-size:45px}.tile b{font:600 16px/1.5 var(--song)}.tile small{font:12px/1.5 var(--ui);color:var(--muted)}.tier{margin:12px 0 22px}.tier .tiles{grid-template-columns:repeat(5,1fr)}.tier .t{font-size:54px}.tier .tile{padding:17px 4px}.tier .tile b{font-size:18px}.tier.large .tiles{grid-template-columns:repeat(auto-fit,minmax(110px,1fr))}.tier.large .t{font-size:40px}.tier.large .tile b{font-size:15px}.tiny{font-size:12px;color:var(--muted)}
+.board{background:#eeefe5;padding:22px 24px;border-top:2px solid var(--teal);margin:18px 0}.lookup{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.lookup input,.lookup select{background:var(--card);border:1px solid #aba999;padding:8px 11px;min-width:0;font-size:15px;border-radius:2px;height:45px}.lookup input{flex:1;min-width:min(100%,230px);font-family:var(--ui),Tang}.lookup select{max-width:100%}.lookup button{height:45px}.pages{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin:14px 0 0}.pages button{color:var(--teal)}button:disabled{color:#8b9088;cursor:default}.item{display:grid;grid-template-columns:minmax(130px,185px) 1fr;gap:24px;align-items:center;margin-top:24px;padding-top:25px;border-top:1px solid var(--thin)}.bigt{width:100%;line-height:1;text-align:center;font-size:clamp(92px,12vw,140px)}.shadow{display:block;font:12px/1.6 var(--ui);color:var(--muted);text-align:center}.item h3{margin:0 0 8px}.ids{font:32px/1.6 Tang,"SimSun",serif;overflow-wrap:anywhere}.chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 15px}.chip{border:1px solid #cecabb;background:var(--card);padding:5px 8px;display:inline-flex;align-items:center;gap:7px;text-align:left;font-size:13px;line-height:1.5}.chip .t{font-size:31px}.chip .t.frag{font-size:22px;color:var(--rd)}.chip.exact{border-color:#72a99d}.chip em{font-size:12px;color:var(--teal);font-style:normal}.explain{font-size:14px;line-height:1.85;margin:11px 0;color:#4c584d}.shared{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.shared .t{font-size:31px;line-height:1.3}.shared button{border-bottom:1px solid var(--thin);padding-inline:4px}.trace{padding-top:20px}.trace h4{font-size:18px}.tile .noglyph,.noglyph{font:13px/1.5 var(--ui);color:var(--muted)}.filters{font-size:14px;line-height:1.8;color:var(--muted)}
+details{margin:18px 0 0;border-top:1px solid var(--thin);padding:14px 0 3px}summary{font-size:16px;color:var(--teal);font-weight:600}details p,details li{font-size:15px;line-height:1.88}details p{margin:11px 0}details ol{padding:0 0 0 1.5em}details li{margin-top:9px}.tbl{overflow:auto;margin-top:12px}table{width:100%;border-collapse:collapse;white-space:nowrap;font-size:14px;font-variant-numeric:tabular-nums}th,td{padding:10px;border-bottom:1px solid var(--thin);text-align:right}th{background:#e4e9e0}td:first-child,th:first-child{text-align:left}pre{padding:14px;background:#f1efe4;font:13px/1.75 Consolas,monospace;overflow:auto;max-height:400px}footer{border:none;padding:22px 0 38px}.summary{font:600 22px/1.78 var(--song);color:var(--teal);padding:16px 0}
+@media(max-width:900px){.intro,.one{grid-template-columns:1fr;gap:13px}.intro{padding-top:30px}.panel{padding:22px}.strip{gap:11px}.strip b{font-size:14px}.one .art{max-width:630px;margin:auto}.one .character .t{font-size:72px}.one .character{min-width:90px}.half{gap:17px}.art .character .t{font-size:8.7vw}.art .character .sep .t{font-size:20px}.character b{font-size:16px}.art{gap:10px}.one .art .character .t{font-size:10vw}.edge .character small{font-size:11px}.art .arrow{font-size:22px}.one .art .character .sep .t{font-size:20px}}
+@media(max-width:670px){body{font-size:15px}.wrap{width:90%}header,footer{font-size:12px;letter-spacing:0}header{gap:9px;padding:13px 0}nav{gap:11px}header span{font-size:12px}h1{font-size:42px}.intro{padding-top:25px}.lead{font-size:16px}.panel{padding:16px 8px}.panel .small,.panel .minihead,.route p,.route .name{margin-inline:6px}.strip,.half{grid-template-columns:1fr 1fr}.strip{gap:12px 17px}.strip .num{font-size:32px}.strip small{font-size:12px}.half{grid-template-columns:1fr}.art{gap:5px}.art .character{width:19%}.character b{font-size:15px}.character small{font-size:11px;white-space:nowrap}.art .character .t{font-size:11.2vw}.art .from{border:0;padding:0}.art .arrow{font-size:13px}.character .sep{font-size:11px}.character .sep .t,.art .character .sep .t{font-size:16px}.one .art .character .t{font-size:14vw}.one .art .character{min-width:0}.one .art .character .sep .t{font-size:16px}.one .art{max-width:100%;width:100%}.one .character b{font-size:14px}.one .art .arrow{padding-bottom:50px}.one{grid-template-columns:minmax(0,1fr)}.tier .tiles,.tiles,.tier.large .tiles{grid-template-columns:repeat(3,1fr)}.tile,.tier .tile{padding:9px 3px;min-height:110px}.tier .t,.tile .t{font-size:40px}.tier .tile b{font-size:16px}.tile small{font-size:11px}.board{padding:15px 12px}.tabs button{padding:6px 10px;font-size:13px}.tabs{gap:6px}.item{grid-template-columns:80px 1fr;gap:14px}.item .bigt{font-size:77px}.item h3{font-size:20px}.ids{font-size:25px}.lookup input{flex-basis:100%}.lookup select{flex:1}.edge .character .t{font-size:13vw}.edge .character small{font-size:11px}.edge .character b{font-size:15px}section{padding:35px 0}.route p{font-size:15px}.small,figcaption{font-size:13px}.art.hero .character small{font-size:10px}.hint{font-size:12px}.minihead h3{font-size:19px}.minihead{gap:10px}.summary{font-size:19px}.num{font-size:31px}.item>div{min-width:0}.note{padding-inline:12px}.half .panel{padding-inline:13px}}
+@media print{.switch,nav,.lookup,.pages,.outline,.tabs,footer{display:none}section,.intro{padding:18px 0}body{background:white}figure,.panel,.board,.tile,.item{break-inside:avoid}h2,h3,h4{break-after:avoid}}
+.one .art{gap:5px;width:100%;max-width:100%}.one .art .character{min-width:0}.one .art.five .character .t{font-size:clamp(36px,5vw,65px)}.edge .character{min-width:0}.edge{gap:5px}.one .art .arrow{font-size:19px}.one{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}.chips details{width:100%}.one .art .character .sep .t{font-size:16px}@media(max-width:900px){.one{grid-template-columns:minmax(0,1fr)}.one .art .character .t{font-size:min(14vw,82px)}.one .art.five .character .t,.edge .character .t{font-size:min(10vw,65px)}.one .art .character .sep .t{font-size:16px}}@media(max-width:490px){.one .art,.edge{gap:3px}.one .art .arrow,.edge .arrow{font-size:13px}.one .art .character small,.edge .character small{font-size:10px}.art.hero{gap:2px}.art.hero .character .sep{font-size:10px}.hero .character b{font-size:14px}.art.hero .character .sep .t{font-size:15px}.one .art .character b{font-size:13px}}
+</style></head>
+<body id="top"><svg class="bank" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>@@FIG@@</defs></svg>
+<main class="wrap">
+<header><span>西夏文字考察　卷二</span><nav><a href="#roots">候选字</a><a href="#cases">衍生路径</a><a href="#find">查字</a><a href="#method">方法</a></nav></header>
+<div class="intro">
+<div><div class="eyebrow">黑水城字书　／　字形、字音与先后</div><h1>西夏文造字谱</h1></div>
+<div><p class="lead"><strong>可以反推出一批字共用的底形，逐步重建可能的造法。</strong>要证明哪个字最早写成，还需要时代早晚不同的实物。本页也用十一世纪的西夏钱文检验了筛选方法。</p><p class="small">检索范围涵盖 6,169 条编码记录。点击任一例字，查看它在字表中的位置、全形增件关系和可用的读音证据。</p></div>
+</div>
+<figure class="panel ink" id="start">
+<div class="minihead"><h3>一个底形，四种添法</h3><button class="switch" aria-pressed="true" data-ink="start">标出新增部分</button></div>
+<div class="art hero" id="hero"></div>
+<figcaption class="hint">五字同在《同音》Ⅴ·5，《文海》平声卷同属 64.163 反切组，龚氏拟音均为 kjụ¹。朱色为比左端字多出的部分。</figcaption>
+</figure>
+<div class="mid" style="margin-top:26px">
+<p>试着遮掉四个右侧字的朱色部分。余下的结构都能和左端的“鹦鹉”对上。橘、土地、姓氏和寒冷没有显眼的共同意义，却保留了同一个读音。这是我在全表比对中找到的最清楚的一例。</p>
+<p><b>有两种历史都能留下眼前这排字。</b>一种是先有写“鹦鹉”的字，造其他字时借用它的声音。另一种是先有一套代表这个音的共同形体，分写几个词时，只有一个词用原形。现有数据支持这组字共享表音材料，暂时分不出哪种历史为真。这里的“鹦鹉”等是字典简义，可能仅对应多音节词中的一个字。</p>
+</div>
+<div class="strip"><div><span class="num">5,989</span><b>进入主比较的字形</b><small>保留另 180 条供核查</small></div><div><span class="num">2,327</span><b>全形再加一个部件</b><small>其中 261 对《同音》同类</small></div><div><span class="num">694</span><b>同类且只换一件</b><small>并列展示，不强定方向</small></div><div><span class="num">5</span><b>优先复核的表音底形</b><small>跨三种规则、两部字书</small></div></div>
+<section id="roots">
+<div class="kicker">一　最早的字怎样找</div><h2>哪些字反复用作表音的底形</h2>
+<div class="tabs" id="rtabs" role="group" aria-label="候选名单"><button aria-pressed="true">形音筛选 · 5</button><button>三种规则都入选 · 11</button><button>较宽规则 · 27</button><button>文献提出的起点 · 3</button><button>单部件写法 · 28</button></div>
+<div id="rdesc" class="filters"></div><div class="tier" id="roster"></div>
+<div class="mid">
+<p>我的第一道筛选只看结构，寻找没有更小整字前项、却能在至少两个更大字中完整保留的形体。再要求这些较大的字与它在《同音》中同属一小类。按较宽的拆分规则，得到 <b>27</b> 个。把三套规则的结果取交集，留下 <b>11</b> 个。最后要求每套规则中至少有两对同时得到《文海》相同反切分组的支持，剩下 <b>5</b> 个。</p>
+<p>这五个字尤其值得拿去核查早期写本。但其中甚至有一个译音字。它提醒我们，这个方法擅长找到多次用来写同音词的形体，不能由此断定它们在创制初年就已经存在。</p>
+<p class="note">三个数字容易混淆。“人”只有一个编码部件，在增件图中可以直接连出 255 个字，只有一对符合《同音》同类条件。龚煌城讨论的第一个“七”则一条增件边也没有。形体常见、能提示读音、属于早期造字起点，是三种不同性质。</p>
+</div></section>
+<section id="cases">
+<div class="kicker">二　逐字向前推</div><h2>把每一步摊开，看看哪一笔有证据</h2>
+<p class="filters">每条路径都注明依据和反向解释。箭头指本页尝试的构造顺序。先后未证实的同形关系仍可逆读。</p>
+<div class="tabs" id="ctabs" role="group" aria-label="切换案例"><button aria-pressed="true">一　舌与酸醋</button><button>二　两个七</button><button>三　憎恶与苦</button><button>四　折断到切割</button><button>五　连续两次借音</button><button>六　用最长链反证</button></div>
+<div id="casebox" class="ink"></div>
+<div class="spread"><button id="prevcase" class="outline">← 上一条</button><span id="casecount" class="small"></span><button id="nextcase" class="outline">下一条 →</button></div>
+</section>
+<section id="find">
+<div class="kicker">三　全部记录可查</div><h2>从一个字出发，向两头查</h2>
+<p class="filters">可输入西夏字、部件、U+18525、L0351、S1064、拟音或字书位置。中文只检索本页核过的 227 条提示词。空缺保留原字和索引，不为它们编造释义。</p>
+<div class="board">
+<div class="lookup">
+<input id="q" type="search" aria-label="查找字形及编号" placeholder="试试输入　舌、切割、64.171、L0351" autocomplete="off">
+<select id="scope" aria-label="限制范围"><option value="all">全部 6,169 条</option><option value="top">五个优先候选</option><option value="all3">三种规则共同选出</option><option value="loose">较宽规则候选</option><option value="start">有后项而无前项 · 628 字</option><option value="add">有全形增件关系</option><option value="swap">有同音换件关系</option><option value="isolated">两种关系均未找到</option><option value="bad">主比较暂排除</option><option value="sup">补充区</option></select>
+<button class="outline" id="clear">清除</button>
+</div>
+<div class="pages"><span id="tot"></span><button id="back">上一页</button><button id="more">下一页</button></div>
+<div class="tiles" id="results"></div>
+</div>
+<div class="spread" id="entry"><h3>当前字形</h3><button id="undo" class="outline">返回上一个字</button></div>
+<div id="record" aria-live="polite"></div>
+</section>
+<section id="method">
+<div class="kicker">四　检验与局限</div><h2>剩下的字，不能靠一条规则硬接起来</h2>
+<article id="coin" class="panel route" style="margin:24px 0">
+<div class="minihead"><h3>用十一世纪的“大安宝钱”验一验</h3></div>
+<div class="one"><div class="art" id="money"></div><div><div class="name">西夏惠宗大安年间 · 按钱文读序横排</div>
+<p>这四个字在十一世纪后期已用于铸币。把钱文逐字送回筛选程序，四个字都没进入 27 字名单。按本页的增件规则，它们都没有再加一件的后项。“大”和“安”连同音换件关系也没找到。</p></div></div>
+<div class="half subroute"><div><h4>“宝”有一个结构前项</h4><div class="edge" id="baopair"></div><p>从“打击”右边添一件，就能拼出“宝”。二者的拟音和简义差别很大。钱币能证明当时已有“宝”，不能据此把“打击”推到更早。</p></div>
+<div><h4>“钱”有一个同音近形字</h4><div class="edge" id="qianpair"></div><p>两字左边相同，右边不同。《同音》同属Ⅵ·99，《文海》同在杂类卷 M04.223 反切组。钱币只给其中一字提供了时间依据，换件的方向仍然待考。</p></div></div>
+<p class="note">即使某字没有产生任何可识别的后项，它也可能很早就在使用。这里采用<a href="https://babelstone.co.uk/Blog/2007/01/tangut-coins.html">魏安的钱文释读</a>，并参照<a href="https://www.nxkg.org.cn/xueshuyanjiu/506.html">宁夏文物考古研究所的铸期说明</a>。两处换算大安始年相差一年，故只用年号和世纪。上图为规范字转写。</p>
+</article>
+<div class="half">
+<div><h3>哪些关系能在全表中重现</h3><p>5,989 字中，2,774 字能在全形增件图里找到至少一个相邻字。再加同音换件，合计覆盖 3,408 字。另有 2,581 字在这两项规则下没有连线，可能涉及省形、位置变体、异读、词义关联或其他方法。不能把它们全部归为初文。</p>
+<p>在有前项的 2,146 个字里，181 个有两个或更多可能前项。单看能否拆出来，仍然会多解。对这些字，检索器保留全部合格前项。</p></div>
+<div><h3>同音关系会不会只是碰巧</h3><p>2,327 对增件关系里，两端有可用《同音》小类的共 1,457 对，其中 261 对同类。保留较小字，把较大字换成声母大类和完整布局都相同的任意可比字，按每组实有比例算，预期约 27.3 对同类。</p>
+<p>这个差距使“部分增件利用了旧音”值得认真考虑。字书可能集中编排形近的字，同源词和同一字反复配对也会影响结果。这项比较不给每条边赋予字源概率。</p></div>
+</div>
+<div class="mid">
+<details><summary>查阅筛选口径、分母和三组结果</summary>
+<p>主区 U+17000 至 U+187F7 共 6,136 字，补充区 U+18D00 至 U+18D20 共 33 字。去掉 9 条无法完整解析的拆分式，其中 1 条含问号、8 条运算符与参数不合。按韵书索引另置 170 条指向其他正字的记录。另有两个编码的拆分式完全相同，保守起见都不作为独立样本，其中一个已在异体中。合并排除 180 条，余 5,989 条。这里排除只为统计，全部记录可查。</p>
+<p>每次只增加一个现代 IDS 部件。甲法要求二分结构中一支为单个部件，另一支就是已收字的完整拆分。乙法允许三分结构在一端加一件，将其余相邻两块按原轴合读。丙法再允许同一方向连排的括号写法不同。全程保持顺序，左右与上下不混合。表中“前项”只在当次规则内检查。</p>
+<div class="tbl"><table><thead><tr><th>匹配规则</th><th>增件字对</th><th>有前项的字</th><th>两条同类</th><th>两书同时满足</th></tr></thead><tbody><tr><td>甲　二分</td><td>1,377</td><td>1,343</td><td>13</td><td>6</td></tr><tr><td>乙　含三分</td><td>2,275</td><td>2,100</td><td>25</td><td>11</td></tr><tr><td>丙　同轴合读</td><td>2,327</td><td>2,146</td><td>27</td><td>12</td></tr><tr><td>三次都入选</td><td>—</td><td>—</td><td>11</td><td>5</td></tr></tbody></table></div>
+<p>放宽规则后，原来没有前项的字也可能找到前项，因此三张名单并不严格嵌套。把丙法入选门槛从两条同类放到一条，候选增加到 162 个。提高到三条则剩 3 个。五个优先候选是按本文设定的规则选出的，不能当作总体基字数的估计。</p>
+<p>《同音》只用新版索引中有位置、字头只出现一次、声母大类明确且小类为数字的记录。D、问号、缺项和多条记录均不作相同小类的依据。主样本可比 4,537 字。同类并不保证声调完全相同。《文海》要求两字都唯一对应一个字头，且其 via 字段指向同一非空反切条目。两书的编纂传统可能有关联，不能当成独立实验。</p>
+<p>同音换件要求原始 IDS 至少含两个部件，结构和顺序一致，只替换一个叶部件，且《同音》同一小类。共 694 对，涉及 1,043 字。只在增件图上推算路径长度，不在对换关系上强行指定先后。</p>
+<p>对照计算逐对保留前字，按后字的《同音》声母大类和 IDS 运算符模板取候选集合，包含原后字。对集合内与前字同小类的比例求和。各条增件关系共享不少字形，无意把它们假设为互相独立的历史事件。</p>
+</details>
+<details><summary>为什么《文海》网络的 1,389 个基本字不能直接当成初稿</summary>
+<p>张光伟研究了《文海》里的构形解释，用于分析哪些字互相依赖。其 2,970 个节点中检出了 472 个循环，逐轮去掉不再用于解释别字的节点后保留 1,389 个字。这个结果描述特定字书的解释结构。处在互释环中的字不容易被剥离，晚造字也可能保留下来。</p>
+<p>本页所建的是整字增件和同音替换网络，只有案例部分引入文献记载的省形、互释及语义分析。这里没有把全部《文海》构形释文逐字录成数据库，也没有把反切当成构形释文。表中 628 个只有增件出边的字，只是丙法有后项而无前项的字。它们与 1,389 字、28 个单部件字、5 个形音候选既不能相加也不能互换。</p>
+</details>
+<details><summary>来源、原始位置和注释约定</summary>
+<ol>
+<li>龚煌城，<a href="https://www11.ihp.sinica.edu.tw/storage/w2_file/3487kUPGXLm.pdf">《西夏文的意符与声符及其衍生过程》</a>，1985，719—758 页。三个起点见 750 页，憎恶见表 1，酸醋见表 9，七见表 11，舌与甜的方向争论见表 13 及 744—745 页。<a href="https://toaj.stpi.niar.org.tw/index/journal/volume/article/4b1141f990d0597a0190d878a7e00031">期刊索引</a>。案例叙述区分龚氏分析与本页重新比对。</li>
+<li>张光伟，<a href="https://www.dhcn.cn/dhjournal/202201/20374.html">《西夏文字典〈文海〉的网络分析》</a>，2022。聂鸿音，<a href="https://www.nlc.cn/pcab/gjbhzs/sc/20181203_174338.shtml">《西夏字是怎样构成的？》</a>，有关助记、字源及循环的限制。</li>
+<li>Andrew West，<a href="https://babelstone.co.uk/Tangut/TangutIDS.txt">唐古特文 IDS</a>、<a href="https://babelstone.co.uk/Tangut/WenhaiUnicode.html">《文海》字头位置</a>及<a href="https://babelstone.co.uk/Tangut/XHZD_2008_Definitions.txt">《夏汉字典》英文检索表</a>。L 为李范文《夏汉字典》2008 年版编号，S 为索夫罗诺夫字序。中文为对照时选用的简义，非完整释文，个别词只取该字所参与词的义项。</li>
+<li><a href="https://github.com/nkay0/Tangut-rhyme-dictionaries-data">nkay0，西夏语韵书数据</a>。依新版《同音》小类、位置和异体参照，列出小类号时沿用该版。两版《同音》的编号不能混用。</li>
+<li>Mathieu Beaudouin，<a href="https://doi.org/10.5281/zenodo.23956653">The Digital Wenhai 1.2</a>，<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>。经 <a href="https://github.com/mkpoli/tangut-input/tree/main/app/data">mkpoli / tangut-input</a> 提取位置和反切关系，并与字形数据重新配对。M 为杂类卷，平声卷不加前缀。上声卷亡佚，缺录的形体也可能很早。</li>
+<li>拟音据 <a href="https://github.com/semakosa/tangut-pronunciation-db">Tangut Pronunciation Database</a> 经上一项 entries 表的 gong_huangcheng 栏。1、2 表示两个调类。字形、拟音和字典条目并非一一对应。现代字体的书写差异不单独立为古代构件。</li>
+<li>补充区据 <a href="https://www.unicode.org/iso10646/edition7/charts/blocks/U18D00.pdf">编码字形表</a>及 tangut-supplement 数据。页面内置 <a href="https://github.com/google/fonts/tree/main/ofl/notoseriftangut">Noto Serif Tangut</a>。其中 24 个补充区字超出了该字体的覆盖范围，页面显示码位和部件，字样可查原表。例图朱色手工标示笔画，着色不表示出土异文。</li>
+</ol></details>
+<details><summary>把数据带走，或复核统计代码</summary><p>导出使用本页嵌入的结果，离线可用。字表含全部记录，关系表仅含机器匹配，候选表按丙法筛出并标注其他两次结果。下方代码及校验值用于在同一数据版本上复算。</p>
+<div class="tabs"><button data-save="nodes">导出字表</button><button data-save="edges">导出关系表</button><button data-save="rank">导出候选字</button></div>
+<p>输入文件按下列校验值区分。TangutIDS.txt、rhyme.csv、xh.txt 分别为第 3 项 IDS、第 4 项 CSV 和第 3 项英文索引。sup、ids、entries、wenhai 依次来自第 5 项目录中的 tangut-supplement、tangut-identifiers、tangut-entries、tangut-wenhai 四份同后缀文件。仅使用 Python 标准库。</p><pre>@@HASH@@</pre><pre>@@SOURCE@@</pre></details>
+<details><summary>字体许可</summary><pre>@@OFL@@</pre></details>
+<p class="summary">最值得继续寻找的实物，是同一个词在两份有先后年代的文书中，早本借写、晚本添件分写的证据。那样的一对字，比再多找一百组形似关系，更能说明造字方向。</p>
+</div></section>
+<footer><span>西夏文造字谱　·　假说与可复核数据</span><a href="#top">回到开头 ↑</a></footer></main>
+<script>
+'use strict';
+const DB=@@DATA@@;
+const $=id=>document.getElementById(id),list=DB.nodes,edges=DB.edges,dict=new Map(list.map(a=>[a[0],a])),ids=x=>dict.get(x),code=x=>'U+'+x.codePointAt(0).toString(16).toUpperCase();
+const head=x=>ids(x)[3].split(',')[0]||code(x),gl=x=>ids(x)[4]||head(x),ty=(x,y)=>!!ids(x)[6]&&ids(x)[6]===ids(y)[6],wh=(x,y)=>!!ids(x)[9]&&ids(x)[9]===ids(y)[9];
+const esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const hist=[],tab=(el,ix)=>[...$(el).children].forEach((b,i)=>b.setAttribute('aria-pressed',String(i===ix)));
+const G=new Map(list.map(([x])=>[x,{up:[],dn:[],side:[],variants:[]}]));
+for(let e of edges){G.get(e[0]).dn.push(e);G.get(e[1]).up.push(e)}
+for(let [x,y] of DB.swap){G.get(x).side.push(y);G.get(y).side.push(x)}
+for(let r of list)for(let v of r[11])if(G.has(v))G.get(v).variants.push(r[0]);
+const graph=x=>G.get(x);
+function tx(x,mark=false){
+ if(ids(x)?.[16])return '<span class="noglyph">'+code(x)+'</span>';
+ const id='p'+x.codePointAt(0).toString(16);
+ return mark&&$(id)?'<svg class="t" aria-label="'+x+'" viewBox="0 0 1000 1000"><use href="#'+id+'"/></svg>':'<span class="t">'+x+'</span>'
+}
+const glyph=(x,remark='',txt='',mark=true)=>'<button class="character" data-x="'+x+'" title="查 '+head(x)+' · '+code(x)+'">'+tx(x,mark)+'<b>'+gl(x)+'</b><small>'+(txt||head(x))+'</small>'+(remark?'<span class="sep">'+remark+'</span>':'')+'</button>';
+const chip=(x,note='',hit=false)=>'<button data-x="'+x+'" class="chip '+(hit?'exact':'')+'">'+tx(x)+'<span>'+gl(x)+'</span>'+(note?'<em>'+note+'</em>':'')+'</button>';
+const tg=x=>'<span class="t frag">'+x+'</span>';
+const sw=(id,label='标出变化')=>'<button class="switch" data-ink="'+id+'" aria-pressed="true">'+label+'</button>';
+function line(s,notes=[],suffix=[],mark=true,arrow='→'){
+ return [...s].map((x,i)=>glyph(x,notes[i]||'',suffix[i]||'',mark)).join('<span class="arrow">'+arrow+'</span>')
+}
+$('hero').innerHTML=[...'𘔥𗟐𗗒𗔵𗎗'].map((x,i)=>glyph(x,['底形','上添 '+tg('𘡩'),'上添 '+tg('𘡓'),'上添 '+tg('𘡊'),'左添 '+tg('𘠱')][i],ids(x)[8])).join('');
+$('hero').firstChild.classList.add('from');
+$('money').innerHTML=[...'𘜶𗵐𘏨𘔭'].map(x=>glyph(x,'','',false)).join('');
+$('baopair').innerHTML=line('𘎢𘏨',[],[],false);
+$('qianpair').innerHTML=line('𘔭𘔪',[],[],false,'↔');
+const origin='𗘋𗢯𗎃';
+const rd=[
+ '三次筛选都能找到至少两个全形保留的较大字，每一对都在《同音》同一小类，又共用《文海》同一条反切。下列数字按较宽规则计算，点击看实际字对。',
+ '三种结构规则均筛出这 11 个字。只用《同音》分组确认，各字书音类覆盖不同，缺录也会让字落选。',
+ '按较宽规则，每个候选没有可匹配的更小整字前项，至少有两个同小类的增件字。这份名单中有些依赖三分结构或同轴合读。',
+ '龚煌城 1985 年论文第 750 页提出的三个起首字。不同于本页的机器筛选，它们涉及省形、替换和语义推断。第二节分别讨论它们，点击字形可核查全表位置。',
+ '在这版 IDS 表里，一个编码部件就足以写出的 28 个整字。这只是当前拆分的终点。位置变体另编码时，可能漏掉一些派生关系。'
+];
+function tile(x,note=''){return '<button class="tile" data-x="'+x+'">'+tx(x)+'<b>'+gl(x)+'</b><small>'+note+'</small></button>'}
+function roots(i){
+ tab('rtabs',i);$('rdesc').textContent=rd[i];
+ const sub=list.filter(r=>[r[14]===7,r[13]===7,!!(r[13]&4),origin.includes(r[0]),r[12]===1&&!r[10]][i]);
+ $('roster').classList.toggle('large',sub.length>5);
+ $('roster').innerHTML='<div class="tiles">'+sub.map(([x])=>tile(x,i>2?head(x):head(x)+' · '+graph(x).dn.filter(([a,b])=>ty(a,b)).length+' 对')).join('')+'</div>'
+}
+const routedata=[
+ ['舌头、味觉与酿造','龚氏所拟起点 · S3909','𗢯𗤰𗒴',['起点','右添 '+tg('𘠱'),'上添 '+tg('𘡊')],['舌 · L3190','L2739','L4988'],
+ '“舌”的两个部件在“酸／醋”的左、中两处保留，再把整个“酸／醋”放到下方，添上部，得到“酿制”。后一步与龚氏表 9 转录的《文海》说解相符。另有“酒曲”，保留“酸／醋”后两件，把左端换成与谷物有关的形体。',
+ '争议在起点。龚氏认为从感觉器官扩展到味觉较合理。按《文海》“舌”条的解释，反而要先从“甜”取一部分来讲“舌”。选择“舌”作起点可解释多个味觉词，但单凭这个优点不能证明它最早。',
+ '<div class="half"><div><h4>由“甜”解释另一个“甜”</h4><div class="edge">'+line('𗗘𗋔',[],[],false)+'</div><p>在左侧加一件。两个字意义相近，读音不同。</p></div><div><h4>由“淡”也能拼出同一个字</h4><div class="edge">'+line('𗉼𗋔',[],[],false)+'</div><p>在右侧加一件。这条路在结构上同样走得通。龚氏表 13 所引“甜”条选择了前一种整字。</p></div></div><div class="chips">'+chip('𘌍','对照酒曲')+chip('𗋮','对照蜜')+chip('𗗠','对照舔')+'</div>'],
+ ['从“七”到“青”，再到“湿”','龚氏所拟起点 · S5412','𗘋𗘎𗘍𗋯',['取右部','移到左侧','同音换形','再加左件'],['69.231','87.272','87.273','L2011'],
+ '先把甲右侧的部件放到乙左侧。两个“七”读音不同，联系在意义。乙与“青”共用左件，且在《同音》Ⅴ·14 和《文海》平声卷 87.261 反切组内相遇，可尝试以音联系。接着把“青”的三个横向部件原序保留，左边添一件写“湿”。',
+ '《文海》的两个“七”彼此借用对方的部分来讲解。龚氏根据对称等特征提出甲先乙后。把乙的左部重复一次并在中间插一竖也能造甲，故首步可倒转。“青”与“湿”最后的拟音调类不同。参见龚氏表 11 及其讨论。',
+ '前两步含省取与多处变化，机器规则不会把它们自动连上。第三步需要丙法，把横向连续的不同括号写法视为同一排列。'],
+ ['同样的顶件，两次出现','龚氏所拟起点 · S0610','𗎃𗇣',['左部保留','上添 '+tg('𘠛')],['L4041','L1524'],
+ '把第一个“憎恶”上方添一件，得到另一个近义写法。现在把底形右部换掉，得到下排的“厌”，又可以添加完全相同的顶件。拟音分别是 kie²、kio² 和 khie¹、khio¹。平行出现的两组关系，比孤立的一对形似字更值得认真考虑。',
+ '这仍容得下两对同时规划，或者先有带顶件的形式再去掉顶件。龚氏表 1 的第 1 字是这里的“憎恶”，第 3 字“厌”才是机器筛出的 27 个局部底形之一。两种方法找到的是同一家族里的不同位置。',
+ '<div class="half"><div><h4>平行的另一对</h4><div class="edge">'+line('𗎍𗇳',['底形','加同一顶件'])+'</div></div><div><h4>沿声音另分两支</h4><div class="edge">'+line('𗎖𗎍𗛦',['添在右','共同底形','添在上'],[],true,'·')+'</div><p>三字同属《同音》Ⅴ·178。苦与菜名分别保留了“厌”的完整结构。</p></div></div>'],
+ ['一条语义连贯的四字链','本次字表筛查 · 人工对照简义','𗍣𗧤𘗋𗃏',['原形','左添 '+tg('𘢌'),'上添 '+tg('𘨝'),'左添 '+tg('𘠁')],['9 画','13 画','20 画','21 画'],
+ '第一步在“折断”左边加一块，原字两件仍紧挨着。第二步把三件全部压到下面，第三步又把上一字整体压向右边。四个字的简义都在折、断、割这一范围内，三步在主比较中各只有一个整字前项。',
+ '这是从全表中筛出的构形假说。四字拟音不同，也没有逐步断代证据。它们可能都从一个与动作有关的共同形体分出。汉语简义把不同的动作都译成“切割”，也可能夸大语义接近的程度。',
+ '对应字序依次为 L4459、L3708、L4999、L3511。三步中第一步需要允许横向三分，后两步仅用二分就能识别。'],
+ ['连续两次增件，读音仍可追踪','本次穷举 · 全部四组','𗀀𗚑𗩄',['底形','上添 '+tg('𘡩'),'左添 '+tg('𘢌')],['L0008','L4099','L2860'],
+ '在 686 条连续两步的增件路径中，四条的三个字始终归在《同音》同一小类。“毒、树名、姓氏”这一条还在《文海》共用反切 56.151。可以推想，写树名加上植物相关形体，再为姓氏增添人旁。也可能两种专名各自利用同音底形。',
+ '注意书里实际次序。姓氏在 56.151，树名在 56.152，毒在 56.161，恰好与按简到繁排列的次序相反。字典里的排位不能代替造字年代。另三条列在下方，“圆、圆、园”末字依龚氏拟音与前两字调类不同。',
+ '<div class="half">'+[['𗇡𘄉𗔣','Ⅸ·10'],['𗙯𗧥𘗌','Ⅸ·12'],['𘍝𘍞𗜂','Ⅷ·96']].map(([s,t])=>'<div><h4>《同音》'+t+'</h4><div class="edge">'+line(s,[],[],false)+'</div></div>').join('')+'</div>'],
+ ['最长的链，为什么反倒不应轻信','反例 · 同样终点有两条路径','𗢨𗢬𗰞𗓰𗽼',[],['L1886','L2063','L0176','L4693','L3584'],
+ '丙法找到两条含五个字的最长路径。它们从“人”开始，在第二步的中间字上分开，随后都汇入“暗、深、洞”。后面三个意义看起来似能连成故事，换个方向也能讲通。',
+ '两个中间字的简义分别是“聚积”和“如何”，都不能自然地解释整条链。两条结构路径都成立，字源关系都欠缺证据。不能把链的长度当成历史可信度，也不能把“人”在大字里反复出现理解为所有相关词都出自“人”。',
+ '<div class="edge">'+line('𗢨𗰓𗰞𗓰𗽼',[],[],false)+'</div>']
+];
+let ci=0;
+function setcase(i){
+ ci=(i+routedata.length)%routedata.length;tab('ctabs',ci);let [title,ev,path,notes,tags,p1,p2,extra]=routedata[ci];
+ $('casebox').classList.add('ink');$('casebox').innerHTML='<article class="route panel"><div class="minihead"><h3>'+title+'</h3>'+(ci<=3?sw('casebox',ci===1?'标示所取部件':'标出新增部分'):'')+'</div><div class="one"><div class="art '+(ci===5?'five':'')+'">'+line(path,notes,tags)+'</div><div><div class="name">'+ev+'</div><p>'+p1+'</p></div></div><p class="note">'+p2+'</p><div class="subroute">'+extra+'</div></article>';
+ $('casecount').textContent=(ci+1)+' / '+routedata.length;
+}
+
+let query='',filtered=list,offset=0,focus='𘔥',stack=[];
+const npage=8, pick=$('scope');
+function search(refresh=true){
+ if(refresh)offset=0;
+ query=$('q').value.trim().toLowerCase();
+ filtered=list.filter(r=>{
+  let x=r[0],g=graph(x),hit=g.dn.length+g.up.length+g.side.length;
+  const ok={all:true,top:r[14]===7,all3:r[13]===7,loose:r[13]&4,start:!g.up.length&&g.dn.length,add:g.dn.length+g.up.length,swap:g.side.length,isolated:!hit&&!r[10],bad:r[10],sup:x.codePointAt(0)>=0x18d00}[pick.value];
+  if(!ok)return false;if(!query)return true;
+  return [x,code(x),r[1],...r.slice(3,10),r[15]].join(' ').toLowerCase().includes(query);
+ });
+ $('tot').textContent=filtered.length+' 条'+(filtered.length?'　'+(offset+1)+'–'+Math.min(filtered.length,offset+npage):'');
+ $('back').disabled=offset===0;$('more').disabled=offset+npage>=filtered.length;
+ $('results').innerHTML=filtered.slice(offset,offset+npage).map(r=>tile(r[0],r[4]?head(r[0]):code(r[0]))).join('')||'<span class="small">没有匹配。试试用字典编号、码位或部件检索。</span>';
+ marksel();
+}
+function marksel(){document.querySelectorAll('button.tile').forEach(b=>b.classList.toggle('selected',b.dataset.x===focus))}
+function show(x,push=true,scroll=true){
+ const a=ids(x);if(!a)return;
+ if(push&&focus!==x)stack.push(focus);focus=x;marksel();
+ $('undo').disabled=!stack.length;
+ const g=graph(x),bad=a[10],ags=[a[13]===7?'三次均入选':(a[13]&4)?'丙法候选':'',a[14]===7?'五个优先候选':'',origin.includes(x)?'龚氏起点':'',a[12]===1?'单部件':'',bad].filter(Boolean);
+ const tag=(ag)=>ag?'<b class="teal">'+ag+'</b>':'';
+ let out='<div class="item"><div><div class="bigt">'+tx(x)+'</div><span class="shadow">'+code(x)+'</span></div><div><h3>'+(a[4]||'未加中文简义')+'　<span class="small">'+(a[3]||'L 号缺')+'　'+a[15]+'</span></h3><div class="small">'+tag(ags.join(' · '))+'</div><div class="ids">'+a[1]+'</div><div class="small">'+(a[2]?a[2]+' 画':'笔画数缺')+'　'+(a[12]?a[12]+' 件':'拆分待核')+'　龚氏拟音 '+(a[5]||'未录')+'<br>《同音》'+(a[7]||'位置未录')+'　'+(a[6]?'小类 '+a[6]:'未作小类匹配')+'<br>《文海》'+(a[8]||'当前转录无唯一可用字位')+(a[9]?'　反切组 '+a[9]:'')+'</div></div></div>';
+ if(a[16])out+='<p class="explain">内置字体没有这个补充区字。上方列出拆分式，整字可对照 <a href="https://www.unicode.org/iso10646/edition7/charts/blocks/U18D00.pdf">原码表</a>。</p>';
+ if(a[11]||g.variants.length)out+='<div class="explain">韵书索引的异体参照</div><div class="chips">'+[...a[11],...g.variants].map(y=>dict.has(y)?chip(y):code(y)).join('')+'</div>';
+ const bits=[...new Set([...a[1]].filter(c=>c.codePointAt(0)>=0x18800))];
+ out+='<div class="shared"><span class="small">查同部件字</span>'+bits.map(c=>'<button class="t" data-part="'+c+'" aria-label="检索部件 '+code(c)+'">'+c+'</button>').join('')+'</div>';
+ if(bad)out+='<p class="note">这条记录因“'+bad+'”未进入主图。保留它以便与原表比对。</p>';
+ else{
+  out+='<p class="explain">全形前项 '+g.up.length+'　·　增件后项 '+g.dn.length+'　·　同类换件 '+g.side.length+'。标签“同”表示《同音》同一小类，“海”表示共用《文海》反切。下列关系均按丙法展示。</p>';
+  const order=([a,b])=>2*ty(a,b)+Number(wh(a,b));
+  const render=(e,dir)=>{let [a,b,c,side,m]=e;
+    return chip(dir?b:a,side+'加 '+tg(c)+' '+['甲','乙','丙'][m]+(ty(a,b)?' 同':'')+(wh(a,b)?' 海':''),!!order(e))};
+  const block=(name,content)=>content?'<div class="trace"><h4>'+name+'</h4><div class="chips">'+content+'</div></div>':'';
+  const rolls=(arr,n)=>arr.slice(0,n).join('')+(arr.length>n?'<details style="width:100%"><summary>余下 '+(arr.length-n)+' 条</summary><div class="chips">'+arr.slice(n).join('')+'</div></details>':'');
+  if(!g.up.length&&!g.dn.length&&!g.side.length)out+='<p class="note">两套规则均未找到可比较字对。可以从部件继续查阅。无匹配不能证明这是首创字。</p>';
+  if(!g.up.length&&g.dn.length)out+='<div class="small">本规则未匹配更小的整字前项。'+g.dn.filter(e=>ty(e[0],e[1])).length+' 个后项与本字《同音》同类。</div>';
+  out+=block('向前追　给哪一个字添件能得到本字',g.up.map(e=>render(e,false)).join(''));
+  out+=block('向后看　本字在哪些大字里完整保留',rolls(g.dn.slice().sort((a,b)=>order(b)-order(a)).map(e=>render(e,true)),14));
+  out+=block('平行比较　同一小类中只换一件',g.side.map(y=>{const s=[...a[1]],t=[...ids(y)[1]],idx=s.findIndex((z,i)=>t[i]!==z);return chip(y,tg(s[idx])+' ⇄ '+tg(t[idx])+(wh(x,y)?' 海':''),true)}).join(''));
+  const paths=(x,rev=false)=>{const z=graph(x)[rev?'up':'dn'];if(!z.length)return [[x]];return z.flatMap(e=>paths(e[rev?0:1],rev).map(p=>[x,...p]))};
+  const full=paths(x,true).flatMap(p=>paths(x).map(q=>[...p.slice().reverse(),...q.slice(1)])).filter(p=>p.length>=3).sort((p,q)=>q.length-p.length);
+  if(full.length)out+='<div class="trace"><h4>经过本字的连续增件路径 · '+full.length+' 条</h4><p class="small">只展示从无前项到无后项、至少三个字的完整结构路径。所示次序不表示年代。</p>'+rolls(full.map(s=>'<div class="chips">'+s.map(t=>chip(t,'',t===x)).join(' → ')+'</div>'),4)+'</div>';
+ }
+ $('record').innerHTML=out;
+ if(scroll)$('entry').scrollIntoView();
+}
+function save(type){
+ let rows;
+ if(type==='edges')rows=[['关系','较小字或甲','较大字或乙','增加的部件','位置','最先匹配的规则','同音同小类','文海同一反切组'],...edges.map(([a,b,p,s,t])=>['全形增件',a,b,p,s,'甲乙丙'[t],+ty(a,b),+wh(a,b)]),...DB.swap.map(([a,b])=>['换件无方向',a,b,'','','',1,+wh(a,b)])];
+ else rows=[['字','Unicode','字形描述','笔画','夏汉','选取的简义','拟音','同音小类','同音位置','文海位置','反切组','状态','异体所指','部件数','同音筛选','两书复核','索氏字序','字库缺形','全形前项','增件后项','同音同小类后项','同音换件'],...list.filter(r=>type==='nodes'||(r[13]&4)).map(r=>{
+ const x=r[0],g=graph(x),m=k=>[...'甲乙丙'].filter((_,j)=>k&(1<<j)).join('');
+ return [x,code(x),...r.slice(1,13),m(r[13]),m(r[14]),...r.slice(15),g.up.map(e=>e[0]).join(''),g.dn.map(e=>e[1]).join(''),g.dn.filter(e=>ty(...e)).map(e=>e[1]).join(''),g.side.join('')]})];
+ const raw='\ufeff'+rows.map(row=>row.map(v=>'"'+String(v??'').replaceAll('"','""')+'"').join(',')).join('\r\n');
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([raw],{type:'text/csv;charset=utf-8;'}));a.download=({nodes:'西夏字形记录',rank:'丙法候选底形',edges:'增件与换件关系'})[type]+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000);
+}
+document.addEventListener('click',ev=>{
+ const b=ev.target.closest('button');if(!b)return;const {x,ink,part,save:s}=b.dataset;
+ if(x)show(x);if(ink)b.setAttribute('aria-pressed',String($(ink).classList.toggle('ink')));
+ if(part){$('q').value=part;pick.value='all';search();$('find').scrollIntoView()}
+ if(s)save(s);
+});
+[...$('rtabs').children].forEach((b,i)=>b.onclick=()=>roots(i));
+[...$('ctabs').children].forEach((b,i)=>b.onclick=()=>setcase(i));
+$('prevcase').onclick=()=>setcase(ci-1);$('nextcase').onclick=()=>setcase(ci+1);
+$('back').onclick=()=>{offset=Math.max(0,offset-npage);search(false)};$('more').onclick=()=>{offset+=npage;search(false)};
+$('clear').onclick=()=>{$('q').value='';pick.value='all';search()};$('q').oninput=()=>search();pick.onchange=()=>search();
+$('q').onkeydown=e=>{if(e.key==='Enter'&&filtered.length)show(filtered[0][0])};
+$('undo').onclick=()=>{if(stack.length)show(stack.pop(),false)};
+roots(0);setcase(0);search();show(focus,false,false);
+</script></body></html>

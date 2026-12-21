@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>西夏文造字谱 · 万彬</title>
+<meta name="author" content="万彬">
+<style>
+@font-face{font-family:Tang;src:url("assets/NotoSerifTangut.ttf") format("truetype");font-display:swap}
+*{box-sizing:border-box}
+:root{--ink:#213548;--rule:#d7cbb2;--red:#a53627;--pale:#f7f3e8;--muted:#5c635d;--jade:#20665c}
+body{margin:0;background:#e8e2d3;color:var(--ink);font:16px/1.75 "Songti SC",SimSun,"Noto Serif CJK SC",serif,Tang}
+main{max-width:1180px;margin:18px auto;background:var(--pale);box-shadow:0 6px 24px #18263218;border:1px solid #c9bea4}
+h1,h2,h3,p{margin:0}a{color:inherit;text-underline-offset:.28em}
+button,select,input{font:inherit;color:inherit;background:none;border:0;border-radius:0;padding:0;cursor:pointer}
+input{cursor:text;font-family:inherit}
+button:hover,a:hover{color:var(--red)}
+:focus-visible{outline:2px solid #af713a;outline-offset:2px}
+header{display:flex;align-items:center;gap:22px;padding:26px 38px 27px 63px;color:var(--pale);background:#1c364c;position:relative;border-bottom:5px double var(--pale)}
+header::before{content:"";position:absolute;left:23px;top:0;bottom:0;border-left:2px solid #d5c8ac;background:repeating-linear-gradient(0deg,transparent 0 18px,#d5c8ac 18px 20px,transparent 20px 35px);width:23px;transform:translateX(-22px) scaleX(-1)}
+header a{margin-left:auto;color:#fff6d9;font:14px/1.6 sans-serif;border-bottom:1px solid #99886c;text-decoration:none}
+header a:hover{color:white;border-bottom-color:white}
+h1{font-size:clamp(25px,4vw,37px);letter-spacing:.14em;font-weight:500;line-height:1.4}
+header p{font-size:13px;letter-spacing:.2em;color:#e6dabe;margin-top:3px}
+.seal{border:3px double #f3debe;padding:6px 5px;writing-mode:vertical-rl;line-height:1;letter-spacing:.16em;font:bold 19px/1 serif;background:#9a372a;color:#fdf1d9;transform:rotate(-3deg)}
+nav{display:flex;flex-wrap:wrap;padding:0 28px;background:#efe9da;border-bottom:1px solid var(--rule)}
+nav button{padding:14px 17px 11px;border-bottom:3px solid transparent;white-space:nowrap;font-weight:600}
+nav button[aria-pressed=true]{color:var(--red);border-color:currentColor}
+nav small{font:13px Georgia,serif;margin-left:7px}
+.layout{display:grid;grid-template-columns:35% minmax(0,1fr)}
+aside,article{min-width:0;padding:26px clamp(16px,3vw,38px)}
+aside{border-right:1px solid var(--rule);background:#f3efe3}
+article{scroll-margin-top:8px;padding-bottom:35px}
+form{display:flex;background:#fffdf5;border:1px solid #b7ad98}
+input{width:0;flex:1;padding:7px 11px;font-family:Arial,Tang,sans-serif}
+form button{padding:7px 14px;background:var(--ink);color:white}form button:hover{background:var(--red);color:white}
+select{width:100%;border-bottom:1px solid #b7ad98;padding:9px 2px;font-size:15px}
+small,.hint,.ref,footer,.paginate,.meta{font:13px/1.75 system-ui,Tang,sans-serif;color:var(--muted)}
+.hint{margin:12px 0}
+.ref{overflow-wrap:anywhere}
+.grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));border-top:1px solid var(--rule);border-left:1px solid var(--rule)}
+.grid button{border-right:1px solid var(--rule);border-bottom:1px solid var(--rule);font:clamp(24px,2.8vw,32px)/1 Tang;aspect-ratio:1}
+.grid button:hover{background:#e8dfc9}
+.grid button[aria-current=true]{background:var(--red);color:white}
+.paginate,.head,.spread{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.paginate{margin:12px 0 16px}
+.paginate button{padding:4px 1px;border-bottom:1px dotted}
+button:disabled{opacity:.45;pointer-events:none}
+input::placeholder{font-size:14px}
+.head{border-bottom:4px double #bcaf95;justify-content:flex-start;gap:18px;padding-bottom:12px}
+.g{font:64px/1.3 Tang}
+h2{font-size:22px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;line-height:1.4}
+code{font:16px "Courier New",monospace;letter-spacing:.02em}
+h3{font-size:17px;border-bottom:1px solid var(--rule);margin:19px 0 8px;padding:0 0 4px 13px;position:relative}
+h3::before{content:"";width:5px;height:14px;background:var(--red);position:absolute;left:0;top:8px}
+p{margin-top:7px}
+.red{color:var(--red)}.jade{color:var(--jade)}
+.meta{margin-top:4px}
+.t{font:23px/1.5 Tang;vertical-align:middle}
+button.t{padding:2px 6px;border:1px solid var(--rule);background:#fffcf3;margin:3px 5px 3px 0}
+button.t:hover{border-color:var(--red)}
+.scheme{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;text-align:center;align-items:center;border:1px solid var(--rule);padding:9px 5px;margin:12px 0 3px;background:#fffdf5}
+.block{display:flex;flex-direction:column;align-items:center;min-width:0}
+.block .t{font-size:clamp(21px,2.1vw,26px);overflow-wrap:anywhere}
+.block button.t{font-size:37px;line-height:1.4;border:none;background:none;margin:0;padding:0}
+.block button:hover{text-decoration:underline;text-decoration-thickness:1px}
+.op{font-size:23px;color:#8c826e}
+.line{margin:5px 0;border-bottom:1px dotted var(--rule);padding-bottom:4px;overflow-wrap:anywhere}
+summary{cursor:pointer;color:var(--jade);font-weight:600}
+details{margin-top:15px}
+#home{font-weight:600;color:var(--red)}
+footer{padding:16px 30px;border-top:4px double #bdae91}
+footer a{display:inline-block;margin-right:18px}
+@media(max-width:910px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}nav{padding:0 10px}nav button{padding:12px 10px 9px}}
+@media(max-width:720px){
+main{margin:0;border:none}header{padding:16px 15px 18px 39px;gap:10px}h1{letter-spacing:.05em}header p{font-size:11px;letter-spacing:.05em}header a{font-size:12px}.seal{font-size:15px}
+.layout{display:block}aside{border:0;border-bottom:1px solid var(--rule);padding:14px 16px 8px}.grid{grid-template-columns:repeat(8,minmax(0,1fr))}.grid button{font-size:clamp(22px,6vw,29px)}
+nav{padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}nav button{font-size:14px;padding:7px 0 4px}nav small{font-size:12px;margin-left:3px}
+.g{font-size:52px}h2{font-size:18px}code{font-size:14px}.paginate{margin:4px 0}.hint{margin:8px 0}article{padding-top:15px}.block button.t{font-size:32px}footer{padding:15px}
+}
+@media(max-width:380px){.grid{grid-template-columns:repeat(6,minmax(0,1fr))}header{padding-left:31px;gap:7px}.seal{display:none}.op{font-size:17px}.block .t{font-size:18px}}
+</style></head>
+<body><main>
+<header><div><h1>西夏文造字谱</h1><p>构形与文献对读　·　万彬</p></div><span class="seal">万彬</span><a href="paper/tangut.pdf">阅读论文 ↗</a></header>
+<nav id="nav" aria-label="样本范围"></nav>
+<div class="layout">
+<aside>
+<form id="find"><input id="q" aria-label="在全谱中按字或码位查找" placeholder="输入西夏字或 U+1717F" maxlength="24" autocomplete="off" spellcheck="false"><button>查字</button></form>
+<div id="msg" role="status" class="ref red"></div>
+<select id="sub" aria-label="进一步筛选"></select>
+<p class="hint" id="help"></p>
+<div id="grid" class="grid"></div>
+<div class="paginate"><button id="prev">← 前页</button><span id="num"></span><button id="next">后页 →</button></div>
+<button id="home" hidden>返回上一字</button>
+</aside>
+<article id="card" aria-label="单字考释" aria-live="polite"></article>
+</div>
+<footer>本页只列可公开的分析结果与文献位置。点字可沿关系查阅。箭头表示按规则取件或增件的方向，不能据以推定造字年代。
+<details><summary>数据表与复核说明</summary><p>下列文件为 UTF-8 制表符分隔表。共用构件或音近只作比较，例句位置只证明录文有此字。卷、叶、行与栏目号沿各来源底本，未归并异本。</p><p id="files"></p></details></footer>
+</main>
+<script type="application/json" id="source"><!--TABLES--></script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id), D=JSON.parse($('source').textContent);
+const index=rows=>new Map(rows.map(r=>[r[0],r])), group=(rows,i=0)=>{
+ const map=new Map(); for(const r of rows){const x=r[i];if(!map.has(x))map.set(x,[]);map.get(x).push(r)} return x=>map.get(x)||[];
+};
+const I=index(D.inventory),R=index(D.review),C=index(D.control),H=index(D.heads);
+const proposals=group(D.proposals),cuts=group(D.cuts,1),refs=group(D.palm_refs),witness=group(D.witness),related=group(D.related),fans=group(D.fanqie);
+const sources=group(D.proposals.flatMap(r=>[[r[3],r[0]],[r[4],r[0]]]));
+const left=group(D.addition),right=group(D.addition,1);
+function neighbors(rows){return group(rows.flatMap(([a,b])=>[[a,b],[b,a]]))}
+const swap=neighbors(D.substitution), near=neighbors(D.near);
+const X=[...I.keys()],uniq=a=>[...new Set(a)];
+const tag=x=>!cuts(x).length?'未拼全':cuts(x).some(r=>r[3]+r[4]===C.get(x)[3])?'同序命中':'只有别解';
+const gloss={'𗅿':'浊','𗅋':'不','𘄎':'清','𘆝':'马','𘘄':'齿','𘆾':'马齿','𘜉':'失','𘜊':'抛','𘜋':'潘','𘜌':'胖','𗮃':'响箭'};
+const note={
+'𗅿':'“不”取首件，“清”取右件。龚煌城（1982，第 174 页）已列此解。这里可以检验，只用释文及字形能否重得前说。',
+'𘆾':'“马”与“齿”均取左件。后一个左件移到了合成字右侧。由此推至牲畜的年龄，还须核对具体辞例。',
+'𘜊':'上字整形窄化为左件。下字首末两件相同，单凭形体不能断定取自哪一端。',
+'𘜋':'《合编》两行反切的上字不同。首行较能解释字形，次行也应保留。',
+'𗖯':'上字取左，下字跳过中间一件。下字与被切字的拟音调类有别，暂存此解。',
+'𗹊':'多个来源组合都能拼全，仍须辨别“穷尽”与“贫穷”。',
+'𗲅':'两种分界都能成立，中间一件的归属尚难断定。'
+};
+
+
+Object.assign(gloss,{'𗾡':'蜂','𘊏':'虫','𗿼':'鸟','𗲢':'虫','𘔥':'鹦鹉','𗚐':'柳','𘉟':'迫使','𘛣':'译音','𗃎':'坚固','𗖯':'亚','𗹊':'穷','𗲅':'捆绑','𘍀':'玩闹','𗊰':'瓶','𗘏':'放遣','𘜦':'快','𗸧':'后退','𘚡':'蚤','𗀛':'开敞','𗅬':'小产','𗅽':'暗','𗔜':'迅速','𗕝':'收缩','𗙉':'噎','𗝧':'裂','𗠶':'刺穿','𗬪':'明亮','𗴬':'瓮瓶','𗻽':'猴','𘍄':'咒骂','𘏃':'漫出','𘓝':'记识','𘞾':'灵巧'});
+note['𗾡']='原录第二字是 𘊏，按字形串回推却得到另一个虫字 𗲢。核对主检号 384，原来的全字在右边可以用窄形 𘥿 来解释。见论文表 4。';
+note['𘍀']='在“臈月”“老鼠”“老鴟”三条中，均见于西夏字注汉音一栏。这几条说明它能记音。';
+const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+const glyph=x=>x.codePointAt(0)>=0x187f8&&x.codePointAt(0)<=0x187ff||x.codePointAt(0)>=0x18d09?'<small>'+x.codePointAt(0).toString(16).toUpperCase()+'</small>':x;
+const button=x=>I.has(x)?'<button class="t" data-x="'+x+'" title="'+I.get(x)[1]+' '+(gloss[x]||'')+'">'+glyph(x)+'</button>':esc(x);
+const buttons=L=>uniq(L).map(button).join('');
+const heads='𘔥𗃎𗚐𘉟𘛣';
+const sets=[
+ ['考释',[...new Set(['𗅿','𘆾','𘜊','𘜋','𗖯','𗲅',...D.proposals.map(z=>z[0])])]],
+ ['对照',['𗾡','𘀈',...[...C.keys()].filter(x=>!'𗾡𘀈'.includes(x))]],
+ ['复核',[...R.keys()]],['起点',[...heads]],['全谱',X],
+ ['辞例',X.filter(x=>witness(x).length||refs(x).length)]
+];
+const filters=[
+ [['全部候选',x=>1],['仅一对来源',x=>uniq(proposals(x).map(r=>r[3]+r[4])).length===1],['多组来源',x=>uniq(proposals(x).map(r=>r[3]+r[4])).length>1],['反切候选',x=>proposals(x)[0][1]!=='释文取件']],
+ [['全部对照',x=>1],...['同序命中','只有别解','未拼全'].map(l=>[l,x=>tag(x)===l]),['原录两字俱见',x=>C.get(x)[4]==='2']],
+ [['全部复核',x=>1],...uniq(D.review.map(y=>y[1])).map(k=>[k,x=>R.get(x)[1]===k]),['仍缺可靠释义',x=>R.get(x)[8]==='1']],
+ [['三法交集，兼有共切',x=>1]],
+ [['全部码位',x=>1],['纳入构形比较',x=>I.get(x)[2]==='纳入'],['待校或未拆',x=>I.get(x)[2]!=='纳入'],['初筛无连线',x=>I.get(x)[4]!=='-1'],['合编无中文内容',x=>I.get(x)[7]!=='合编有中文']],
+ [['有例句或底本栏位',x=>1],['合编例句',x=>witness(x).length],['掌中珠底本',x=>refs(x).length]]
+];
+const help=['同一来源对可以有不止一种取法。','遮住拆字原录，检验回推能否重获原对。','在前几次筛选后留待核查的 409 字。','表 10 的五个起点，供音方向仍须考证。','少数新补字用十六进制码位代示。','列出书名、字位及词字与注音的区别。'];
+let mode=0,subset=0,at=0,current='𗅿',pool=[],trail=[];
+const size=()=>innerWidth>720?36:innerWidth>380?16:12;
+function nav(){
+ $('nav').innerHTML=sets.map(([n,v],i)=>'<button data-s="'+i+'" aria-pressed="'+(i===mode)+'">'+n+'<small>'+v.length.toLocaleString('en-US')+'</small></button>').join('');
+ $('sub').innerHTML=filters[mode].map(([label,f],i)=>'<option value="'+i+'">'+label+'　'+sets[mode][1].filter(f).length+'</option>').join('');
+ $('sub').value=subset;
+ pool=sets[mode][1].filter(filters[mode][subset][1]);
+ $('help').textContent=help[mode];
+}
+function paint(){
+ let n=size(),i=at*n;
+ $('grid').innerHTML=pool.slice(i,i+n).map(x=>'<button data-x="'+x+'" aria-current="'+(x===current)+'" title="'+I.get(x)[1]+'">'+glyph(x)+'</button>').join('');
+ $('num').textContent=(at+1)+' / '+Math.ceil(pool.length/n);
+ $('prev').disabled=!at;$('next').disabled=i+n>=pool.length;
+ $('home').hidden=!trail.length;
+}
+function card(x){
+ const [,cp,status,len,st,t,q,cn,m,a]=I.get(x),w=R.get(x),old=C.get(x);
+ let s='<div class="head"><div class="g">'+glyph(x)+'</div><div><h2>'+(gloss[x]||'')+' <code>'+cp+'</code></h2><div class="meta">'+(status==='纳入'?'末端构件 '+len+' 件':status)+'　·　'+cn+(m==='1'?'（来源并列）':'')+'</div></div></div>';
+ const sec=(t,b)=>{if(b)s+='<h3>'+t+'</h3>'+b};
+ if(note[x])s+='<p>'+note[x]+'</p>';
+ if(w)s+='<p class="meta">409 字复核　·　'+w[1]+'　'+(w[8]==='1'?'单字义待定':'')+'</p>';
+ if(old)sec('回验　·　'+tag(x),'<p>拆字原录 '+esc(old[1])+'　'+buttons([...old[3]])+'</p><p>释文 '+esc(old[2])+'　原录来源字出现 '+old[4]+' 个</p><p class="ref">'+(old[5]==='1'?'按原对可以合形。':'原对按本法拼不全。')+'以下按释文重新取件。</p>');
+ const rows=old?cuts(x).map(r=>[x,'',r[2],...r.slice(3,7)]):proposals(x);
+ const box=(y,c,k)=>'<div class="block">'+button(y)+'<span class="t '+k+'">'+c+'</span></div>';
+ sec('取件候选　·　'+rows.length,rows.map(([,kind,pos,u,v,h,k])=>'<div class="scheme">'+box(u,h,'jade')+'<span class="op">＋</span>'+box(v,k,'red')+'<span class="op">→</span>'+box(x,'<span class="jade">'+h+'</span><span class="red">'+k+'</span>','')+'</div><div class="ref">'+esc(pos)+'</div>').join(''));
+ if(w&&!rows.length)s+='<p>按本次规则未得到完整的双来源拼法。</p>';
+ if(H.has(x))s+='<p class="ref">释文字位　'+esc(H.get(x)[2])+'</p>';
+ sec('可对读的反切',fans(x).map(([,r,u,v,ok])=>'<div class="line">'+esc(r)+'　'+button(u)+button(v)+(ok==='1'?'':'　来源字形待校')+'</div>').join(''));
+ sec('为考察字供件的可能',buttons(sources(x).map(v=>v[1])));
+ let asp=['字书直接涉及','优先比对','宽松线索','仅有用例','尚待补证'];
+ if(st!=='-1')s+='<p class="ref">初筛无连线　·　'+asp[st]+(t!==''?'　·　列入 733 字':'')+(q!==''?'　·　列入 510 字':'')+'</p>';
+ const edge=(r,i)=>button(r[i])+'<small>增 <span class="t">'+r[2]+'</span>　'+r[3]+'　'+(r[6]==='1'?'同组':'')+(r[7]==='1'?' 共切':'')+'</small>';
+ sec('整形增件　·　前项',right(x).map(r=>edge(r,0)).join('　'));
+ sec('整形增件　·　后项',left(x).map(r=>edge(r,1)).join('　'));
+ sec('同音换件',buttons(swap(x).map(v=>v[1])));
+ sec('换件与音义对照',related(x).map(([,k,op,z,num,l])=>'<div class="line">'+button(k)+'　共有 <span class="t">'+z+'</span>　'+esc(l)+'　<small>同段见于 '+num+' 字</small></div>').join(''));
+ sec('早期筛选的近形字',buttons(near(x).map(v=>v[1])));
+ sec('《掌中珠》底本',refs(x).map(([,n,c,j,k])=>'<p>图 '+n+'　栏 '+c+'　格 '+j+'　'+(k==='s'?'注汉音':j==='0'?'序文':'词字')+'</p>').join(''));
+ sec('合编例句位置',witness(x).map(([,b,l])=>'<div class="line">'+esc(b)+'　'+esc(l)+'</div>').join(''));
+ if(!s.includes('<h3>'))s+='<p class="ref">本表没有列出更多关系。请凭码位核对原始材料。</p>';
+ $('card').innerHTML=s;
+}
+function enter(x,push=true,scroll=true){
+ if(!I.has(x))return;
+ $('msg').textContent='';
+ if(push&&x!==current){trail.push([mode,subset,current]);if(trail.length>100)trail.shift()}
+ if(!pool.includes(x)){mode=4;subset=0;nav()}
+ current=x;at=Math.floor(pool.indexOf(x)/size());paint();card(x);
+ if(innerWidth<=720&&scroll)$('card').scrollIntoView();
+}
+function switchTo(i,j){mode=i;subset=j;nav();enter(pool[0],false,false)}
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.x)enter(b.dataset.x);
+ if(b.dataset.s!==undefined)switchTo(+b.dataset.s,0);
+});
+$('home').onclick=()=>{const [i,j,x]=trail.pop();mode=i;subset=j;nav();enter(x,false,false)};
+$('sub').onchange=e=>switchTo(mode,+e.target.value);
+$('prev').onclick=()=>{at--;paint()};$('next').onclick=()=>{at++;paint()};
+$('find').onsubmit=e=>{e.preventDefault();const q=$('q').value.trim(),r=q.match(/^(?:U\+|0x)?([0-9A-F]{5})$/i);
+ const x=r?String.fromCodePoint(parseInt(r[1],16)):I.has(q)?q:Object.keys(gloss).find(x=>gloss[x]===q);
+ if(!I.has(x)){$('msg').textContent='未找到。可输入单个西夏字或五位十六进制码位。';return}enter(x)};
+$('files').innerHTML=[...Object.keys(D),'palm','hits','phonetic'].map(n=>'<a download href="data/'+n+'.tsv">'+n+'</a>').join(' ');
+window.addEventListener('resize',()=>{at=Math.floor(pool.indexOf(current)/size());paint()});
+nav();enter(current,false,false);
+</script></body></html>

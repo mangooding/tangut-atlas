@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "西夏文造字谱"
+message: "引用仓库请列明版本或提交号。论文见 paper/tangut.pdf。"
+type: software
+authors:
+  - family-names: 万
+    given-names: 彬
+version: "1.0.0"
+repository-code: "https://github.com/mangooding/tangut-atlas"
+license: MIT
+preferred-citation:
+  type: unpublished
+  title: "西夏文构形回推的证据与限度——以《文海》九十条拆字说解与四百零九个待考字为中心"
+  authors:
+    - family-names: 万
+      given-names: 彬
+  year: 2026
+  url: "https://github.com/mangooding/tangut-atlas/blob/v1.0.0/paper/tangut.pdf"

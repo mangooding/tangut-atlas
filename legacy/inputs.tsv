@@ -1,0 +1,139 @@
+stage	name	bytes	sha256	source
+base	entries.json.gz	169454	d5136f5dafad472d1e372aa569fb1097875d294d38f2b8c6eafc45c7e8eeb3cd	https://github.com/mkpoli/tangut-input/blob/0d10b6020a7020000a53ee22b55c7eda646755f8/app/data/tangut-entries.json.gz
+base	ids.json.gz	137199	0e3855ab6419b5736c204f40227f922a2929c9e5a8e68f43e52271b6f35e587a	https://github.com/mkpoli/tangut-input/blob/0d10b6020a7020000a53ee22b55c7eda646755f8/app/data/tangut-identifiers.json.gz
+base	sup.json.gz	3960	e78ac8ec7fd99e074df10fe8c6e3c466c0e194803ccbcb4be2ea75b0ff9d4a7c	https://github.com/mkpoli/tangut-input/blob/0d10b6020a7020000a53ee22b55c7eda646755f8/app/data/tangut-supplement.json.gz
+base	wenhai.json.gz	159581	0b770ad386dc6157aab220a6ec1f6fe9359a470fed66a62fab6742dbac580361	https://github.com/mkpoli/tangut-input/blob/0d10b6020a7020000a53ee22b55c7eda646755f8/app/data/tangut-wenhai.json.gz
+base	TangutIDS.txt	173535	6d3e24241ce608590b1bce249a8367e8371a34b61e59b150e50c51b639eabd44	https://babelstone.co.uk/Tangut/TangutIDS.txt
+base	xh.txt	96523	f5b88efb263f1c9405084a2d2dc5f06ad7e5165ac068b86aad26a692cb529d2e	https://babelstone.co.uk/Tangut/XHZD_2008_Definitions.txt
+base	rhyme.csv	921111	25f47f08ea77948503472c03b0155ca1b7e5d7c54f3da011d93cfc5a64107f95	https://github.com/nkay0/Tangut-rhyme-dictionaries-data
+cross	attest.json.gz	687246	a2bae2cfbd4e1b7e353015b23e462981daee099d55fd5b0ff7d1afcdcfa8a1c2	https://github.com/mkpoli/tangut-input/blob/0d10b6020a7020000a53ee22b55c7eda646755f8/app/data/tangut-attestation.json.gz
+cross	ccidx.json.gz	175145	09d3112c52fa92c3813595e05c56ef2f473fef8e61ba11c8933a728fe24c76b9	https://github.com/mkpoli/tangut-input/blob/0d10b6020a7020000a53ee22b55c7eda646755f8/app/data/tangut-ccamc-index.json.gz
+cross	whc.jsonl	4620	8a8bc95685fb82d6fae65a1b7302f3b200d96b284c7568d9650d8f270a0efae0	https://github.com/mkpoli/tangut-input/blob/0d10b6020a7020000a53ee22b55c7eda646755f8/data/wenhai/constructions.jsonl
+cross	unicode.txt	395829	ae440bd9bba89b2610cfe6b498ac462d2763dd32bfead8ac30d32988b5b67a27	https://www.unicode.org/Public/18.0.0/ucd/TangutSources.txt
+cross	web.html	136112	7cb457af5f57ee8bb42591725ca76b5cbfc614e18aa3dd3751a7c118f2f7a1b8	https://www.babelstone.co.uk/Blog/2010/04/untangling-web-of-characters.html
+analysis	n5031.json	158784	94dd456b90d2ee09723898789e364947decc034d607455c465df4f36ba6a24f1	extract: n5031.pdf 按页取文
+analysis	n144.json	25901	b4a9169e29994973568743bedf758ed404a195a131b87c4787184ef6b397cfbd	extract: n144.pdf 按页取文
+analysis	plates.json	8555	984a4e35cdc0c9043c4389b7dd1345e23ff99c6bcb4c0f1ddeb4ea01393ba19f	derived: compareplates.py
+analysis	d5.json	1789974	c26d2909c583bb58c312f1a0fe803c5c6a45473b7d453f648c9605de9ff1bb94	derived: rebuild.py snapshot
+analysis	xy5.json	124390	021c00f99bff1041ccaaef7a628b7dd77b816e2a757c5582b145d1521e041480	derived: match5.py
+analysis	luo_preface.json	1745	231bacf8f4e1affc959518422421628f27a399e571c3833745d43631fcda50ea	derived: rebuild.py columns
+analysis	luo_glossary.json	199273	1150f87d0536fe71ab3f6938f04fa9eac84d16beb1a7de5e291a7a651d3cb35a	derived: rebuild.py columns
+analysis	zzz_wb.json	266835	e7573db395d23547a28eb7072c7ff38111178173cebea0a4edb7c386a27bab74	derived: rebuild.py columns
+analysis	zzz_typeset.json	75675	d9ff14493f7bb986cf69a2c0dffc0e5a48539ec594a458e9e02ce8cbbf469e5a	derived: rebuild.py columns
+analysis	tdo5.gz	600656	a8180aa7b71614485f8e40c39a261d023f86cfa427a50e07d0c1c1e969099ccc	https://github.com/wjhuah/tdo/blob/0f3c6d100f28de2c3651a473a64ddcf451052644/docs/data/dictionary.json.gz
+analysis	tdo5-examples-00.json.gz	33744	0a5323474b877a4f66f1d8fa2ca27a8ba0a08a0812b1674f35ebc46146f96123	https://github.com/wjhuah/tdo/blob/0f3c6d100f28de2c3651a473a64ddcf451052644/docs/data/examples-00.json.gz
+analysis	tdo5-examples-01.json.gz	32881	32547c0f1fa9f7facac5e633c05f385e7ad3117e6dcba905a870feb91b54b5f3	https://github.com/wjhuah/tdo/blob/0f3c6d100f28de2c3651a473a64ddcf451052644/docs/data/examples-01.json.gz
+analysis	tdo5-examples-02.json.gz	29984	b73d74816e423629b464bd084b37ee7655468a355bdd13b7be0d010e68e12386	https://github.com/wjhuah/tdo/blob/0f3c6d100f28de2c3651a473a64ddcf451052644/docs/data/examples-02.json.gz
+analysis	tdo5-examples-03.json.gz	30135	fe97367cf637407e8acf63f0297c55a5176b8610b8305ba0bf83551e37ee526d	https://github.com/wjhuah/tdo/blob/0f3c6d100f28de2c3651a473a64ddcf451052644/docs/data/examples-03.json.gz
+analysis	tdo5-examples-04.json.gz	28900	82da27ad7c653997bde1030907052c382cf9e86a688c75b4e5951bedd628a9d0	https://github.com/wjhuah/tdo/blob/0f3c6d100f28de2c3651a473a64ddcf451052644/docs/data/examples-04.json.gz
+analysis	tdo5-examples-05.json.gz	32995	d9072be65b49fdf52e04e4520d5560101c7b6e22b84a9610ba201cbb3ead7353	https://github.com/wjhuah/tdo/blob/0f3c6d100f28de2c3651a473a64ddcf451052644/docs/data/examples-05.json.gz
+analysis	tdo5-examples-06.json.gz	32331	624f7feae0291ee92fac2eba9192c548af0e22582cb563538e6df870c7948fd7	https://github.com/wjhuah/tdo/blob/0f3c6d100f28de2c3651a473a64ddcf451052644/docs/data/examples-06.json.gz
+analysis	tdo5-examples-07.json.gz	35740	ce7ef9d299a942d9ca28c6149303d0a0edc19a319a09c75fbdc074685068f86a	https://github.com/wjhuah/tdo/blob/0f3c6d100f28de2c3651a473a64ddcf451052644/docs/data/examples-07.json.gz
+analysis	tdo5-examples-08.json.gz	32062	ceadcd3e09e5447b1a2e04036e689c1d55eaa4b52b488bbae5ff0b21eba303b5	https://github.com/wjhuah/tdo/blob/0f3c6d100f28de2c3651a473a64ddcf451052644/docs/data/examples-08.json.gz
+analysis	tdo5-examples-09.json.gz	34592	53f924d3a6ff7310a1af3379f7dc8c2ba8d0edd149e867ed0d1fa2361de19c1e	https://github.com/wjhuah/tdo/blob/0f3c6d100f28de2c3651a473a64ddcf451052644/docs/data/examples-09.json.gz
+analysis	tdo5-examples-0a.json.gz	35043	7adf509c9d726720a4b60c064b361660a55ea8cbb8a5c6df78818ec883538fd3	https://github.com/wjhuah/tdo/blob/0f3c6d100f28de2c3651a473a64ddcf451052644/docs/data/examples-0a.json.gz
+analysis	tdo5-examples-0b.json.gz	33929	ccf0529f4ece13027f03f3bf8209929d00ff9497b492952934350d4a823d6619	https://github.com/wjhuah/tdo/blob/0f3c6d100f28de2c3651a473a64ddcf451052644/docs/data/examples-0b.json.gz
+analysis	tdo5-examples-0c.json.gz	31857	0914bad6a8b489a862ba041857ae13fad43f2a98dda75b06d8c7ef72c5c34185	https://github.com/wjhuah/tdo/blob/0f3c6d100f28de2c3651a473a64ddcf451052644/docs/data/examples-0c.json.gz
+analysis	tdo5-examples-0d.json.gz	34364	0eca60323dfb7e40b8dce999eab3b21505f4e611187f29431713215c1556f0b8	https://github.com/wjhuah/tdo/blob/0f3c6d100f28de2c3651a473a64ddcf451052644/docs/data/examples-0d.json.gz
+analysis	tdo5-examples-0e.json.gz	35916	3210347b6a19ff6a4577b44e5ba889199f23bc4bc04d7b693f776129a03b5cdd	https://github.com/wjhuah/tdo/blob/0f3c6d100f28de2c3651a473a64ddcf451052644/docs/data/examples-0e.json.gz
+analysis	tdo5-examples-0f.json.gz	32097	c52020dd7df16b1c5e11f423a9f8a63b2eea905060d4dfa9e0597ec243381ac5	https://github.com/wjhuah/tdo/blob/0f3c6d100f28de2c3651a473a64ddcf451052644/docs/data/examples-0f.json.gz
+analysis	tdo5-examples-10.json.gz	35275	dbe6df112d0e6e8bdc3f01987f6e33d826d3ffd2fede637e664c854dd7d10e08	https://github.com/wjhuah/tdo/blob/0f3c6d100f28de2c3651a473a64ddcf451052644/docs/data/examples-10.json.gz
+analysis	tdo5-examples-11.json.gz	31295	8ea9e335bdd375ee2f36017d09a31d237c9cf50b4dbe05ab8acc25d3a753477c	https://github.com/wjhuah/tdo/blob/0f3c6d100f28de2c3651a473a64ddcf451052644/docs/data/examples-11.json.gz
+analysis	tdo5-examples-12.json.gz	30150	edbd516f44e01af9d13f1c98daa19b2721f7681e907b79fa6447c546ac2a78aa	https://github.com/wjhuah/tdo/blob/0f3c6d100f28de2c3651a473a64ddcf451052644/docs/data/examples-12.json.gz
+analysis	tdo5-examples-13.json.gz	32250	7018b3e7b15c019e4ffe135a39a8d6e6f2cf822a72f98195a0f755284634a6f7	https://github.com/wjhuah/tdo/blob/0f3c6d100f28de2c3651a473a64ddcf451052644/docs/data/examples-13.json.gz
+analysis	tdo5-examples-14.json.gz	33524	e563e69e5cfc2e9abb279c4e2eb3f9402a344a90d267fe63cc646409c515b899	https://github.com/wjhuah/tdo/blob/0f3c6d100f28de2c3651a473a64ddcf451052644/docs/data/examples-14.json.gz
+analysis	tdo5-examples-15.json.gz	34796	ff5d4aa428ebb5aff329faf4586fef733954a552bf5c7812c6360fc774350195	https://github.com/wjhuah/tdo/blob/0f3c6d100f28de2c3651a473a64ddcf451052644/docs/data/examples-15.json.gz
+analysis	tdo5-examples-16.json.gz	34481	f741b26d6e873d47456164da0ae2eddc57d42cb0344f4b1693bc04664b3a1881	https://github.com/wjhuah/tdo/blob/0f3c6d100f28de2c3651a473a64ddcf451052644/docs/data/examples-16.json.gz
+analysis	tdo5-examples-17.json.gz	32819	e4ca5775f7c9e82cc1b5e4f95b9cc338421f90e65376d38ca8e8a7ecd985d401	https://github.com/wjhuah/tdo/blob/0f3c6d100f28de2c3651a473a64ddcf451052644/docs/data/examples-17.json.gz
+analysis	tdo5-examples-18.json.gz	34073	e07ce92c8694d9a45c954766a7dca68dd3688038d101ae214dd301448331a594	https://github.com/wjhuah/tdo/blob/0f3c6d100f28de2c3651a473a64ddcf451052644/docs/data/examples-18.json.gz
+analysis	tdo5-examples-19.json.gz	28515	b5fdf700f9bd95a0796bd4ff4f398aa4952721da1ed1e09f035b7db21808a9ae	https://github.com/wjhuah/tdo/blob/0f3c6d100f28de2c3651a473a64ddcf451052644/docs/data/examples-19.json.gz
+analysis	tdo5-examples-1a.json.gz	31570	1aff888386a52ba4a5f644431250c8994fdf5f3b8a183326c53064963c34a1df	https://github.com/wjhuah/tdo/blob/0f3c6d100f28de2c3651a473a64ddcf451052644/docs/data/examples-1a.json.gz
+analysis	tdo5-examples-1b.json.gz	32091	be933b559a9d39fddd1ce865b5adc3f58594f918b44700d9221a1aeef1c81d42	https://github.com/wjhuah/tdo/blob/0f3c6d100f28de2c3651a473a64ddcf451052644/docs/data/examples-1b.json.gz
+analysis	tdo5-examples-1c.json.gz	31980	ed4c28d4fca150f28d7eb8bf151f226ada61b300ec934edeca1428a4b538ae8f	https://github.com/wjhuah/tdo/blob/0f3c6d100f28de2c3651a473a64ddcf451052644/docs/data/examples-1c.json.gz
+analysis	tdo5-examples-1d.json.gz	31747	379ebefb8b39d9dcd8299aa9e7fff73f47175084649f268d1f51800d11c0b9f6	https://github.com/wjhuah/tdo/blob/0f3c6d100f28de2c3651a473a64ddcf451052644/docs/data/examples-1d.json.gz
+analysis	tdo5-examples-1e.json.gz	32473	568dd062e5a31df10f9c1ce1eb2dd76a4c4e48cf3130a85fb4f59766d258e0c8	https://github.com/wjhuah/tdo/blob/0f3c6d100f28de2c3651a473a64ddcf451052644/docs/data/examples-1e.json.gz
+analysis	tdo5-examples-1f.json.gz	27741	214343a95ad4435189265bfcb3d224258ca9b47770d8bec9bc525ed114652011	https://github.com/wjhuah/tdo/blob/0f3c6d100f28de2c3651a473a64ddcf451052644/docs/data/examples-1f.json.gz
+atlas	font.ttf	5687188	f6098b9210e0a10f2ba2e4fbbb496c1df3594bf84555090929750c79ac75495d	https://github.com/google/fonts/tree/main/ofl/notoseriftangut
+atlas	OFL.txt	4382	bd8b32c064be2225d55f878a689063c6f169ccd9e2792d7051f0d74cf4816f1b	https://github.com/google/fonts/tree/main/ofl/notoseriftangut
+atlas	n5031.pdf	23873790	460d603111a70becc92f6351ee9bdca9f104890555d950a437528cac5d97e212	https://www.unicode.org/wg2/docs/n5031TangutUnification.pdf
+atlas	n144.pdf	1623971	92e7e211816b5520ff045066cb5019c3ff1b401eec46f178a14e56255632a85e	https://www.unicode.org/L2/L2025/25144-additional-tangut.pdf
+atlas	n5217.pdf	25521849	0b05192c5d68e7a4be0fa64fd0d0e0ffadfc5584b09a35a87f8609a290ccd2f8	https://www.unicode.org/wg2/docs/n5217r2-Tangut-components-ideographs.pdf
+atlas	n5314.pdf	1123225	e36f695b69f20936e703f141be72e9328402c7347d6ecec67717fb41c84b1ddf	https://www.unicode.org/L2/L2025/25165-wg2-n5314.pdf
+atlas	utn42.json	124283	9eb1e3cf0d8009a730245cfd4300866f40e36e511988ab3a370ecd86c4884b47	extract: utn42.pdf 按页取文
+atlas	n4522t.json	1424971	529fa4d17542d75fb0fcea60da37e67458e28da3d183f7af8aec34aa380e4320	extract: n4522.pdf 按页取文，保留制表符
+atlas	zzmanifest.json	89862	cedf0fdea66c1dfa7f40919d0bd46ef25a1c4fd8726594809149f68b73f64372	https://kokusho.nijl.ac.jp/biblio/100354804/manifest
+atlas	zzz/00000.jpg	259478	56017527ab7eb23fe3e7ef4a2d5b99ac48db46691bb8f6fcb3d11102a035a702	https://kokusho.nijl.ac.jp/api/iiif/100354804/v4/SAIG/SAIG-00219/SAIG-00219-00000.tif/full/2150,/0/default.jpg
+atlas	zzz/00001.jpg	480638	1e8e2b0756de8d2da961411d20a81f1d8fa9ca60c507a2eea824a844e201d1eb	https://kokusho.nijl.ac.jp/api/iiif/100354804/v4/SAIG/SAIG-00219/SAIG-00219-00001.tif/full/2150,/0/default.jpg
+atlas	zzz/00002.jpg	425624	77584c8d799125a3730905c6d2ee709dd955ac074722687d314fbda5fc52cdfd	https://kokusho.nijl.ac.jp/api/iiif/100354804/v4/SAIG/SAIG-00219/SAIG-00219-00002.tif/full/2150,/0/default.jpg
+atlas	zzz/00003.jpg	426000	deb44b5cc2b11998e2d345b686b54ed910aeb7787a17b2ca7a8806982c179fb4	https://kokusho.nijl.ac.jp/api/iiif/100354804/v4/SAIG/SAIG-00219/SAIG-00219-00003.tif/full/2150,/0/default.jpg
+atlas	zzz/00004.jpg	529087	d9dacec946d81c837637f8610443e25f70758540408694150504663214976dad	https://kokusho.nijl.ac.jp/api/iiif/100354804/v4/SAIG/SAIG-00219/SAIG-00219-00004.tif/full/2150,/0/default.jpg
+atlas	zzz/00005.jpg	576884	2806dd911608e3532366ce9273253e218541c9b9b1a9eb0322ae9d2a15b59cad	https://kokusho.nijl.ac.jp/api/iiif/100354804/v4/SAIG/SAIG-00219/SAIG-00219-00005.tif/full/2150,/0/default.jpg
+atlas	zzz/00006.jpg	514802	0b4cd4b8c7da1125dd707b18b16868e01bbc453ae6d798a85924ea6e94a1bacc	https://kokusho.nijl.ac.jp/api/iiif/100354804/v4/SAIG/SAIG-00219/SAIG-00219-00006.tif/full/2150,/0/default.jpg
+atlas	zzz/00007.jpg	477518	8d359d7a5ac6f0c5a0210618d32a13ae7a9dca28a1ef0334eabc31c94e227197	https://kokusho.nijl.ac.jp/api/iiif/100354804/v4/SAIG/SAIG-00219/SAIG-00219-00007.tif/full/2150,/0/default.jpg
+atlas	zzz/00008.jpg	468283	051da799183665a895b52a2915da4e114ffbf8dba263f29c7142c3d56af61ce0	https://kokusho.nijl.ac.jp/api/iiif/100354804/v4/SAIG/SAIG-00219/SAIG-00219-00008.tif/full/2150,/0/default.jpg
+atlas	zzz/00009.jpg	531374	7a02c5c2341389b34dd28dc1dac750f984b982494c23e253244f6d6f2a1abef9	https://kokusho.nijl.ac.jp/api/iiif/100354804/v4/SAIG/SAIG-00219/SAIG-00219-00009.tif/full/2150,/0/default.jpg
+atlas	zzz/00010.jpg	533090	26f8c283b85ff8eed6fa0aa1dd7b3efb0a4551430680968d363baf87d547b9b9	https://kokusho.nijl.ac.jp/api/iiif/100354804/v4/SAIG/SAIG-00219/SAIG-00219-00010.tif/full/2150,/0/default.jpg
+atlas	zzz/00011.jpg	546823	c781cfc67c3ff601cee72a59cd0c3ceba5cdafda4fbf188456321aa038d081de	https://kokusho.nijl.ac.jp/api/iiif/100354804/v4/SAIG/SAIG-00219/SAIG-00219-00011.tif/full/2150,/0/default.jpg
+atlas	zzz/00012.jpg	540622	8c71b9b73c439630c8d46e9f5ef95b90bad01fc84177b0f5e2823c8d5bfbbacf	https://kokusho.nijl.ac.jp/api/iiif/100354804/v4/SAIG/SAIG-00219/SAIG-00219-00012.tif/full/2150,/0/default.jpg
+atlas	zzz/00013.jpg	517639	59d44b7d48a4d5d108b713e0dfe273b740784d4e69add246dd1e9f635c2d4253	https://kokusho.nijl.ac.jp/api/iiif/100354804/v4/SAIG/SAIG-00219/SAIG-00219-00013.tif/full/2150,/0/default.jpg
+atlas	zzz/00014.jpg	530436	0408ff9461c35182dff45e5f2b34f735a526fb2f1d07ff8dccccae8ebe0a883e	https://kokusho.nijl.ac.jp/api/iiif/100354804/v4/SAIG/SAIG-00219/SAIG-00219-00014.tif/full/2150,/0/default.jpg
+atlas	zzz/00015.jpg	500091	e504f1992424698d9cfd7f7c9c79116db8c80bb774a622f0a05b60329485e9ef	https://kokusho.nijl.ac.jp/api/iiif/100354804/v4/SAIG/SAIG-00219/SAIG-00219-00015.tif/full/2150,/0/default.jpg
+atlas	zzz/00016.jpg	555804	67110cd44377dc28f34192a445b4d3d2bd42fee5445fcdffeb1d0b818e57cd8f	https://kokusho.nijl.ac.jp/api/iiif/100354804/v4/SAIG/SAIG-00219/SAIG-00219-00016.tif/full/2150,/0/default.jpg
+atlas	zzz/00017.jpg	555242	856a6da5deb4f465f059e911088745dc09c4d6f04830a2ca289c0a57a5624a52	https://kokusho.nijl.ac.jp/api/iiif/100354804/v4/SAIG/SAIG-00219/SAIG-00219-00017.tif/full/2150,/0/default.jpg
+atlas	zzz/00018.jpg	551915	8353f08070f0cf95d88472adab9ef36ab31990d75acf7e18ad73aab93760f47f	https://kokusho.nijl.ac.jp/api/iiif/100354804/v4/SAIG/SAIG-00219/SAIG-00219-00018.tif/full/2150,/0/default.jpg
+atlas	zzz/00019.jpg	547039	7ff27d08a6c6bc7ac85d0a85c7ec9d52664e5e58e67a7738868dace1575c175e	https://kokusho.nijl.ac.jp/api/iiif/100354804/v4/SAIG/SAIG-00219/SAIG-00219-00019.tif/full/2150,/0/default.jpg
+atlas	zzz/00020.jpg	552396	10535b1ae6612c3655c75fde732d8626a0953f5ee165184e1f69414e148a42f6	https://kokusho.nijl.ac.jp/api/iiif/100354804/v4/SAIG/SAIG-00219/SAIG-00219-00020.tif/full/2150,/0/default.jpg
+atlas	zzz/00021.jpg	502702	02986ef46c3590e98b7310871fd88b535ff4a947f7e1a2abde9c200b726bb3d0	https://kokusho.nijl.ac.jp/api/iiif/100354804/v4/SAIG/SAIG-00219/SAIG-00219-00021.tif/full/2150,/0/default.jpg
+atlas	zzz/00022.jpg	548910	fa4f4e2e99aa12893b67e1fb80a9d5bcf66d5c024ca5eb3fe52bd29cf06b7547	https://kokusho.nijl.ac.jp/api/iiif/100354804/v4/SAIG/SAIG-00219/SAIG-00219-00022.tif/full/2150,/0/default.jpg
+atlas	zzz/00023.jpg	519169	0474505ca93f4bcf9646b9563cc82151bf825b9791aab6677a770e36a3077e32	https://kokusho.nijl.ac.jp/api/iiif/100354804/v4/SAIG/SAIG-00219/SAIG-00219-00023.tif/full/2150,/0/default.jpg
+atlas	zzz/00024.jpg	535625	f6335b9525e7ecfccb7ed343df5af4918ba453686020563c2d2104c8177fecc0	https://kokusho.nijl.ac.jp/api/iiif/100354804/v4/SAIG/SAIG-00219/SAIG-00219-00024.tif/full/2150,/0/default.jpg
+atlas	zzz/00025.jpg	535139	29e71a58857356c12ca39b89f4f90124a7fa711eecffc205cf27715ff5387db0	https://kokusho.nijl.ac.jp/api/iiif/100354804/v4/SAIG/SAIG-00219/SAIG-00219-00025.tif/full/2150,/0/default.jpg
+atlas	zzz/00026.jpg	524455	e9b3872ba54986f7f14eacd85372e6a96cc6d298d3fd5a573923ac78cd43706a	https://kokusho.nijl.ac.jp/api/iiif/100354804/v4/SAIG/SAIG-00219/SAIG-00219-00026.tif/full/2150,/0/default.jpg
+atlas	zzz/00027.jpg	520948	378fbb606bbf55cdc64d03e75e2e982eb3c1b53386db7655d0a88cf5522eed18	https://kokusho.nijl.ac.jp/api/iiif/100354804/v4/SAIG/SAIG-00219/SAIG-00219-00027.tif/full/2150,/0/default.jpg
+atlas	zzz/00028.jpg	514806	1444daf80bce27f2b3d8809977a67c2a26e50168024926d5389c3f8d902fe225	https://kokusho.nijl.ac.jp/api/iiif/100354804/v4/SAIG/SAIG-00219/SAIG-00219-00028.tif/full/2150,/0/default.jpg
+atlas	zzz/00029.jpg	499011	1980aa1c5dc1498839dd34106d21c955836e88521a808481cff4d8091c9448fa	https://kokusho.nijl.ac.jp/api/iiif/100354804/v4/SAIG/SAIG-00219/SAIG-00219-00029.tif/full/2150,/0/default.jpg
+atlas	zzz/00030.jpg	545228	a884c86658e743d064587f4b768d764c00620ac82d71c08da6270c48ab9a7d2e	https://kokusho.nijl.ac.jp/api/iiif/100354804/v4/SAIG/SAIG-00219/SAIG-00219-00030.tif/full/2150,/0/default.jpg
+atlas	zzz/00031.jpg	546798	3ee69fb381159f7c22c587a1a93ce4e035b5dae5768981197f4b0e09e97250b5	https://kokusho.nijl.ac.jp/api/iiif/100354804/v4/SAIG/SAIG-00219/SAIG-00219-00031.tif/full/2150,/0/default.jpg
+atlas	zzz/00032.jpg	543000	a13cc315ef8e30e121c9b45b1955f0c80c0e0e66762f0de30b59ef6af6a898ac	https://kokusho.nijl.ac.jp/api/iiif/100354804/v4/SAIG/SAIG-00219/SAIG-00219-00032.tif/full/2150,/0/default.jpg
+atlas	zzz/00033.jpg	525543	c544233317e91d0f9b75cf47f013258bfb31a870583fa903af981e09266f2c27	https://kokusho.nijl.ac.jp/api/iiif/100354804/v4/SAIG/SAIG-00219/SAIG-00219-00033.tif/full/2150,/0/default.jpg
+atlas	zzz/00034.jpg	534048	8bfa8143bf0ed10ff8bfd62dcef992db38f30e61a24c27163e7657e1b32730c2	https://kokusho.nijl.ac.jp/api/iiif/100354804/v4/SAIG/SAIG-00219/SAIG-00219-00034.tif/full/2150,/0/default.jpg
+atlas	zzz/00035.jpg	540280	bfa8aa0b34848ccfc03ddbe5585122c66cb57f8f619364eb7ac3c0ec04a03e72	https://kokusho.nijl.ac.jp/api/iiif/100354804/v4/SAIG/SAIG-00219/SAIG-00219-00035.tif/full/2150,/0/default.jpg
+atlas	zzz/00036.jpg	529349	16c4bf7763d5ea6c15f8d3f8a4f6d65027187b8a1803e87df5beb6c6d0869496	https://kokusho.nijl.ac.jp/api/iiif/100354804/v4/SAIG/SAIG-00219/SAIG-00219-00036.tif/full/2150,/0/default.jpg
+atlas	zzz/00037.jpg	522519	b74a136fa5d435987df37d70d8e72c6527605aa9e1f16a6135c00568434d7b60	https://kokusho.nijl.ac.jp/api/iiif/100354804/v4/SAIG/SAIG-00219/SAIG-00219-00037.tif/full/2150,/0/default.jpg
+atlas	zzz/00038.jpg	505024	8d91682e886046b207a99a23d95391107806ac8895dd4ef339f281e33d9074d3	https://kokusho.nijl.ac.jp/api/iiif/100354804/v4/SAIG/SAIG-00219/SAIG-00219-00038.tif/full/2150,/0/default.jpg
+atlas	zzz/00039.jpg	510496	970cd1abe4fed4315095859d5c6d8e63ffa658ff526d2792c37e05bb70932df8	https://kokusho.nijl.ac.jp/api/iiif/100354804/v4/SAIG/SAIG-00219/SAIG-00219-00039.tif/full/2150,/0/default.jpg
+atlas	zzz/00040.jpg	493609	6e0cc9329e0dedc5ee37a6958418156ed1ab1da3916a8da4cd001f9ab6e0a153	https://kokusho.nijl.ac.jp/api/iiif/100354804/v4/SAIG/SAIG-00219/SAIG-00219-00040.tif/full/2150,/0/default.jpg
+atlas	zzz/00041.jpg	520886	abcb38616b1d0e1f13ac196cb604d9c486a69d5658b037614ad894cb1979d1a1	https://kokusho.nijl.ac.jp/api/iiif/100354804/v4/SAIG/SAIG-00219/SAIG-00219-00041.tif/full/2150,/0/default.jpg
+atlas	zzz/00042.jpg	533822	ff9ac94f30af4dd44b4d37fae44eab00bafc44e8141e4fe3efb94ed1cb54397b	https://kokusho.nijl.ac.jp/api/iiif/100354804/v4/SAIG/SAIG-00219/SAIG-00219-00042.tif/full/2150,/0/default.jpg
+atlas	zzz/00043.jpg	459314	6300d0eac111bee588048800c5ef27e091649a3fcb6714779b6804389ea85095	https://kokusho.nijl.ac.jp/api/iiif/100354804/v4/SAIG/SAIG-00219/SAIG-00219-00043.tif/full/2150,/0/default.jpg
+atlas	zzz/00044.jpg	407352	57399321baaec5adef1137bd781bb8a89bcb7ea4dfcdf035438a38738e3c8a51	https://kokusho.nijl.ac.jp/api/iiif/100354804/v4/SAIG/SAIG-00219/SAIG-00219-00044.tif/full/2150,/0/default.jpg
+atlas	zzz/00045.jpg	466247	2ac81a16ca2fa0968754d1275c2101d1a6092edb60cad9f0e784d6e4f141c9c4	https://kokusho.nijl.ac.jp/api/iiif/100354804/v4/SAIG/SAIG-00219/SAIG-00219-00045.tif/full/2150,/0/default.jpg
+atlas	pre4.json	3109	0726e8781a98633efa9101875a3db27d615f18c0358b3a1ea365c446c5279563	derived: pre4.py
+atlas	meta.json	134169	b5bc25e3a4240ccc650699bc747b7f498ec5acf74ad377a6d98f901c2b9e0508	derived: folio.py
+atlas	rasterhits.json	12140	bf9425df8f2b224d47979258022207f183c8f780fb9a070e2a5664a9185955af	derived: reader.py
+atlas	ocrcheck.json	848	ca9fc06a34885373376f18329420d37184ef6f376f5ffe9c23bf005a8e1612ed	derived: reader.py
+atlas	grid4.json	129617	efc6af4193fcd790578e543b53b1e6b6baaff7ac17863101decb21d96e0df75f	derived: openings.py
+atlas	cut4.json	204329	e29d4169944da1c793a59b0f04e450e8478faa8ee291652b7cda995758ed2443	derived: openings.py
+atlas	types4.json	9481	3880ce19ec1b1dce5249c8c30e19c7295466d40919725b318be9571a9cb53c67	derived: groupscan4.py
+atlas	shapes4.json	346520	72f7a689ddf83e442dbf377bc88e66bd6f4e228a9322912cda97f2f155507bd2	derived: glyph4.py
+atlas	evidence5.json	162537	c7615107db29718eddb98af64768712aacbc406c7bb4310cc353421142a6c241	derived: evidence5.py
+atlas	ctrl5.json	6748	38c0c2b70e50c2c4a4395135338816fdc4c5390d619d2bad1d193a1550d368f0	derived: control5.py
+atlas	sense4.txt	4526	548933a1d9f172d87d5154b416f230de6993bcbd2f66732221122147a326e2a7	local: 手校字义
+atlas	terms4.json	31452	9199ddd7fbed43af25afd5b86424faee075c221a8f96226e6838910ad750a79e	local: 简释词目次序
+atlas	cn4-0.txt	4260	36bd7b2fddb51413d45e65fbef3776de9f4cab14675ed6a4b020d8493cf46728	local: 对照词目汉译
+atlas	cn4-1.txt	4017	8e6d70b152c00ab25aec6547a2a8c4ae90524731282b6c39de055c98533dd4b6	local: 对照词目汉译
+atlas	cn4-2.txt	4347	d66bb3f5a4e20e6d1c507bd4667df11689b04b1b4de78b88ba5674dbf4ea85c9	local: 对照词目汉译
+atlas	cn4-3.txt	1849	7127fac5a8071cf4090714926e0e7449edf7eb91dc5bb62aa4b110a190cfd330	local: 对照词目汉译
+regenerate	c40b1.tsv	5768	6a953049dffe1dc89060aadbec98c27a90a38c43be94ef1aecc2bb5c0c52f9a5	https://github.com/mkpoli/tangut-input/blob/0d10b6020a7020000a53ee22b55c7eda646755f8/data/readings/cells/c40b1.tsv
+regenerate	c40b2.tsv	4959	8ac0753635e776cff5e730b361e4f474b8556a7c3ea3f8a28cb8ad865a4f8b46	https://github.com/mkpoli/tangut-input/blob/0d10b6020a7020000a53ee22b55c7eda646755f8/data/readings/cells/c40b2.tsv
+regenerate	c41b1.tsv	5903	9cf7325afaeb1547fd86d84e1d563a85892f8830887f0b2370dad8e4fbdf4f01	https://github.com/mkpoli/tangut-input/blob/0d10b6020a7020000a53ee22b55c7eda646755f8/data/readings/cells/c41b1.tsv
+regenerate	c41b2.tsv	5095	552e15fe6c6183519d2df4edaf05cda171c66d43b31aa6c2d7b00ff9b80db93e	https://github.com/mkpoli/tangut-input/blob/0d10b6020a7020000a53ee22b55c7eda646755f8/data/readings/cells/c41b2.tsv
+regenerate	c41b3.tsv	4385	5532d8e0d4130b92df35fe46777c9cbdf2096969871b5bb31a509b2e7a495037	https://github.com/mkpoli/tangut-input/blob/0d10b6020a7020000a53ee22b55c7eda646755f8/data/readings/cells/c41b3.tsv
+regenerate	wu-font.ttf	2511888	a7c21e9a99447c3fc47c4989b625e87e707afe38f9bea8dcaa676abf80addac9	https://github.com/mkpoli/tangut-input/blob/0d10b6020a7020000a53ee22b55c7eda646755f8/app/public/fonts/BabelStoneTangutWenhai.ttf
+regenerate	n4522.pdf	27740935	235b5480708c1541d8b93c6326744955d477995bfad549b5f0d700354ffbd408	https://www.unicode.org/wg2/docs/n4522.pdf
+regenerate	utn42.pdf	19676863	da5b91b0f1963e131bc1743e07ae87405a2083c5d493babb834bea6013e78539	https://www.unicode.org/notes/tn42/tn42-2.pdf
+regenerate	key4.txt	13392	b89390b02b559aff42976c5604cd8b24fcf84b3c5a1ff548556042473e5fcea3	local: 依图号、栏位初录的汉词与汉字注音
+regenerate	luo_glossary.parquet	27498513	0c4da6534c6ca776690a1aa99f0901e6f3c4c281021e32aa3f008e306535f124	https://huggingface.co/datasets/FlagRain/TangutOCR-Bench/blob/fe7c0abadff5d96b3b6c6935a45b623a6e894510/data/luo_glossary/test-00000-of-00001.parquet
+regenerate	luo_preface.parquet	1793812	6f184e318d21864c092f54ca8c6cc0d63a26437e8202705b9fb152dd6c71acba	https://huggingface.co/datasets/FlagRain/TangutOCR-Bench/blob/fe7c0abadff5d96b3b6c6935a45b623a6e894510/data/luo_preface/test-00000-of-00001.parquet
+regenerate	zzz_typeset.parquet	8882958	6216d505fe313d8c6f63bdb3242433a8f87839912d1c93eb067c92cb3a66aa5e	https://huggingface.co/datasets/FlagRain/TangutOCR-Bench/blob/fe7c0abadff5d96b3b6c6935a45b623a6e894510/data/zzz_typeset/test-00000-of-00001.parquet
+regenerate	zzz_wb.parquet	48892852	2525dd5f6d054cd7661b57d78daa24be8e6cb400f10cab8bd1b318230f676962	https://huggingface.co/datasets/FlagRain/TangutOCR-Bench/blob/fe7c0abadff5d96b3b6c6935a45b623a6e894510/data/zzz_wb/test-00000-of-00001.parquet

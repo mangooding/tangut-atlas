@@ -1,0 +1,10 @@
+# 署名、许可与所据版本
+
+《西夏文造字谱》及论文的作者为万彬。程序中用于分析或显示的第三方材料各依其原有条款。项目不对公共领域古籍、字形码位、他人转录或客观事实本身主张排他权利。
+
+- 自编程序及页面模板按 [MIT](LICENSE) 开源。论文、原创图表、考释文字以及有独创性的研究数据编排按 [署名 4.0 国际（CC BY 4.0）](https://creativecommons.org/licenses/by/4.0/deed.zh-hans) 许可。再用时请标明万彬、作品名、版本、仓库链接和所作改动。引用文献和他人作品仍须另行标明原出处。
+- [Noto Serif Tangut](https://github.com/google/fonts/tree/main/ofl/notoseriftangut) 按 [SIL OFL 1.1](assets/OFL.txt) 原样随附。Unicode 字符属性遵循 [Unicode License v3](assets/UNICODE-LICENSE.txt)。字形的分列、压缩和显示是研究中的具体选择。
+- 字形参照 [Andrew West 的 Tangut IDS](https://babelstone.co.uk/Tangut/TangutIDS.txt)、[字头表](https://www.babelstone.co.uk/Tangut/WenhaiUnicode.html)、[拆字专题](https://www.babelstone.co.uk/Blog/2010/04/untangling-web-of-characters.html) 及 [mkpoli 的西夏文输入项目](https://github.com/mkpoli/tangut-input/tree/0d10b6020a7020000a53ee22b55c7eda646755f8)。音类、反切及字位参照 [nkay0 的韵书数据](https://github.com/nkay0/Tangut-rhyme-dictionaries-data)。本仓库给出考察字涉及的对照、编码位置和统计关系。未收原站整表。
+- 例句位置及释义覆盖状态据 [Tangut Dictionary Online](https://github.com/wjhuah/tdo/tree/0f3c6d100f28de2c3651a473a64ddcf451052644)，其中有 [MiCA](https://github.com/wjhuah/MiCA)、[Open Tangut](https://github.com/imlooh/open-tangut) 和[古今文字集成](https://www.ccamc.co/tangut_intro.php) 的材料。合编不使多次转录的同一出处成为多份独立证据。公开字谱不含整部词典和例句正文。
+- 《番汉合时掌中珠》据清光山西厳寺、国文学研究资料馆所藏[贻安堂本，DOI 10.20730/100354804](https://doi.org/10.20730/100354804)，原书影采用 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)。校录参考 [FlagRain 的 TangutOCR-Bench](https://huggingface.co/datasets/FlagRain/TangutOCR-Bench/tree/fe7c0abadff5d96b3b6c6935a45b623a6e894510) 和 [mkpoli 试读](https://github.com/mkpoli/tangut-input/tree/62220c2b2816d796bfdafc94b9c02b39b326d2a4/data/readings/cells)。有关图像数据含研究用途限制。论文表 8 按四栏关系重排三例，供学术讨论。公开附表仅列编号、对照关系、校勘状态和出现位置，不分发书影、现代影印页、整部转录或其打包网页。
+- 论文与程序所据版本详见[输入清单](legacy/inputs.tsv)与论文末页。资料受原始许可或使用条件约束的部分，不因与自编代码同列而改用 MIT 或 CC BY。
