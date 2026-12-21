@@ -10,9 +10,29 @@
 
 论文[《西夏文构形回推的证据与限度》](paper/tangut.pdf)以 90 条已有说解检验这一办法，另考察 409 个待考字。“浊”的解释已见龚煌城 1982 年论文第 174 页。值得追问的还有一个相反的例子，程序给“蜂”找到了另一个同样可以译成“虫”的字，字形和汉译都合，却引错了字。
 
+## 六订稿 v1.6.0
+
+[第七轮逐字表](https://mangooding.github.io/tangut-atlas/tables.html#seventh) · [少证 32 字考按](https://mangooding.github.io/tangut-atlas/tables.html#few_notes) · [四栏组外检验](https://mangooding.github.io/tangut-atlas/tables.html#tone_test) · [409 字取件层次](https://mangooding.github.io/tangut-atlas/tables.html#strata) · [《掌中珠》校记](https://mangooding.github.io/tangut-atlas/tables.html#palm_edits) · [58 个基础例组](https://mangooding.github.io/tangut-atlas/tables.html#basis)
+
+“奎宿”和“胃宿”相隔一格，汉字都注“六迎”。夏词首字 <img src="assets/type/172B0.png" width="29" height="28" align="absmiddle" alt="U+172B0"> 和 <img src="assets/type/18025.png" width="29" height="28" align="absmiddle" alt="U+18025"> 只换第一件，各有两件相同，综合韵却分属 2 和 62。见贻安堂本图 10 第三栏第 3、5 格和论文表 53。原书能把不同韵的字注成一样，拿它来校读时，音近和同韵须分开判断。
+
+| 本轮范围 | 逐字核对 | 新列试案 | 仍未立案 |
+| --- | ---: | ---: | ---: |
+| 上轮余字 | 239 | 32 | 207 |
+| 其中疑难 | 97 | 17 | 80 |
+| 疑难中少证 | 32 | 4 | 28 |
+
+音读与音义 17 字，词例 11 字，重出 2 字。另从少证材料提出 4 案，从《掌中珠》校勘提出 2 案。114 条记录涉及 32 字。少证组的“功罪”“婚姻”依赖异写，另两案借邻音，均未据此定音定义。
+
+- [表 55、56](paper/tangut.pdf#page=56) 将三行两列的六字引到克恰诺夫栏，仍合。抽去六字，三种首件仅 7/61 合声，两种末件仅 9/27 合余音及韵调。尚无通行全体的拼音规则。
+- [表 58、59](paper/tangut.pdf#page=59) 从“植栽／蚯蚓”检验成对换件，从“黑参参、冷飕飕、白皑皑”检验重叠字。共尾 <img src="assets/type/1884A-18893.png" width="55" height="28" align="absmiddle" alt="U+1884A U+18893"> 未必专表一种读音。第四十四节双字相异词种数由 16,048 校为 15,831，初统计包含 217 种重叠词。
+- [表 63、64](paper/tangut.pdf#page=64) 重排七轮试案。409 字中有案 202 字，给定组外字，180 字可排第一层，4 字可排第二层。再把未拟的 207 字当作已知，尚有 12 字不能排入。须在五对互借字里各先给一字，[最小组合有 32 种](https://mangooding.github.io/tangut-atlas/tables.html#anchors)。这五对与论文表 65 依另外三法所得的五个起点，问题和条件均不同。
+
+论文共 73 页。查字谱选“七考”，点击字卡中的“取件层次”下方供字，可以沿线返回前几轮。早期条目保留当时判断。本轮校录保留 46 图位置、844 处序文与正文坐标、罗跋、卷末 52 栏正误及 29 栏补遗。其中 34 处有本轮校记，11 处改录。卷末异形以栏图和摘记为主，“掃星”首注存疑，“三類化”左注残。全卷影录合编限个人研究，公开位置、读法修订和[本地重建方法](data/README.md#复算第七轮)。
+
 ## 五订稿 v1.5.0
 
-[第六轮 283 字](https://mangooding.github.io/tangut-atlas/tables.html#sixth) · [38 字考按](https://mangooding.github.io/tangut-atlas/tables.html#least) · [六字组合的对照](https://mangooding.github.io/tangut-atlas/tables.html#conditional) · [成对加件的八组词](https://mangooding.github.io/tangut-atlas/tables.html#paired_words) · [48 个基础例组](https://mangooding.github.io/tangut-atlas/tables.html#basis)
+[第六轮 283 字](https://mangooding.github.io/tangut-atlas/tables.html#sixth) · [38 字考按](https://mangooding.github.io/tangut-atlas/tables.html#least) · [六字组合的对照](https://mangooding.github.io/tangut-atlas/tables.html#conditional) · [成对加件的八组词](https://mangooding.github.io/tangut-atlas/tables.html#paired_words) · [当时的 48 个基础例组](https://github.com/mangooding/tangut-atlas/blob/v1.5.0/data/basis.tsv)
 
 在“六趣轮回”一词的两个字上各加同一个顶件，恰得“颈椎”。李、龚两栏都保留原来的余音和声调，但两个短字在李栏的声母不同。另有两个树名，两字加件后连声母都不变。
 
@@ -210,7 +230,7 @@ python scripts/viewer.py
 
 [历史程序](legacy/README.md)保存字形分析、文献配准、校读与旧版字谱的生成过程。含私人校读底稿、受限影印件、整部第三方转录和释义的本地合订网页不随库发布。部分早期人工底表只有字段说明及指纹，完整复刻旧网页仍需自备。公开版字谱、论文和上述主分析不依赖这些底表。
 
-> 万彬，2026，《西夏文构形回推的证据与限度——以〈文海〉九十条拆字说解与四百零九个待考字为中心》，《西夏文造字谱》五订稿，v1.5.0。
+> 万彬，2026，《西夏文构形回推的证据与限度——以〈文海〉九十条拆字说解与四百零九个待考字为中心》，《西夏文造字谱》六订稿，v1.6.0。
 
 [引用元数据](CITATION.cff) · [代码 MIT](LICENSE) · [论文、原创图表及研究编排 CC BY 4.0，第三方材料另见说明](NOTICE.md)
 

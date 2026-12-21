@@ -4,6 +4,82 @@
 
 所有 TSV 文件为 UTF-8，首行列名。西夏字为补充平面字符。按 Unicode 码点读，不可把 UTF-16 的代理项拆开。行数均不含表头。
 
+## 第七轮
+
+| 文件 | 行数 | 内容 |
+| --- | ---: | --- |
+| [seventh](seventh.tsv) | 239 | 逐字登记本轮的途径、例解和限度。音、词、珠、少四路，字数去重，记录数保留不同检法 |
+| [strata](strata.tsv) | 409 | 每字列供字对、据表和三种起始条件下的层次。待证表示有案而不能排入，未拟表示无案 |
+| [anchors](anchors.tsv) | 32 | 先给未拟 207 字，令有案 202 字均可排入的全部最小增补方案 |
+| [suppliers](suppliers.tsv) | 533 | 对每一供字，分别列至少一案用到和各案都用到的目标字 |
+| [few_notes](few_notes.tsv) | 32 | 少证字逐条考按。试案四字列供字与所取部分 |
+| [few_forms](few_forms.tsv) | 32 | 含异写的段频、可拼对、倒置与两序都成词的供字。独见不等于原始 |
+| [few_exchange](few_exchange.tsv) | 13 | 少证字与邻字的差段，在第三字异写中也见的各对 |
+| [few_check](few_check.tsv) | 3 | 遮音对照。分母分形对和有方向的读音试验，缺音栏的零不作反证 |
+| [tone_seed](tone_seed.tsv) | 6 | 三行二列，分字核对音栏、《同音》字位和切语计数 |
+| [tone_grids](tone_grids.tsv) | 3 | 克栏的排法与分层期望 |
+| [tone_outside](tone_outside.tsv) | 88 | 六字以外，同部位用同一首末件的检字记录。按部位计 |
+| [tone_test](tone_test.tsv) | 7 | 借音括号的分层比较，尾率依组合数算，有事后选择 |
+| [tone_trials](tone_trials.tsv) | 116 | 四栏音读及音义的初筛，保留后续未取者 |
+| [tone_cases](tone_cases.tsv) | 95 | 声韵、音义诸案。17 字可有多解。各条同列原序和限制 |
+| [tone_control](tone_control.tsv) | 9 | 四栏可核字的实得与层内对照。按件数与借音括号分层 |
+| [tone_changes](tone_changes.tsv) | 7 | 字形对应与反例 |
+| [tone_neighbors](tone_neighbors.tsv) | 3 | 两供字同读同切，与待考字至少同韵号或声母 |
+| [word_abb](word_abb.tsv) | 22 | ABB 词形及取件核对 |
+| [word_cases](word_cases.tsv) | 13 | 词证试案 11 字。与音读方案重出二字 |
+| [word_changes](word_changes.tsv) | 115 | 两词同加同换，含异拆。主表 102 例 |
+| [word_frames](word_frames.tsv) | 45 | 同译同位及相近词例 |
+| [word_tests](word_tests.tsv) | 21 | 词种、可比对、可检字等各依该行条件 |
+| [word_transfer](word_transfer.tsv) | 24 | 从整词改法回查单字，含植栽、蚯蚓用件的反例 |
+| [palm_map](palm_map.tsv) | 844 | 旧版各格四栏的取值方式、画框和对照稿地址 |
+| [palm_index](palm_index.tsv) | 844 | 改订后各格的标记和字串长度，含分隔与存疑符号 |
+| [palm_edits](palm_edits.tsv) | 34 | 校记及本次改读，栏字段为短线时照留前录 |
+| [palm_ends](palm_ends.tsv) | 9 | 题签、刊记、跋、手校记及首尾诸叶 |
+| [palm_plates](palm_plates.tsv) | 81 | 原表页行列与推定格位，按出版物原栏逐一编号，异形查图 |
+| [palm_hits](palm_hits.tsv) | 32 | 夏词及左注的逐字位置。贻安堂 13 处、俄影分栏 19 处，含重出 |
+| [palm_pairs](palm_pairs.tsv) | 10 | 同本两格整串右注相同，夏词仅一字不同，正文 8 对、俄影 2 对 |
+| [palm_elision](palm_elision.tsv) | 2 | 删内部一件后与本字一段相合，李栏同余音、同韵调而异声母 |
+
+### 复算第七轮
+
+以下在仓库根目录运行，Python 3.10 以上。第一组只需公开表，核对记录和取件次序。第二组另用前版约定的外部输入。各脚本默认比对，生成时才加 `--write`。few_notes、palm_map、palm_edits、palm_plates、palm_ends 和 basis 含编者的判断或定位，不由统计程序自动产生。新字形表取自[魏安异形表](https://www.babelstone.co.uk/Fonts/Tangut_Variants.html)，原页另存为 few11var.html，版本指纹见 few.py。F 号为字体的私用区标识。
+
+```sh
+python scripts/tones.py
+python scripts/words.py
+python scripts/seventh.py
+python scripts/strata.py
+python scripts/viewer.py
+```
+
+```sh
+python scripts/tones.py --inputs ../tangut-inputs
+python scripts/words.py --inputs ../tangut-inputs
+python scripts/few.py --inputs ../tangut-inputs --variants ../tangut-inputs/few11var.html
+python scripts/pearl.py ../tangut-inputs
+python scripts/seventh.py --inputs ../tangut-inputs
+python scripts/strata.py
+```
+
+依据第六轮未列途径的字取 239 字。试案不以形段可切为充分条件。前两条复算所用拟音字段来自 entries.json.gz，李、龚、三宅、克分别取 0、1、3、4 列。三宅栏末位按等别读，另核调类。括号分层取汉释含左括号“【”为标记。音义比较去括号及沿用停用表后，限至少共用一个覆盖至多 30 字的汉字，且须另有同段同义例、同词或共两字。重排固定供字池及各目标字分界，按件数及有无括号互换整套音读。合音属于取件试验。不得把模拟供字对回填反切原录。词比较以词序定位，GHC 整词读音与单字音栏有时不同。
+
+strata 合并七轮实际采用的 202 个目标字，按目标、两供字和来源表去重，不按所有机械可拼式排层。同一个案两供字都已给定才可入下一层，异写与笔段方案照收。sound_pairs 删去旁组，flips 只取第六轮指定的四个词序，三条手校说见 sixth 的说明。一次只给 409 字外的字，一次还给 207 个未拟字，一次只隐去本轮的 239 字。每次都从头算。anchors 穷举第二种条件下剩余 12 字的子集，到最小可行基数为止。计数依赖已登记的解释，不能用作字的创制年代。
+
+### 《掌中珠》对读本
+
+本地重建请按[使用说明](../NOTICE.md)取得 [FlagRain 固定版本](https://huggingface.co/datasets/FlagRain/TangutOCR-Bench/tree/fe7c0abadff5d96b3b6c6935a45b623a6e894510)四个子集，以子集名加 `.parquet` 置入输入目录。需有 duckdb 的 Python 模块。也可提供相同顺序的 JSON 数组，每行依次为 id、page、folio、role、text。四个原文件 SHA-256 如下。
+
+```
+0c4da6534c6ca776690a1aa99f0901e6f3c4c281021e32aa3f008e306535f124  luo_glossary.parquet
+6f184e318d21864c092f54ca8c6cc0d63a26437e8202705b9fb152dd6c71acba  luo_preface.parquet
+6216d505fe313d8c6f63bdb3242433a8f87839912d1c93eb067c92cb3a66aa5e  zzz_typeset.parquet
+2525dd5f6d054cd7661b57d78daa24be8e6cb400f10cab8bd1b318230f676962  zzz_wb.parquet
+```
+
+校核表不需要书影。生成影录合编时，另按[贻安堂本](https://doi.org/10.20730/100354804)原图次第备齐 46 幅等比宽 2150 像素的 JPEG，存入输入目录 `zzz/00000.jpg` 至 `zzz/00045.jpg`。高清局部可选，文件名如 `details/30.3.2.jpg`。运行 `python scripts/pearl.py ../tangut-inputs --dest ../private-edition`。结果仅供个人研究。TSV 共 3,237 行，底本 934 行含 844 格、9 条卷端记录、81 栏附表，另列俄影 1,218 组和排印选页 1,085 行。三个计量单位不同，不能合称词数。
+
+坐标为从一开始的图、栏、格。画框依左上角横纵位置、宽、高。旧标及新表四栏顺序为右注汉字、夏词、汉译、左注夏字。palm_map 中 @p、@r 分指贻安堂与俄影分栏号，冒号后为从零起、右端不含的码点区间，斜线为同格并列。正文的“初、录、俄、拟、试、校、订、空、题”区分旧录、采用分栏、参俄影、拟补、试读、前校、今订、未录、篇题。空白不一概判作原缺。palm 表和 palm_refs 仍记前版状态。卷末正误、补遗以分栏书影保存异形，摘记未尽隶定。文中“图”若无另注，指该藏本的图号。
+
 ## 第六轮
 
 | 文件 | 行数 | 内容 |
@@ -26,7 +102,7 @@
 
 `sixth` 按第五轮未列途径的字头取集。构件序沿用前一版的四处校订。倒词表另设校形层。供字限 5,324 字，目标在池外。按形数以每个分界和有序来源对为一式，供字须相异，片段在同一字重复出现只算一次。单边取音数独立按分界累加，另一边可以无供字。合读限定同一分界。顺取声要求声母同而余音异，顺取韵要求声母异而余音、综合韵、调均同。空值表示不能比音，零为已检无解。单边相合不保证两段能拼全。
 
-本切按位置与上下字三项去重，包含承切。构件法用 5,989 字，笔序法按可核笔画码取字。两法的 164、166 各有分母。正序词表和倒序词表则从两字皆可分件且相异的 16,048 种词中取，排除目标字自身。倒序允许同一词多种分界。少证组的段见字数含本字，换件邻字不含本字。
+本切按位置与上下字三项去重，包含承切。构件法用 5,989 字，笔序法按可核笔画码取字。两法的 164、166 各有分母。正序词表和倒序词表则从两字皆可分件且相异的 15,831 种词（原总数 16,048 含重叠词 217 种）中取，排除目标字自身。倒序允许同一词多种分界。少证组的段见字数含本字，换件邻字不含本字。
 
 声韵重排由 `patterns.py` 逐项计算。令同列为同余音、同韵号、同调的字。每列在本组内无放回分配声母，各列独立，按所有相异的行声母组合求和。再分层用词表释义是否含“【”。三宅栏保留等别数字，声调另核。四字用同向字对组合，六字用三行或三列的相同分界关系。交换行列次序、同一关系的不同切分不重计。候选可以共享字，均数并非检验概率。各表的字面来源和证据限制详论文第四十二至五十二节及附录五。
 
@@ -146,7 +222,7 @@
 | [unplaced](unplaced.tsv) | 26 | 文字栏未收的 26 字。换一件限等长同序，含同批待考字。前段、后段全字分别列出各分界的可能，双拼须在同一处分界 |
 | [prefix_test](prefix_test.tsv) | 37 | 从有可分读音的字逐个抽去自身，再依首段预测声母。只列满足门槛的字。亲缘字族重叠，不作独立样本 |
 | [whole_test](whole_test.tsv) | 231 | 按构件序能分作两个整字的有读字及其来源组合，不要求原有层级不变。逐对比较声母及余音，未预设两音一定相合 |
-| [basis](basis.tsv) | 48 | 手编例组，五订稿增至 48 项，列代表字、功能、参看字、出处和限制。与原表 5 个全形起点的选取口径不同，不可相加 |
+| [basis](basis.tsv) | 58 | 手编例组，六订稿增至 58 项，列代表字、功能、参看字、出处和限制。与原表 5 个全形起点的选取口径不同，不可相加 |
 
 ### 复核规则
 

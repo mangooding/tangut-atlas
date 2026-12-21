@@ -1,3 +1,5 @@
 * text=auto eol=lf
 *.ttf binary
 *.pdf binary
+# A tab at the end of a TSV row encodes an empty last field.
+*.tsv whitespace=-blank-at-eol

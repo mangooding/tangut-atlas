@@ -38,3 +38,8 @@
 - 单字条校勘参 [West、Zaytsev 2025，N5305](https://www.unicode.org/wg2/docs/n5305-TangutGlyphChanges.pdf)，页 95、134、144。U+185B2 异写关系据前人，倒取双字词的解释为本项目试案。《番汉合时掌中珠》甲本 13.4B、《杂字》乙本和韩氏注据提案转引。未据此声称已完成《掌中珠》全文校录。
 - 旧拟位、检字号与笔码参 [N4522](https://www.unicode.org/wg2/docs/n4522.pdf)、[N5134](https://www.unicode.org/wg2/docs/n5134-Tangut-corrections.pdf) 以及魏安[《文海研究》检字索引](https://www.babelstone.co.uk/Tangut/WHYJ_Index.html)。同音条次与韵位的不同编号须逐项对应。
 - [32 张构件示意](assets/diagrams)取随附 Noto Serif Tangut 的构件轮廓，Copyright 2022 The Noto Project Authors，随附 [SIL OFL 1.1](assets/OFL.txt)。依结构式独立排布，供查检布局，不能用于核定笔形或代替字书原图。行内字样与构件示意可用 `python scripts/readme.py --write` 和 `python scripts/diagrams.py --write` 重建。
+
+## 六订稿
+
+- 影录合编据[清光山西厳寺藏本，国文学研究资料馆](https://doi.org/10.20730/100354804)，图像依 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)，作等比缩放、框选与局部展示。参用 [FlagRain 分栏及选页](https://huggingface.co/datasets/FlagRain/TangutOCR-Bench/tree/fe7c0abadff5d96b3b6c6935a45b623a6e894510)。分栏数据集标明研究用途。所据《俄藏黑水城文献》第十册与《番汉合时掌中珠整理与研究》的影印和排印内容均留在外部。请依各来源的使用条件自行取得材料。公开仓库含定位、订读、简短引例、录入和编排程序。研究用影录本不适用项目的开源许可。
+- 异写参 [Andrew West, Tangut Variants](https://www.babelstone.co.uk/Fonts/Tangut_Variants.html)，例如 F0568、F0289 及 F045F。卷中轮图另参 [West 2006，Mani Stones in Many Scripts](https://www.babelstone.co.uk/Blog/2006/11/mani-stones-in-many-scripts.html) 所引铜镜摹文。各类来源与字形判定见论文第五十三至六十五节。旧版分母校正见第四十四节。
