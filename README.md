@@ -10,9 +10,37 @@
 
 论文[《西夏文构形回推的证据与限度》](paper/tangut.pdf)以 90 条已有说解检验这一办法，另考察 409 个待考字。“浊”的解释已见龚煌城 1982 年论文第 174 页。值得追问的还有一个相反的例子，程序给“蜂”找到了另一个同样可以译成“虫”的字，字形和汉译都合，却引错了字。
 
+## 五订稿 v1.5.0
+
+[第六轮 283 字](https://mangooding.github.io/tangut-atlas/tables.html#sixth) · [38 字考按](https://mangooding.github.io/tangut-atlas/tables.html#least) · [六字组合的对照](https://mangooding.github.io/tangut-atlas/tables.html#conditional) · [成对加件的八组词](https://mangooding.github.io/tangut-atlas/tables.html#paired_words) · [48 个基础例组](https://mangooding.github.io/tangut-atlas/tables.html#basis)
+
+在“六趣轮回”一词的两个字上各加同一个顶件，恰得“颈椎”。李、龚两栏都保留原来的余音和声调，但两个短字在李栏的声母不同。另有两个树名，两字加件后连声母都不变。
+
+| 词序 | 短形 | 所加 | 长形 | 词序 |
+| --- | --- | --- | --- | --- |
+| 13079 | <img src="assets/type/18197-186A2.png" width="55" height="28" align="absmiddle" alt="U+18197 U+186A2"> 六趣轮回 | <img src="assets/type/1884A.png" width="29" height="28" align="absmiddle" alt="U+1884A"> | <img src="assets/type/174C7-174A0.png" width="55" height="28" align="absmiddle" alt="U+174C7 U+174A0"> 颈椎 | 3572 |
+| 201 | <img src="assets/type/1705D-18300.png" width="55" height="28" align="absmiddle" alt="U+1705D U+18300"> 弯曲 | <img src="assets/type/18869.png" width="29" height="28" align="absmiddle" alt="U+18869"> | <img src="assets/type/176EA-177AA.png" width="55" height="28" align="absmiddle" alt="U+176EA U+177AA"> 树名 | 4863 |
+| 14107 | <img src="assets/type/182D6-18338.png" width="55" height="28" align="absmiddle" alt="U+182D6 U+18338"> 西方 | <img src="assets/type/18869.png" width="29" height="28" align="absmiddle" alt="U+18869"> | <img src="assets/type/176FE-17768.png" width="55" height="28" align="absmiddle" alt="U+176FE U+17768"> 树名 | 4896 |
+
+两组六字中，三行两列的一组最值得注意。先固定字形和每列的余音、韵号、调，在相同余音、韵号、调内交换声母。李栏 19 种三行两列的排法，实得 1 组，重排均数 0.000298。两行三列有 121,616 种排法，同得 1 组，均数却是 0.299。这个比较支持局部整齐的配合，全谱尚不能按此通读。详见论文第 42 至 47 节。
+
+| 本轮范围，逐层包含 | 字数 | 有取件方案 | 未立案 |
+| --- | ---: | ---: | ---: |
+| 第五轮余字 | 283 | 44 | 239 |
+| 其中疑难字 | 109 | 12 | 97 |
+| 其中旁证最少 | 38 | 6 | 32 |
+
+44 字按字头去重。[构件取法](https://mangooding.github.io/tangut-atlas/tables.html#links) 29 字，[笔码取法](https://mangooding.github.io/tangut-atlas/tables.html#traces) 10 字，两表重合 2 字。另列文献校补 2 字、比形 2 字、倒词 3 字。各轮取法和可用材料不同。**有取件方案的数目不能当作破译数。**
+
+- [“牵” U+1842D](https://mangooding.github.io/tangut-atlas/#U+1842D) 由前人所引《文海》1.56.231 可定两侧来源。“富”可接合本切上下字的笔画，分件却有差异。
+- [“龙” U+185B2](https://mangooding.github.io/tangut-atlas/#U+185B2) 据[《掌中珠》等图版和校说](https://www.unicode.org/wg2/docs/n5305-TangutGlyphChanges.pdf#page=144)是 U+185A8 的异写。撤销第四轮与 U+185A1 同顶的比较。字体可能显示旧形，校读以构件 543 为准。
+- 网页覆盖 6,177 字，内置字体能显示其中 6,145 字。余下 32 字按码位检索，查字页附独立拼排的构件示意与原图出处。示意图只说明结构。附表保留原码与旧读以便重算。
+
+五订稿共 60 页。网页版选“六考”查看各字考按，选“三栏对读”检验不同拟音。前四订所列页数、表数均指当时版本。
+
 ## 四订稿 v1.4.0
 
-[论文四订稿](paper/tangut.pdf) · [294 字逐字表](data/fifth.tsv) · [40 字复查](data/forty.tsv) · [旧拟位及笔画码](data/strokes.tsv) · [取件主表](data/bridges.tsv) · [两项另案](data/supplement.tsv) · [基础例组](data/basis.tsv)
+[论文四订稿](https://github.com/mangooding/tangut-atlas/releases/download/v1.4.0/tangut.pdf) · [294 字逐字表](data/fifth.tsv) · [40 字复查](data/forty.tsv) · [旧拟位及笔画码](data/strokes.tsv) · [取件主表](data/bridges.tsv) · [两项另案](data/supplement.tsv) · [基础例组](data/basis.tsv)
 
 表 23 的六字若遮住一字，都能凭余下三字找回读音。把同一办法用于表外，前段表声母的检验另有 59 字可核，没有一字全合。倒过来让末段表声母，36 字中也没有一字全合。两项检验均以字计，缺形与无可比音分列，详见[逐路结果](data/corner.tsv)。
 
@@ -34,7 +62,7 @@
 
 两案分别是 <img src="assets/type/17DCA.png" width="29" height="28" align="absmiddle" alt="U+17DCA"> 借异形 <img src="assets/type/18225.png" width="29" height="28" align="absmiddle" alt="U+18225"> 取件，<img src="assets/type/179A9.png" width="29" height="28" align="absmiddle" alt="U+179A9"> 从倒序双字词和汉译取件。若仅收主表，仍缺 285 字。主表的 <img src="assets/type/1787B.png" width="29" height="28" align="absmiddle" alt="U+1787B"> 又有句法上的疑问。三路遮读共二十个可核分界，仅 <img src="assets/type/1747D.png" width="29" height="28" align="absmiddle" alt="U+1747D">、<img src="assets/type/17CAA.png" width="29" height="28" align="absmiddle" alt="U+17CAA"> 合读。另有 <img src="assets/type/17266.png" width="29" height="28" align="absmiddle" alt="U+17266"> 可试读 phji，声调未定，参见[索氏转录栏及同号别字](data/spellings.tsv)。不凭试音补写字书原切。
 
-四订稿共 48 页，新增第三十二至四十一节及附录四。表 35 另检出 <img src="assets/type/174DC.png" width="29" height="28" align="absmiddle" alt="U+174DC"> 的原切与取形相合，仍存于[表外复核](data/repairs.tsv)。基础例组现列 36 项，各有参看字和适用限制。离线打开 `index.html`，选择“五考”或“声韵复验”，可逐字读主表、另案、同位词对及推读失败的例子。
+四订稿共 48 页，新增第三十二至四十一节及附录四。表 35 另检出 <img src="assets/type/174DC.png" width="29" height="28" align="absmiddle" alt="U+174DC"> 的原切与取形相合，仍存于[表外复核](data/repairs.tsv)。当时基础例组列 36 项，各有参看字和适用限制。离线打开 `index.html`，选择“五考”或“声韵复验”，可逐字读主表、另案、同位词对及推读失败的例子。
 
 ## 三订稿 v1.3.0
 
@@ -122,6 +150,9 @@ python scripts/revisit.py
 python scripts/matrix.py
 python scripts/bridges.py
 python scripts/grids.py
+python scripts/links.py
+python scripts/traces.py
+python scripts/patterns.py
 ```
 
 - **全谱。** 在 6,177 个码位中，5,989 字进入结构比较。三种全形判据都保留且有同组、共反切根据的起点有五个。起点随判据改变，不能据此确定“最早五字”。
@@ -162,6 +193,15 @@ python scripts/extend.py --inputs ../tangut-inputs
 
 三订稿在再订稿原料外另用清单中的 `unicode.txt`。运行 `python scripts/matrix.py --inputs ../tangut-inputs` 重建并比对 12 张研究表。默认仅校验。`rare_notes.tsv` 是 45 则手编考按，只检查字头与覆盖。程序不复原作者的训释判断。
 
+五订稿沿用上一版输入，按以下顺序核对构件、笔序、全体和声韵组合。加 `--write` 才会改写派生表。38 字考按和基础例组为编者手录。网页生成用 Python 标准库。重制说明页行内图及 32 张字形示意时，分别使用 Pillow 和 fontTools。
+
+```sh
+python scripts/links.py --inputs ../tangut-inputs
+python scripts/traces.py --inputs ../tangut-inputs
+python scripts/patterns.py --inputs ../tangut-inputs
+python scripts/viewer.py
+```
+
 四订稿沿用上述原料，另需清单内的 `wenhai.json.gz`。先运行 `python scripts/bridges.py --inputs ../tangut-inputs`，再运行 `python scripts/grids.py --inputs ../tangut-inputs`。两者默认重建后逐行比对，不写文件。若指定 `--write`，须按上述顺序生成，程序仍会使用已发布的历史研究表。N4522 的 40 项拟位对照及笔码属于人工编校输入，脚本只核验覆盖。详见[附表读法](data/README.md)。
 
 用 `python scripts/viewer.py` 可从附表重建本地字谱。论文的[排版源文件](paper/tangut.html)采用 A4，按原大打印、关闭浏览器页眉页脚、启用背景图形。已排好的 PDF 嵌入字体，应以该文件核对版面与字形。
@@ -170,7 +210,7 @@ python scripts/extend.py --inputs ../tangut-inputs
 
 [历史程序](legacy/README.md)保存字形分析、文献配准、校读与旧版字谱的生成过程。含私人校读底稿、受限影印件、整部第三方转录和释义的本地合订网页不随库发布。部分早期人工底表只有字段说明及指纹，完整复刻旧网页仍需自备。公开版字谱、论文和上述主分析不依赖这些底表。
 
-> 万彬，2026，《西夏文构形回推的证据与限度——以〈文海〉九十条拆字说解与四百零九个待考字为中心》，《西夏文造字谱》四订稿，v1.4.0。
+> 万彬，2026，《西夏文构形回推的证据与限度——以〈文海〉九十条拆字说解与四百零九个待考字为中心》，《西夏文造字谱》五订稿，v1.5.0。
 
 [引用元数据](CITATION.cff) · [代码 MIT](LICENSE) · [论文、原创图表及研究编排 CC BY 4.0，第三方材料另见说明](NOTICE.md)
 

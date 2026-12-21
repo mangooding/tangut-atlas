@@ -32,3 +32,9 @@
 - [N4522 原表](https://www.unicode.org/wg2/docs/n4522.pdf)的旧拟位、笔码只列核对需要的单字资料。N5217R 图 21、24 见[编码提案第 26 页](https://www.unicode.org/L2/L2023/23246-wg2-n5217r2.pdf#page=26)及第 29 页。U+18D0C、U+18D0F 超出随附字体覆盖范围，在论文以码位和构件序指代。
 - 读音字段见既有固定版本 `entries.json.gz`。索氏栏是[维基词典相应转录栏](https://en.wiktionary.org/wiki/Module:txg/data/Sofronov1968)的转录资料，未校索氏原书。另核 [Miyake 数据表](https://www.amritas.com/Tangut/tangutdb-1-0.pdf#page=166)和[《同音》图版检索](https://www.babelstone.co.uk/Tangut/TongyinLookup.html)。字表重复采用某一读法不能计为多份原始证据。
 - 《大悲陀罗尼》例据[梵夏对读本](https://wikisource.org/w/index.php?oldid=909689)，所据录文有拟补。引例只用于核实记音用法。其他例证的字头、词序、字书条号均按原有清单定位。
+
+## 五订稿
+
+- 单字条校勘参 [West、Zaytsev 2025，N5305](https://www.unicode.org/wg2/docs/n5305-TangutGlyphChanges.pdf)，页 95、134、144。U+185B2 异写关系据前人，倒取双字词的解释为本项目试案。《番汉合时掌中珠》甲本 13.4B、《杂字》乙本和韩氏注据提案转引。未据此声称已完成《掌中珠》全文校录。
+- 旧拟位、检字号与笔码参 [N4522](https://www.unicode.org/wg2/docs/n4522.pdf)、[N5134](https://www.unicode.org/wg2/docs/n5134-Tangut-corrections.pdf) 以及魏安[《文海研究》检字索引](https://www.babelstone.co.uk/Tangut/WHYJ_Index.html)。同音条次与韵位的不同编号须逐项对应。
+- [32 张构件示意](assets/diagrams)取随附 Noto Serif Tangut 的构件轮廓，Copyright 2022 The Noto Project Authors，随附 [SIL OFL 1.1](assets/OFL.txt)。依结构式独立排布，供查检布局，不能用于核定笔形或代替字书原图。行内字样与构件示意可用 `python scripts/readme.py --write` 和 `python scripts/diagrams.py --write` 重建。

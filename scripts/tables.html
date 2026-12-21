@@ -28,7 +28,7 @@ const missing=/[\u{187F8}-\u{187FF}\u{18D09}-\u{18D20}]/gu;
 const show=x=>x.replace(missing,cp);
 function cell(tr,x,head){
  const el=document.createElement(head?'th':'td');tr.append(el);
- if(!head&&heads.has(x)){const a=document.createElement('a');a.href='index.html#'+cp(x);a.textContent=show(x);a.title=cp(x);el.append(a);return}
+ if(!head&&heads.has(x)){const a=document.createElement('a');a.href='index.html#'+cp(x);a.textContent=show(x);a.title=cp(x);if(show(x)!==x){const im=new Image(36,36);im.src='assets/diagrams/'+cp(x).slice(2)+'.svg';im.alt='构件示意';im.style.verticalAlign='middle';a.prepend(im);a.title='构件拼排示意，点击查原图出处'}el.append(a);return}
  const text=document.createElement(!head&&x.length>27?'span':!head&&/^[\u{17000}-\u{18D20}]+$/u.test(x)?'b':'div');
  text.textContent=show(x);el.append(text)
 }
