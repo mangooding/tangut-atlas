@@ -73,10 +73,12 @@ footer a{display:inline-block;margin-right:18px}
 @media(max-width:720px){
 main{margin:0;border:none}header{padding:16px 15px 18px 39px;gap:10px}h1{letter-spacing:.05em}header p{font-size:11px;letter-spacing:.05em}header a{font-size:12px}.seal{font-size:15px}
 .layout{display:block}aside{border:0;border-bottom:1px solid var(--rule);padding:14px 16px 8px}.grid{grid-template-columns:repeat(8,minmax(0,1fr))}.grid button{font-size:clamp(22px,6vw,29px)}
-nav{padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}nav button{font-size:14px;padding:7px 0 4px}nav small{font-size:12px;margin-left:3px}
+nav{padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}nav button{font-size:14px;padding:7px 0 4px}nav small{font-size:11px;margin-left:2px}
 .g{font-size:52px}h2{font-size:18px}code{font-size:14px}.paginate{margin:4px 0}.hint{margin:8px 0}article{padding-top:15px}.block button.t{font-size:32px}footer{padding:15px}
 }
 @media(max-width:380px){.grid{grid-template-columns:repeat(6,minmax(0,1fr))}header{padding-left:31px;gap:7px}.seal{display:none}.op{font-size:17px}.block .t{font-size:18px}}
+.proof6{margin:10px 0;padding:8px 13px;border-left:3px solid var(--rule);background:#f3efe3;overflow-wrap:anywhere}
+.proof6 .t{font-size:22px}.proof6 p{margin:3px 0}.proof6 .meta{font-size:14px}.proof6 a{color:inherit}article{min-width:0}
 </style></head>
 <body><main>
 <header><div><h1>西夏文造字谱</h1><p>构形与文献对读　·　万彬</p></div><span class="seal">万彬</span><a href="paper/tangut.pdf">阅读论文 ↗</a></header>
@@ -131,11 +133,34 @@ const glyph=x=>x.codePointAt(0)>=0x187f8&&x.codePointAt(0)<=0x187ff||x.codePoint
 const button=x=>I.has(x)?'<button class="t" data-x="'+x+'" title="'+I.get(x)[1]+' '+(gloss[x]||'')+'">'+glyph(x)+'</button>':esc(x);
 const buttons=L=>uniq(L).map(button).join('');
 const heads='𘔥𗃎𗚐𘉟𘛣';
+const J=index(D.recheck),snd=group(D.sound_pairs),lex=group(D.word_pairs),var6=index(D.variants),un=index(D.unplaced);
+const cited6=group(D.sound_pairs.flatMap(([x,g,u,v])=>[[u,x],[v,x]]));
+const hints6={
+ '𗄂':'译音“这”。与 𗄗 同属第 36 韵平声。互换两字的余音，原有的两组拼法都失效。',
+ '𗄗':'译音“知”。与 𗄂 的区别在余音中的 w。末件不同，两字不可只凭同一韵号互换。',
+ '𗄅':'魏安据甲本 34B、乙本 14A 校末件为 𘡱。旧序无解，校后可取 𗡮 的左件。字库所见或仍为旧形。',
+ '𗊤':'魏安校末件为 𘠈。李范文所举 𗋋、𘄻 可以合形，但 ja1 与 jwa1 的写法有别。',
+ '𗄆':'下字 𗳓 在李范文栏作 śjar1，龚煌城栏作 śjwar1。此解依赖拟音版本。',
+ '𗄐':'九个译音字共同借用开头两件，候选下字均以 ś 起首。取件顺序不能用来定年。',
+ '𗢪':'𗪶、𗫰 和组外的 𗨽 都保留这两件，并有 p 声母相应。',
+ '𗷒':'同首段支持 t-。若再取 𗄼 全部两件并借其韵调，可试读 tja1。末段另有多解，未把这个读法录为定音。',
+ '𗷋':'末件也见于 𗝴，另有多种配音。只试拟声母。',
+ '𗄇':'同首段的十二个有读字都以 tś 起首，末件所指的韵调未能确定。',
+ '𘟟':'砍切。𘫨 在 5,989 字中只见于 𗂴、𗘵、𘟟 三字。另一件 𘦳 见于 431 字，辨义力相差很大。',
+ '𗁹':'“逼迫”与“噎”能互供 𘠁𘧀。详见 𗙉 的释文候选，不能据此安排先后。',
+ '𗡕':'三个同词字都能供 𘫩，词义关乎乳食。尚不能断定究竟取自哪一个字。',
+ '𗨑':'李范文用 𗫬、𗓍。前者与被切字全音相同，故被严格条件排除。下列拼法不含所录原对。',
+ '𗫕':'反切上字有 𗮐、𗮑 两录，拆分同形。沿用旧表的不可比标记。',
+ '𘄶':'校形后若仍从原表读 b 声母，匹配消失。魏安另有 t 声母的解释。',
+ '𘅱':'校后可按 𘄹 与 𗅔 取形，后字读法与所用音表不合。'
+};
+const basis=index(D.basis);
 const sets=[
  ['考释',[...new Set(['𗅿','𘆾','𘜊','𘜋','𗖯','𗲅',...D.proposals.map(z=>z[0])])]],
  ['对照',['𗾡','𘀈',...[...C.keys()].filter(x=>!'𗾡𘀈'.includes(x))]],
  ['复核',[...R.keys()]],['起点',[...heads]],['全谱',X],
- ['辞例',X.filter(x=>witness(x).length||refs(x).length)]
+ ['辞例',X.filter(x=>witness(x).length||refs(x).length)],
+ ['再考',[...new Set(['𗄅','𗄂','𗄗','𘟟','𗷒',...J.keys()])]],['基础',[...basis.keys()]]
 ];
 const filters=[
  [['全部候选',x=>1],['仅一对来源',x=>uniq(proposals(x).map(r=>r[3]+r[4])).length===1],['多组来源',x=>uniq(proposals(x).map(r=>r[3]+r[4])).length>1],['反切候选',x=>proposals(x)[0][1]!=='释文取件']],
@@ -143,9 +168,11 @@ const filters=[
  [['全部复核',x=>1],...uniq(D.review.map(y=>y[1])).map(k=>[k,x=>R.get(x)[1]===k]),['仍缺可靠释义',x=>R.get(x)[8]==='1']],
  [['三法交集，兼有共切',x=>1]],
  [['全部码位',x=>1],['纳入构形比较',x=>I.get(x)[2]==='纳入'],['待校或未拆',x=>I.get(x)[2]!=='纳入'],['初筛无连线',x=>I.get(x)[4]!=='-1'],['合编无中文内容',x=>I.get(x)[7]!=='合编有中文']],
- [['有例句或底本栏位',x=>1],['合编例句',x=>witness(x).length],['掌中珠底本',x=>refs(x).length]]
+ [['有例句或底本栏位',x=>1],['合编例句',x=>witness(x).length],['掌中珠底本',x=>refs(x).length]],
+ [['全部再考',x=>1],['无可比反切和释文',x=>J.get(x)[1]!=='丙'],['QY 组',x=>J.get(x)[3]==='1'],['QY 音形相合',x=>J.get(x)[3]==='1'&&snd(x).length],['组外音形线索',x=>J.get(x)[3]==='0'&&snd(x).length],['同词取件',x=>lex(x).length],['至少两表有同音参照',x=>J.get(x)[11]+J.get(x)[12]],['韵表未收',x=>un.has(x)],['试拟声母',x=>J.get(x)[13]],['两法仍未拼全',x=>!snd(x).length&&!lex(x).length]],
+ [['全部例组',x=>1],...['表音','表意','构件'].map(n=>[n,x=>basis.get(x)[1]===n])]
 ];
-const help=['同一来源对可以有不止一种取法。','遮住拆字原录，检验回推能否重获原对。','在前几次筛选后留待核查的 409 字。','表 10 的五个起点，供音方向仍须考证。','少数新补字用十六进制码位代示。','列出书名、字位及词字与注音的区别。'];
+const help=['同一来源对可以有不止一种取法。','遮住拆字原录，检验回推能否重获原对。','在前几次筛选后留待核查的 409 字。','三法保留的五个起点，供音方向仍须考证。','少数新补字用十六进制码位代示。','列出书名、字位及词字与注音的区别。','检索原考察未拼全的字，音形候选不作传本反切。','按功能选列代表字。点击参看字核查，顺序不代表年代。'];
 let mode=0,subset=0,at=0,current='𗅿',pool=[],trail=[];
 const size=()=>innerWidth>720?36:innerWidth>380?16:12;
 function nav(){
@@ -163,21 +190,45 @@ function paint(){
  $('home').hidden=!trail.length;
 }
 function card(x){
- const [,cp,status,len,st,t,q,cn,m,a]=I.get(x),w=R.get(x),old=C.get(x);
- let s='<div class="head"><div class="g">'+glyph(x)+'</div><div><h2>'+(gloss[x]||'')+' <code>'+cp+'</code></h2><div class="meta">'+(status==='纳入'?'末端构件 '+len+' 件':status)+'　·　'+cn+(m==='1'?'（来源并列）':'')+'</div></div></div>';
+ const [,cp,status,len,st,older,q,cn,merged,a]=I.get(x),w=R.get(x),old=C.get(x);
+ let s='<div class="head"><div class="g">'+glyph(x)+'</div><div><h2>'+(gloss[x]||'')+' <code>'+cp+'</code></h2><div class="meta">'+(status==='纳入'?'末端构件 '+len+' 件':status)+'　·　'+cn+(merged==='1'?'（来源并列）':'')+'</div></div></div>';
  const sec=(t,b)=>{if(b)s+='<h3>'+t+'</h3>'+b};
+ if(basis.has(x)){
+  const [,kind,piece,fn,others,evidence,limit]=basis.get(x);
+  sec('基础例组　·　'+kind,'<div class="proof6"><p><span class="t">'+piece+'</span>　'+esc(fn)+'</p><p>参看　'+buttons([...others])+'</p><p>'+esc(evidence)+'</p><p class="meta">'+esc(limit)+'</p></div>');
+ }
  if(note[x])s+='<p>'+note[x]+'</p>';
  if(w)s+='<p class="meta">409 字复核　·　'+w[1]+'　'+(w[8]==='1'?'单字义待定':'')+'</p>';
  if(old)sec('回验　·　'+tag(x),'<p>拆字原录 '+esc(old[1])+'　'+buttons([...old[3]])+'</p><p>释文 '+esc(old[2])+'　原录来源字出现 '+old[4]+' 个</p><p class="ref">'+(old[5]==='1'?'按原对可以合形。':'原对按本法拼不全。')+'以下按释文重新取件。</p>');
  const rows=old?cuts(x).map(r=>[x,'',r[2],...r.slice(3,7)]):proposals(x);
  const box=(y,c,k)=>'<div class="block">'+button(y)+'<span class="t '+k+'">'+c+'</span></div>';
  sec('取件候选　·　'+rows.length,rows.map(([,kind,pos,u,v,h,k])=>'<div class="scheme">'+box(u,h,'jade')+'<span class="op">＋</span>'+box(v,k,'red')+'<span class="op">→</span>'+box(x,'<span class="jade">'+h+'</span><span class="red">'+k+'</span>','')+'</div><div class="ref">'+esc(pos)+'</div>').join(''));
- if(w&&!rows.length)s+='<p>按本次规则未得到完整的双来源拼法。</p>';
+ if(w&&!rows.length)s+='<p class="ref">按原释文和切字未能拼全。</p>';
+ const t=J.get(x),v=var6.get(x),m=un.get(x);
+ if(t||hints6[x]||snd(x).length||v){
+  let b='';
+  if(t)b+='<p class="meta">'+({甲:'甲组 · QY 记音字',乙:'乙组 · 无可比反切与释文',丙:'丙组 · 原有材料未能合形'})[t[1]]+'　'+(t[2]?'韵表序号 '+t[2]:'韵表未见')+'　词目 '+t[6]+' 条</p>';
+  if(hints6[x])b+='<p>'+hints6[x]+'</p>';
+  if(v)b+='<p class="t">'+v[1]+' → '+v[2]+'</p><p class="meta">校前 '+v[3]+' 解，校后 '+v[4]+' 解。<a href="https://www.unicode.org/wg2/docs/n5206-Tangut-glyph-correction.pdf#page='+v[7].split('–')[0]+'">N5206 第 '+v[7]+' 页</a></p>';
+  if(m){
+   b+='<p>构件序　<span class="t">'+m[1]+'</span></p>';
+   if(t[13])b+='<p>试拟 '+t[13]+'-　同首段 <span class="t">'+t[15]+'</span> '+buttons([...t[14]])+'</p><p>末段可来自 '+m[6]+' 字，有 '+m[7]+' 种余音。</p>';
+   if(m[2])b+='<p>等长换一件　'+buttons([...m[2]])+'</p>';
+   if(m[5])b+='<p>两段各合一整字　'+buttons([...m[5]])+'</p>';
+  }
+  if(t&&t[11]+t[12])b+='<p>同音参照　'+buttons([...(t[12]+t[11])])+'</p><p class="meta">同拟音、同韵调，且新旧《同音》和《文海宝韵》中至少两项同组。</p>';
+  if(t&&!snd(x).length)b+='<p class="meta">'+(t[4]==='1'?'所定音形条件下未合。':'拟音或韵调条件不足。')+'</p>';
+  sec('再考　·　增订',b?'<div class="proof6">'+b+'</div>':'');
+ }
+ const pair6=(r,d)=>'<div class="scheme">'+box(r[d],r[d+2],'jade')+'<span class="op">＋</span>'+box(r[d+1],r[d+3],'red')+'<span class="op">→</span>'+box(x,'<span class="jade">'+r[d+2]+'</span><span class="red">'+r[d+3]+'</span>','')+'</div>';
+ sec('音形候选　·　'+snd(x).length,snd(x).length?'<p class="ref">按拟音检索，未据此补写原书反切。'+('乙丙'.includes(snd(x)[0][1])?'组外匹配仅作弱线索。':'')+'</p>'+snd(x).map(r=>pair6(r,2)+'<div class="ref">'+r[7]+'（'+r[11]+'） ＋ '+r[8]+'（'+r[12]+'） → '+r[6]+'　综合韵 '+r[9]+'</div>').join(''):'');
+ sec('同词取件　·　'+lex(x).length,lex(x).map(r=>pair6(r,1)+'<div class="ref">词序 '+r[5]+' ／ '+r[6]+'　两段分别见于 '+r[7]+'、'+r[8]+' 字</div>').join(''));
+ sec('以本字供音或供件的候选',buttons(cited6(x).map(r=>r[1])));
  if(H.has(x))s+='<p class="ref">释文字位　'+esc(H.get(x)[2])+'</p>';
  sec('可对读的反切',fans(x).map(([,r,u,v,ok])=>'<div class="line">'+esc(r)+'　'+button(u)+button(v)+(ok==='1'?'':'　来源字形待校')+'</div>').join(''));
  sec('为考察字供件的可能',buttons(sources(x).map(v=>v[1])));
  let asp=['字书直接涉及','优先比对','宽松线索','仅有用例','尚待补证'];
- if(st!=='-1')s+='<p class="ref">初筛无连线　·　'+asp[st]+(t!==''?'　·　列入 733 字':'')+(q!==''?'　·　列入 510 字':'')+'</p>';
+ if(st!=='-1')s+='<p class="ref">初筛无连线　·　'+asp[st]+(older!==''?'　·　列入 733 字':'')+(q!==''?'　·　列入 510 字':'')+'</p>';
  const edge=(r,i)=>button(r[i])+'<small>增 <span class="t">'+r[2]+'</span>　'+r[3]+'　'+(r[6]==='1'?'同组':'')+(r[7]==='1'?' 共切':'')+'</small>';
  sec('整形增件　·　前项',right(x).map(r=>edge(r,0)).join('　'));
  sec('整形增件　·　后项',left(x).map(r=>edge(r,1)).join('　'));
@@ -208,7 +259,7 @@ $('prev').onclick=()=>{at--;paint()};$('next').onclick=()=>{at++;paint()};
 $('find').onsubmit=e=>{e.preventDefault();const q=$('q').value.trim(),r=q.match(/^(?:U\+|0x)?([0-9A-F]{5})$/i);
  const x=r?String.fromCodePoint(parseInt(r[1],16)):I.has(q)?q:Object.keys(gloss).find(x=>gloss[x]===q);
  if(!I.has(x)){$('msg').textContent='未找到。可输入单个西夏字或五位十六进制码位。';return}enter(x)};
-$('files').innerHTML=[...Object.keys(D),'palm','hits','phonetic'].map(n=>'<a download href="data/'+n+'.tsv">'+n+'</a>').join(' ');
+$('files').innerHTML=[...Object.keys(D),'palm','hits','phonetic','exchange','whole_test','prefix_test','lex_test'].map(n=>'<a download href="data/'+n+'.tsv">'+n+'</a>').join(' ');
 window.addEventListener('resize',()=>{at=Math.floor(pool.indexOf(current)/size());paint()});
 nav();enter(current,false,false);
 </script></body></html>

@@ -8,3 +8,8 @@
 - 例句位置及释义覆盖状态据 [Tangut Dictionary Online](https://github.com/wjhuah/tdo/tree/0f3c6d100f28de2c3651a473a64ddcf451052644)，其中有 [MiCA](https://github.com/wjhuah/MiCA)、[Open Tangut](https://github.com/imlooh/open-tangut) 和[古今文字集成](https://www.ccamc.co/tangut_intro.php) 的材料。合编不使多次转录的同一出处成为多份独立证据。公开字谱不含整部词典和例句正文。
 - 《番汉合时掌中珠》据清光山西厳寺、国文学研究资料馆所藏[贻安堂本，DOI 10.20730/100354804](https://doi.org/10.20730/100354804)，原书影采用 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)。校录参考 [FlagRain 的 TangutOCR-Bench](https://huggingface.co/datasets/FlagRain/TangutOCR-Bench/tree/fe7c0abadff5d96b3b6c6935a45b623a6e894510) 和 [mkpoli 试读](https://github.com/mkpoli/tangut-input/tree/62220c2b2816d796bfdafc94b9c02b39b326d2a4/data/readings/cells)。有关图像数据含研究用途限制。论文表 8 按四栏关系重排三例，供学术讨论。公开附表仅列编号、对照关系、校勘状态和出现位置，不分发书影、现代影印页、整部转录或其打包网页。
 - 论文与程序所据版本详见[输入清单](legacy/inputs.tsv)与论文末页。资料受原始许可或使用条件约束的部分，不因与自编代码同列而改用 MIT 或 CC BY。
+
+## 增订稿所据材料
+
+- 同词取件据 [tinbreaker 的 tangutdata](https://github.com/tinbreaker/tangutdata/tree/b97b82f2dd10a42776e3ae4e0b739a4e8e262d76) 的词目次序。使用时请保留原数据出处。仓库只列与这项分析有关的编号、关系和统计，不转载整个词表或释义。原文件 tangutdata.json 的 SHA-256 为 `573bd4b7075b0a053e300c18e8f75d04a4b3f997ea5c46c2e6e0e4d422f6aa6d`。
+- 校字所据为 Andrew West 2023 年的 [WG2 N5206](https://www.unicode.org/wg2/docs/n5206-Tangut-glyph-correction.pdf) 和 Andrew West、Viacheslav Zaytsev 2025 年的 [WG2 N5303](https://www.unicode.org/wg2/docs/n5303-additionalTangut.pdf)。另参照 [WG2 N4522](https://www.unicode.org/wg2/docs/n4522.pdf) 与[韵书对照表](https://github.com/nkay0/Tangut-rhyme-dictionaries-data/tree/5feb1ef399041c2749a5c007f4850c6bd53a0c65)。页面字体、字形拆分和写本可能互有出入。四项校记仅在本次再考中使用，原始字形表与第一版的分析没有随之改动。

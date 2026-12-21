@@ -6,15 +6,34 @@
 
 论文[《西夏文构形回推的证据与限度》](paper/tangut.pdf)以 90 条已有说解检验这一办法，另考察 409 个待考字。“浊”的解释已见龚煌城 1982 年论文第 174 页。值得追问的还有一个相反的例子，程序给“蜂”找到了另一个同样可以译成“虫”的字，字形和汉译都合，却引错了字。
 
+## 增订稿 v1.1.0
+
+[385 字再考](data/recheck.tsv) · [表意、表音和构件例组](data/basis.tsv) · [四处字形校勘](data/variants.tsv) · [26 个韵表未收字](data/unplaced.tsv)
+
+论文第 11 至 15 页及附录二增考原先未拼全的 385 字。原有 24 字仍在第一轮表中。下表两种新拼法没有重叠，同音参照及试拟声母不计入拼全。
+
+| 范围 | 字数 | 按音形有解 | 同词取件有解 | 两法都未拼全 |
+| --- | ---: | ---: | ---: | ---: |
+| 缺可比的原切与释文 | 182 | 37 | 3 | 142 |
+| 有原条，按原法未合 | 203 | 6 | 3 | 194 |
+| 合计 | 385 | 43 | 6 | 336 |
+
+- 在 182 字中，最整齐的一组是韵表标作 QY 的 29 字。参校魏安的 [N5206](https://www.unicode.org/wg2/docs/n5206-Tangut-glyph-correction.pdf#page=3) 后，22 字能拼合，16 字仅一解。以 𗄅 为例，末件由 𘣑 改作 𘡱，才合 𗡮 的读音。九个字都从 𗄐 取开头两件，后字恰均读 ś 声母。
+- 组外另有 21 字符合机械条件，证据弱得多。其中 6 字有可比原切，未找回一对完整的上下字。请将[音形拼法](data/sound_pairs.tsv)和[传本反切](data/fanqie.tsv)分开引用。
+- [同词取件](data/word_pairs.tsv)里，“削、宰割、砍切”三字共用的 𘫨 颇值得复查。试拟的声母是 𗄇 的 tś- 以及 𗷋、𗷒 的 t-。尚无材料给这三字定音，也不能把构件复用关系排成造字年表。
+
 ## 查一个字
 
-下载压缩包并解压，双击根目录的 [index.html](index.html)。保留同目录下的 `assets`、`paper` 和 `data` 文件夹。查字不需要联网或安装软件。可输入西夏字或码位。先查以下三处便能看到不同性质的证据。
+下载压缩包并解压，双击根目录的 [index.html](index.html)。保留同目录下的 `assets`、`paper` 和 `data` 文件夹。查字不需要联网或安装软件。可输入西夏字或码位。可在“再考”中筛选缺原条的字，在“基础”中从一个代表字追查整个例组。
 
 | 字 | 码位 | 看什么 |
 | --- | --- | --- |
 | 𗅿 浊 | U+1717F | “不”和“清”取件，论文图 1 |
 | 𗾡 蜂 | U+17FA1 | 释文中另一“虫”字造成的别解，表 4 |
 | 𘜊 抛 | U+1870A | 反切上下字与左右件，表 7 |
+| 𗄅 筑 | U+17105 | 比较校前、校后，表 11、12 |
+| 𗷒 | U+17DD2 | 由首段试拟声母，表 13 |
+| 𘟟 砍切 | U+187DF | 两件分别见于 3 字和 431 字，表 14 |
 
 浏览器随附 Noto Serif Tangut 字体。少数新补字在页面上以十六进制码位代示。GitHub 的在线文件预览不运行交互网页，也可能显示不全西夏字。
 
@@ -25,6 +44,7 @@
 ```sh
 python scripts/analyze.py
 python scripts/fan.py
+python scripts/extend.py
 ```
 
 - **全谱。** 在 6,177 个码位中，5,989 字进入结构比较。三种全形判据都保留且有同组、共反切根据的起点有五个。起点随判据改变，不能据此确定“最早五字”。
@@ -47,13 +67,27 @@ python scripts/from_sources.py ../tangut-inputs
 python scripts/fan.py ../tangut-inputs/TangutIDS.txt ../tangut-inputs/unicode.txt ../tangut-inputs/rhyme.csv
 ```
 
-后两个文件按输入清单另备。用 `python scripts/viewer.py` 可从附表重建本地字谱。论文的[排版源文件](paper/tangut.html)采用 A4，按原大打印、关闭浏览器页眉页脚、启用背景图形。已排好的 PDF 嵌入字体，应以该文件核对版面与字形。
+后两个文件按输入清单另备。增订稿另附独立复算程序。把下列五个源文件按指定短名放在同一个目录，脚本核对 SHA-256 后重建 9 张数表，逐行与公开版比较。手编的例组另作关系检查。
+
+| 短名 | 所据文件 |
+| --- | --- |
+| TangutIDS.txt | [魏安字形表](https://babelstone.co.uk/Tangut/TangutIDS.txt) |
+| sup.json.gz | [补充区拆分](https://github.com/mkpoli/tangut-input/blob/0d10b6020a7020000a53ee22b55c7eda646755f8/app/data/tangut-supplement.json.gz) |
+| entries.json.gz | [拟音表](https://github.com/mkpoli/tangut-input/blob/0d10b6020a7020000a53ee22b55c7eda646755f8/app/data/tangut-entries.json.gz) |
+| rhyme.csv | [韵书对照表](https://github.com/nkay0/Tangut-rhyme-dictionaries-data/blob/5feb1ef399041c2749a5c007f4850c6bd53a0c65/tangut%20rhyme%20dictionaries%20data.csv) |
+| tin6.json | [词目所在文件](https://github.com/tinbreaker/tangutdata/blob/b97b82f2dd10a42776e3ae4e0b739a4e8e262d76/tangutdata.json) |
+
+```sh
+python scripts/extend.py --inputs ../tangut-inputs
+```
+
+用 `python scripts/viewer.py` 可从附表重建本地字谱。论文的[排版源文件](paper/tangut.html)采用 A4，按原大打印、关闭浏览器页眉页脚、启用背景图形。已排好的 PDF 嵌入字体，应以该文件核对版面与字形。
 
 ## 公开范围与引用
 
 [历史程序](legacy/README.md)保存字形分析、文献配准、校读与旧版字谱的生成过程。含私人校读底稿、受限影印件、整部第三方转录和释义的本地合订网页不随库发布。部分早期人工底表只有字段说明及指纹，完整复刻旧网页仍需自备。公开版字谱、论文和上述主分析不依赖这些底表。
 
-> 万彬，2026，《西夏文构形回推的证据与限度——以〈文海〉九十条拆字说解与四百零九个待考字为中心》，《西夏文造字谱》研究稿，v1.0.0。
+> 万彬，2026，《西夏文构形回推的证据与限度——以〈文海〉九十条拆字说解与四百零九个待考字为中心》，《西夏文造字谱》增订稿，v1.1.0。
 
 [引用元数据](CITATION.cff) · [代码 MIT](LICENSE) · [论文、原创图表及研究编排 CC BY 4.0，第三方材料另见说明](NOTICE.md)
 
