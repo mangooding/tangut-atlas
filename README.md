@@ -10,6 +10,20 @@
 
 论文[《西夏文构形回推的证据与限度》](paper/tangut.pdf)以 90 条已有说解检验这一办法，另考察 409 个待考字。“浊”的解释已见龚煌城 1982 年论文第 174 页。值得追问的还有一个相反的例子，程序给“蜂”找到了另一个同样可以译成“虫”的字，字形和汉译都合，却引错了字。
 
+## 十三订稿 v1.13.0
+
+[59 字逐案](https://mangooding.github.io/tangut-atlas/tables.html#fourteenth) · [悟与幸](https://mangooding.github.io/tangut-atlas/tables.html#twins14) · [回造 53 字](https://mangooding.github.io/tangut-atlas/tables.html#return14) · [逆见 14 组](https://mangooding.github.io/tangut-atlas/tables.html#prior14_groups) · [按文献先见逐字推演](https://mangooding.github.io/tangut-atlas/tables.html#gate14_order)
+
+“悟” <img src="assets/type/184E6.png" width="29" height="28" align="absmiddle" alt="U+184E6"> 有反切，“幸” <img src="assets/type/184E7.png" width="29" height="28" align="absmiddle" alt="U+184E7"> 无音。若共用的第一件 <img src="assets/type/189DB.png" width="29" height="28" align="absmiddle" alt="U+189DB"> 能表音，后一个字该不该照前一个字读？
+
+在另九对结构相同、两字都有李氏拟音的例子里，三对同声母，其中两对同音。再查幸的两种末件，能比的 86 字里只有一个与悟同韵调，切下还不同。现可先查 l 声，**幸字仍缺确读**。[字书记录](https://mangooding.github.io/tangut-atlas/tables.html#rare14_luck) · [两种末件](https://mangooding.github.io/tangut-atlas/tables.html#tail14)
+
+- 逐一核对余下 59 字，少证 8 字试取 1 字，其余疑难 14 字试取 5 字，其余 37 字试取 7 字。**13 案全属宽取，46 字留待考证**。409 字累计有 363 项试案。
+- 上次撤去 53 个整字，各留一段，检验余字能否写出。这次还须写回这 53 字。换两处起字、重选片段后，595 整字和 49 段可写足 5,989 字。撤去幸字的试案，改留 596 整字和 48 段仍可写足。[逐字取法](https://mangooding.github.io/tangut-atlas/tables.html#carry14_order) · [撤案检验](https://mangooding.github.io/tangut-atlas/tables.html#tail14_withhold)
+- 十三订谱自由推演至少给 644 整字。依所选文献的先见次序须给 659 字。预用后见字的一切连续局部也还要 649 字。16 对逆见中有 6 对分属 5 组，局部仍不足用。新校俄藏《同义》甲本 1188 年题记，原来只见于《掌中珠》组的两个字得以提前。字在样本中先见，不能由此定其创制在先。[十四组试验](https://mangooding.github.io/tangut-atlas/tables.html#prior14) · [纪年复核](https://mangooding.github.io/tangut-atlas/tables.html#colophon14)
+
+万彬《西夏文构形回推的证据与限度》共 168 页，新增[第 149 至 160 页](https://mangooding.github.io/tangut-atlas/paper/tangut.pdf#page=149)。查字谱新增“十四考”“回造”“今谱”。[第十四轮 49 张新表和复算办法](data/README.md#第十四轮)。以下历次记录沿用各版口径。
+
 ## 十二订稿 v1.12.0
 
 [77 字逐条考按](https://mangooding.github.io/tangut-atlas/tables.html#thirteenth) · [幸字十词五句](https://mangooding.github.io/tangut-atlas/tables.html#rare13_luck) · [16 对逆见](https://mangooding.github.io/tangut-atlas/tables.html#epoch13_reverse) · [5,989 字依文献顺序试排](https://mangooding.github.io/tangut-atlas/tables.html#gate13_order)
@@ -376,7 +390,7 @@ python scripts/viewer.py
 
 [历史程序](legacy/README.md)保存字形分析、文献配准、校读与旧版字谱的生成过程。含私人校读底稿、受限影印件、整部第三方转录和释义的本地合订网页不随库发布。部分早期人工底表只有字段说明及指纹，完整复刻旧网页仍需自备。公开版字谱、论文和上述主分析不依赖这些底表。
 
-> 万彬，2026，《西夏文构形回推的证据与限度——以〈文海〉九十条拆字说解与四百零九个待考字为中心》，《西夏文造字谱》十二订稿，v1.12.0。
+> 万彬，2026，《西夏文构形回推的证据与限度——以〈文海〉九十条拆字说解与四百零九个待考字为中心》，《西夏文造字谱》十三订稿，v1.13.0。
 
 [引用元数据](CITATION.cff) · [代码 MIT](LICENSE) · [论文、原创图表及研究编排 CC BY 4.0，第三方材料另见说明](NOTICE.md)
 

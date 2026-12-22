@@ -1,0 +1,7 @@
+资料	定位	实见	处理	核查处
+1997年《夏汉字典》部首索引电子本	第311部，0556后列1334	0556有音、调韵和类别。1334三栏空白。	旧字体编码蔵是借码。不能抄成汉字藏或承前读。	https://www.babelstone.co.uk/Tangut/XHZD_Index.html
+2008年《夏汉字典》英文索引	luck项0598、1334	可循1334查幸，另有𗟦同译。	索引依李氏而编，不能据另一字移音。	https://www.babelstone.co.uk/Tangut/XHZD_EnglishIndex.html
+合编转录	L1334	幸，luck/fortune。GX ???，Miyake2019 ⁰???。	文海反切两栏空，问号不作音。	tin6.json
+韩小忙《西夏文词典》条目定位	第8冊 第1頁 第2個字頭	韵表8.001.2，综合韵号问号、调栏0。	只核到合编及韵表的定位，未核原书条文。0不能解释为实际调值。	tin6.json、rhyme.csv
+异写表	U+184E7、F1537	⿲𘧛𘢔𘤻。末件与通行表𘫿异。	来源栏仍指XHZD-2008 #1334，没有单列写卷或读音。	https://babelstone.co.uk/Fonts/Tangut_Variants.html
+词例与译文	18292词、7819例	原文无𘓧。译含幸的五例见rare13_luck。	检索范围限本项目底表，不能推为全部传世文献无字。	rare13_luck.tsv

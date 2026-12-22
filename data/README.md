@@ -4,6 +4,93 @@
 
 所有 TSV 文件为 UTF-8，首行列名。西夏字为补充平面字符。按 Unicode 码点读，不可把 UTF-16 的代理项拆开。行数均不含表头。
 
+## 第十四轮
+
+[逐字考按](https://mangooding.github.io/tangut-atlas/tables.html#fourteenth) · [幸的末件](https://mangooding.github.io/tangut-atlas/tables.html#tail14) · [回造](https://mangooding.github.io/tangut-atlas/tables.html#carry14_order) · [逆见](https://mangooding.github.io/tangut-atlas/tables.html#prior14_groups) · [十三订谱](https://mangooding.github.io/tangut-atlas/tables.html#gate14)
+
+少、难、余三组互斥，分别为 8、14、37 字。前两组合称疑难 22 字。59 字从 thirteenth 的“待证”取出。每字有核查，13 字宽取，留取 0 字。供字按取用顺序连写，空格分隔不同试案。仍待证的 46 字中，26 字切口固定，11 字缺整段但能拼笔码，7 字供字固定，2 字有两处分界。原所缺是上轮在指定条件下的缺口。四栏次序沿用李、龚、三宅、克氏。
+
+### 从读音到推演
+
+- twins14 以全表只见于两个复合字的共同首件为准，用原分件，短字在前。按李栏拆分，余部含调。长字的九个身份换遍，读音相同也各算一次，分母 362,880。表内“至少实配”是达到或超过观察值的总次数，按检验类别重复列示。条件取自悟幸，不能把样本内排列比例当成幸字读音的置信度。tail14 对两种写法各查一次，均排除幸。空栏不计不同音。
+- return14 固定十二订谱。先对 53 字的每一个连续局部检查能否写回本字。允许取其余最少起字的并集求可行范围，同时拿掉幸时不能预给悟。逐字可行还须同时成立。选段按件数，再按码位。用 <img src="../assets/type/17D05.png" width="29" height="28" align="absmiddle" alt="U+17D05">、<img src="../assets/type/17772.png" width="29" height="28" align="absmiddle" alt="U+17772"> 换下 <img src="../assets/type/18069.png" width="29" height="28" align="absmiddle" alt="U+18069">、<img src="../assets/type/17A05.png" width="29" height="28" align="absmiddle" alt="U+17A05">，五十三字中的四字留整字。回造前的片段和写回的整字只有一个来源身份。表中供者可能指该字交出的片段，须与“身份”“两段”同读。片段不能替代补案指名的供字。
+- carry14 在十三订谱重做。carry14_order 是换两处后以 595 整字和 49 段起步的一例。零轮为先给，其后 6 轮各新增 3,196、1,414、537、190、44、13 字。carry14_test 按旧段查同音与二字词，去掉一方整形包含另一方的配对。同切取两字各条记录里相同的上下字。四套拟音有共同来源。
+- gate14 兼收历轮试案。用 183 份可行例、必取组及相交限制定最少解地位。例号只标见证，不计全部解数。gate14_pairs 同列两版关系，取“十三订”为 1 的 1,813 行才是今谱。去传递余 1,390 对。旧 60 项合禁中 56 项仍须合禁，1 项单禁已失，3 项例一可免。gate14_all 仍沿用历史待考范围，gate14“待考”为本轮 59 字。
+- gate14_order 是按瓜州、凉州碑、拜寺沟木牌和《掌中珠》四组先见计算的另一例，659 字先给，5,274 字连续取件，56 字依补案。先排阶段再排阶段内轮次。组内不定先后，四组未见的字可以早用。colophon14 单列加入 1188 年《同义》甲本题记的第五组试验，不把无年款的抄者署名编年。catalog14 按题名组筛查，catalog14_at 字位只计取入的西夏字和缺字符号。
+- prior14 只在给定组别之前准许预用字形，表中最少数只计整字。以各字去首和去尾两段覆盖其全部连续真子段，仍按单一出处处理。每个版本各有 14 个逆见组，按甲归并。先见乙为一字或两字。“旧所需”指前版逐对试验的给法。十段甲和乙只改国字末件的来源。所有预用局部不计价，不能把 649 与 595 整字加 49 段视为同一问题。各行最少值由一份可行解与同数不交必取组夹定。
+
+表名 | 行数 | 内容
+--- | ---: | ---
+[carry14](carry14.tsv) | 4 | 两种起字和两种留段的交叉检验
+[carry14_four](carry14_four.tsv) | 4 | 仅给一段仍不能写回的四字
+[carry14_order](carry14_order.tsv) | 5,989 | 十三订谱整字加形段逐轮推演
+[carry14_roles](carry14_roles.tsv) | 53 | 旧段的四栏同音、反切及同词
+[carry14_test](carry14_test.tsv) | 188 | 旧段逐对音义检验，已排除整形相含
+[catalog14](catalog14.tsv) | 323 | 俄藏新目含写本标记的题名组
+[catalog14_at](catalog14_at.tsv) | 160 | 所查各字在规范题名中的字序
+[catalog14_diff](catalog14_diff.tsv) | 3 | 藏号6382的架号、题名与次字歧异
+[colophon14](colophon14.tsv) | 4 | 《同义》题记对两版次序的影响
+[colophon14_at](colophon14_at.tsv) | 18 | 纪年与抄者署名按字定位
+[fourteenth](fourteenth.tsv) | 59 | 第十四轮逐字取法与留疑缘由
+[fourteenth_cycles](fourteenth_cycles.tsv) | 3 | 组外推得、循环及各解共有先后
+[fourteenth_keys](fourteenth_keys.tsv) | 48 | 四百零九字内部的最小起点选法
+[fourteenth_order](fourteenth_order.tsv) | 409 | 四百零九字逐项给出供字与可达轮数
+[gate14](gate14.tsv) | 5,989 | 十三订谱全表地位、依赖及三种起步
+[gate14_all](gate14_all.tsv) | 4,171 | 单禁一字后的依赖与反例
+[gate14_all_steps](gate14_all_steps.tsv) | 183 | 遍试起字的上下界合拢过程
+[gate14_dated](gate14_dated.tsv) | 659 | 依四组首见的互不相交必取组
+[gate14_joint](gate14_joint.tsv) | 60 | 原六十项合禁关系在今谱的去留
+[gate14_order](gate14_order.tsv) | 5,989 | 依四组首见的全谱逐字次序
+[gate14_pairs](gate14_pairs.tsv) | 1,821 | 新旧谱须经关系的并集与文献次序
+[gate14_proof](gate14_proof.tsv) | 183 | 最少起字的可行例与轮次
+[hard14_cases](hard14_cases.tsv) | 5 | 十四难字中的五项试案
+[hard14_controls](hard14_controls.tsv) | 45 | 省件、换首及取法的参照字
+[hard14_notes](hard14_notes.tsv) | 14 | 十四难字的音义证据与疑点
+[lex14_cases](lex14_cases.tsv) | 7 | 余组七字及其可替换供字
+[lex14_matches](lex14_matches.tsv) | 25 | 余组各切口的旁证和同形候选
+[lex14_notes](lex14_notes.tsv) | 37 | 三十七字逐项取舍理由
+[lex14_test](lex14_test.tsv) | 26 | 反切、同韵、同条及词伴的全体对照
+[prior14](prior14.tsv) | 16 | 两订稿各八次预用形段的最小值
+[prior14_groups](prior14_groups.tsv) | 28 | 十六对逆见按供者归组及受阻情况
+[prior14_proof](prior14_proof.tsv) | 1,302 | 放开全部局部后两版分别必取的组
+[rare14_bridge](rare14_bridge.tsv) | 2 | 同一处换两次可接的两对字
+[rare14_cases](rare14_cases.tsv) | 1 | 虎字的省形假说与反证
+[rare14_index](rare14_index.tsv) | 5 | 旧字典部首索引的音与空栏
+[rare14_lde](rare14_lde.tsv) | 11 | 索氏音串与虎字同尾字的李音
+[rare14_luck](rare14_luck.tsv) | 6 | 幸字的索引、异写与读音材料
+[rare14_notes](rare14_notes.tsv) | 8 | 少证八字逐项考按
+[rare14_steps](rare14_steps.tsv) | 8 | 虎字省形所用各步异写参照
+[return14](return14.tsv) | 53 | 原五十三字的旧段与可写回的短段
+[return14_order](return14_order.tsv) | 5,989 | 十二订谱重选局部后逐字回造
+[return14_test](return14_test.tsv) | 334 | 各字所有连续真子段逐项检验
+[tail14](tail14.tsv) | 94 | 两种幸字末件与悟的声、韵调对比
+[tail14_count](tail14_count.tsv) | 2 | 两种末件分别统计可比字及余音数
+[tail14_withhold](tail14_withhold.tsv) | 6 | 撤去幸字取法后整谱所缺
+[twins14](twins14.tsv) | 35 | 首件只见于两字的全部对照
+[twins14_count](twins14_count.tsv) | 4 | 依长短与短字末件分层
+[twins14_shuffle](twins14_shuffle.tsv) | 30 | 九对字声、韵调、全音的重排分布
+[twins14_sound](twins14_sound.tsv) | 7 | 悟、幸及相关字的读音与词号
+
+### 复算第十四轮
+
+从仓库根目录按下列次序运行，默认逐项核对，另加 `--write` 才改表。输入目录沿用旧版，原始文件及两份新增的俄藏目录提纲见 [NOTICE](../NOTICE.md#十三订稿补记) 和 [输入索引](../legacy/inputs.tsv)。只看结果可直接打开离线版。仅复核 409 字的顺推及重建查字页，可只运行 fourteenth.py 和 viewer.py，使用仓库随附的表。
+
+```shell
+python scripts/rare14.py --inputs ../tangut-inputs
+python scripts/hard14.py --inputs ../tangut-inputs
+python scripts/lex14.py --inputs ../tangut-inputs
+python scripts/fourteenth.py
+python scripts/twins14.py --inputs ../tangut-inputs
+python scripts/return14.py --inputs ../tangut-inputs
+python scripts/gate14.py --inputs ../tangut-inputs
+python scripts/carry14.py --inputs ../tangut-inputs
+python scripts/tail14.py --inputs ../tangut-inputs
+python scripts/prior14.py --inputs ../tangut-inputs
+python scripts/colophon14.py --inputs ../tangut-inputs
+python scripts/catalog14.py --inputs ../tangut-inputs
+python scripts/viewer.py
+```
+
 ## 第十三轮
 
 [77 字合表](https://mangooding.github.io/tangut-atlas/tables.html#thirteenth) · [幸的对译](https://mangooding.github.io/tangut-atlas/tables.html#rare13_luck) · [按先见试排](https://mangooding.github.io/tangut-atlas/tables.html#gate13_order) · [全谱](https://mangooding.github.io/tangut-atlas/tables.html#gate13)

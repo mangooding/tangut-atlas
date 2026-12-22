@@ -136,6 +136,8 @@ const buttons=L=>uniq(L).map(button).join('');
 const heads='𘔥𗃎𗚐𘉟𘛣';
 const J=index(D.recheck),snd=group(D.sound_pairs),lex=group(D.word_pairs),var6=index(D.variants),un=index(D.unplaced);
 const cited6=group(D.sound_pairs.flatMap(([x,g,u,v])=>[[u,x],[v,x]]));
+const cases14=index(D.fourteenth),gate14=index(D.gate14),steps14=index(D.gate14_order),pieces14=index(D.return14),role14=index(D.carry14_roles),path14=index(D.carry14_order);
+const early14=D.prior14_groups.filter(r=>r[0]==='十三订'),reverse14=new Map(early14.flatMap(r=>[...r[2]].map(c=>[c,r]))),from14=new Map(early14.map(r=>[r[1],r]));
 const cases13=index(D.thirteenth),gate13=index(D.gate13),steps13=index(D.gate13_order),limbs13=index(D.bundle13_roots),docs13=group(D.witness13_at),rev13=new Map(D.epoch13_reverse.map(r=>[r[1],r])),dual13=group(D.bundle13_joint,2),roles13=index(D.witness13_roles);
 const cases12=index(D.twelfth),gate12=index(D.gate12),joint12=index(D.joint12),branch12=index(D.twig12_roots),role12=index(D.roots12),ink12=index(D.ink12);
 const back12=new Map(D.contrary12.map(r=>[r[1],r]));
@@ -205,10 +207,13 @@ const sets=[
  ['十二考',uniq([...'𘓧𗷒𗀿𗬽𗝅𗛫𗑚𗭾',...cases12.keys()])],
  ['逆见',[...back12.keys()]],
  ['合禁',uniq([...'𘙦𗫕𘎜𗋣𗍯𗶒',...joint12.keys()])],
- ['前谱',uniq([...'𗈖𗫘𘓧𗅠𘖂𘛦𗙀𘅹𘕊',...role12.keys(),...gate12.keys()])],
+ ['十一谱',uniq([...'𗈖𗫘𘓧𗅠𘖂𘛦𗙀𘅹𘕊',...role12.keys(),...gate12.keys()])],
  ['十三考',uniq([...'𘓧𘑯𗶒𗓊𘑞',...cases13.keys()])],
  ['依序',uniq([...'𗙏𗧼𗃱𘕕𘙦𘓧',...rev13.keys(),...steps13.keys()])],
- ['今谱',uniq([...'𘓧𘓦𗈖𗫘𗲧𗳐𗡱𘙦',...gate13.keys()])]
+ ['十二谱',uniq([...'𘓧𘓦𗈖𗫘𗲧𗳐𗡱𘙦',...gate13.keys()])],
+ ['十四考',uniq([...'𗏌𗈖𗺢𘚍𘊭𗫱',...cases14.keys()])],
+ ['回造',uniq([...'𘓧𗈖𗫘𗰫𘈇𘛦𘝠',...pieces14.keys()])],
+ ['今谱',uniq([...'𘓦𘓧𗂧𗃱𗖵𗡶𗐾𗴮𗟓𘑨𘂶',...gate14.keys()])]
 ];
 const filters=[
  [['全部候选',x=>1],['仅一对来源',x=>uniq(proposals(x).map(r=>r[3]+r[4])).length===1],['多组来源',x=>uniq(proposals(x).map(r=>r[3]+r[4])).length>1],['反切候选',x=>proposals(x)[0][1]!=='释文取件']],
@@ -243,9 +248,12 @@ const filters=[
  [['全表',x=>1],['例一起字',x=>gate12.get(x)[4]==='是'],['必给',x=>gate12.get(x)[2]==='必给'],['无式',x=>gate12.get(x)[3]==='1'],['无式且牵连',x=>branch12.has(x)],['短段足用',x=>branch12.has(x)&&+branch12.get(x)[6]>0&&+branch12.get(x)[6]<[...branch12.get(x)[1]].length],['须还全形',x=>branch12.has(x)&&+branch12.get(x)[6]===[...branch12.get(x)[1]].length],['还形仍失',x=>branch12.get(x)?.[8]],['初文与共件',x=>role12.has(x)],['新增书证',x=>ink12.has(x)]],
  [['全组',x=>1],['疑难',x=>cases13.get(x)[1]!=='余'],['少证',x=>cases13.get(x)[1]==='少'],['有案',x=>cases13.get(x)[7]],...['留取','宽取','待证'].map(g=>[g,x=>cases13.get(x)[6]===g]),['疑难待证',x=>cases13.get(x)[6]==='待证'&&cases13.get(x)[1]!=='余'],['少证待证',x=>cases13.get(x)[6]==='待证'&&cases13.get(x)[1]==='少']],
  [['全表',x=>1],['文献逆见',x=>rev13.has(x)],['依先见给定',x=>steps13.get(x)[6]==='给'],...['瓜','碑','牌','珠',''].map(k=>[k?'首见 · '+k:'四组未见',x=>steps13.get(x)[1]===k]),['另四件写本所见选字',x=>docs13(x).length]],
- [['全表',x=>1],['例一起字',x=>gate13.get(x)[4]==='是'],['必给',x=>gate13.get(x)[2]==='必给'],['无式',x=>gate13.get(x)[3]==='1'],['无式且牵连',x=>gate13.get(x)[16]==='1'],['旧谱整批还段',x=>limbs13.has(x)],['旧谱双禁目标',x=>dual13(x).length],['形音义候选',x=>roles13.has(x)]]
+ [['全表',x=>1],['例一起字',x=>gate13.get(x)[4]==='是'],['必给',x=>gate13.get(x)[2]==='必给'],['无式',x=>gate13.get(x)[3]==='1'],['无式且牵连',x=>gate13.get(x)[16]==='1'],['旧谱整批还段',x=>limbs13.has(x)],['旧谱双禁目标',x=>dual13(x).length],['形音义候选',x=>roles13.has(x)]],
+ [['全组',x=>1],['疑难',x=>cases14.get(x)[1]!=='余'],['少证',x=>cases14.get(x)[1]==='少'],['有案',x=>cases14.get(x)[7]],...['待证'].map(g=>[g,x=>cases14.get(x)[6]===g]),['疑难待证',x=>cases14.get(x)[6]==='待证'&&cases14.get(x)[1]!=='余'],['少证待证',x=>cases14.get(x)[6]==='待证'&&cases14.get(x)[1]==='少']],
+ [['原五十三字',x=>1],['可还局部',x=>pieces14.get(x)[4]],['仍给整字',x=>!pieces14.get(x)[4]],['原段足用',x=>pieces14.get(x)[3]==='1'],['有同音字',x=>role14.get(x)[8]],['兼同切',x=>role14.get(x)[9]],['同词有例',x=>role14.get(x)[11]]],
+ [['全谱',x=>1],['例一起字',x=>gate14.get(x)[4]],['必给',x=>gate14.get(x)[2]==='必给'],['无式',x=>gate14.get(x)[3]==='1'],['无式且牵连',x=>gate14.get(x)[16]==='1'],['逆见甲',x=>from14.has(x)],['先见乙',x=>reverse14.has(x)],['仍须整形的甲',x=>from14.get(x)?.[5]==='须全形'],['依序起字',x=>steps14.get(x)[3]==='0']]
 ];
-const help=['同一来源对可以有不止一种取法。','遮住拆字原录，检验回推能否重获原对。','在前几次筛选后留待核查的 409 字。','三法保留的五个起点，供音方向仍须考证。','少数新补字用十六进制码位代示。','列出书名、字位及词字与注音的区别。','检索原考察未拼全的字，音形候选不作传本反切。','按功能选列代表字。点击参看字核查，顺序不代表年代。','续考 336 字。取件、换件与共用末段各有条件，均不表示确知来源。','按首两件分族。试拟只及声母，末段的读法可另查。','本轮 304 字。重点 120 字中，旁证最少的 45 字均附考按。','横向比声母，纵向比余音。三个严合的四格来自同一组六字。','每一试案都列出取件和限制。旁证最少组同时可查原提案拟位和笔画码。','三对字在共段前或后加件。遮读栏目逐条列出据三字推测第四字的成败。','第六轮从 283 字逐项核对。书证、取件假说与未立案分列。','三种拟音的四字组合，另查同加一件的双字词及六族末段。','同一字的不同试案只计一字。少证组含在疑难组内。点开供字即可比较前后两段。','第八轮逐字查四栏、词伴、异写和碑录。少证字已计入疑难组。','以四百零九字之外的字起步。八解均成立的先后关系仍以表中试案为限。','少证已计入疑难。留取和宽取供两次复算，并非可靠性评分。','第九轮全部试案，按三类旧旁证均采用、逐层取件的条件排列。六对关系另经直取检验。','限于两字各取连续一段。必给、可换、不用依全部最小解判定。点供字可逐层上溯。','对第九轮所余 137 字逐字复核。少证含在疑难内，留取和宽取都属试案。','四组材料分列，位置依各自录文。已见只说明该时已用。兼收第十轮诸案时，最少须给 659 字。','第十一轮复核 117 字，疑难含少证。留取和宽取都待实证。','兼收十一轮诸案，最少须给 654 字。任何最小解下禁用甲都不能推出乙，称乙须经甲。点字可追查前后关系。','第十二轮复核 95 字。只补笔形的“幸”仍列待证。','甲为取件时须经的字，乙在所取文献中先见。按乙字检索，可点甲字参看。','每对单独禁一字均有反例，同时禁用则所有最小解都无法推出本字。','兼收十八案，最少起字 650 个。还形按十订稿计算。推导轮次不能作年代。','77 字按语取自第十三轮。留取和宽取皆为试案。','依照所选文献分组所作的一份推演。四组未见的字可以先用。组内不限先后，轮次不等于创制时间。','兼收第十三轮十八案。按本版规则，最少起字 648 个。原 53 字及 60 项合禁另按十一订稿复算。'];
+const help=['同一来源对可以有不止一种取法。','遮住拆字原录，检验回推能否重获原对。','在前几次筛选后留待核查的 409 字。','三法保留的五个起点，供音方向仍须考证。','少数新补字用十六进制码位代示。','列出书名、字位及词字与注音的区别。','检索原考察未拼全的字，音形候选不作传本反切。','按功能选列代表字。点击参看字核查，顺序不代表年代。','续考 336 字。取件、换件与共用末段各有条件，均不表示确知来源。','按首两件分族。试拟只及声母，末段的读法可另查。','本轮 304 字。重点 120 字中，旁证最少的 45 字均附考按。','横向比声母，纵向比余音。三个严合的四格来自同一组六字。','每一试案都列出取件和限制。旁证最少组同时可查原提案拟位和笔画码。','三对字在共段前或后加件。遮读栏目逐条列出据三字推测第四字的成败。','第六轮从 283 字逐项核对。书证、取件假说与未立案分列。','三种拟音的四字组合，另查同加一件的双字词及六族末段。','同一字的不同试案只计一字。少证组含在疑难组内。点开供字即可比较前后两段。','第八轮逐字查四栏、词伴、异写和碑录。少证字已计入疑难组。','以四百零九字之外的字起步。八解均成立的先后关系仍以表中试案为限。','少证已计入疑难。留取和宽取供两次复算，并非可靠性评分。','第九轮全部试案，按三类旧旁证均采用、逐层取件的条件排列。六对关系另经直取检验。','限于两字各取连续一段。必给、可换、不用依全部最小解判定。点供字可逐层上溯。','对第九轮所余 137 字逐字复核。少证含在疑难内，留取和宽取都属试案。','四组材料分列，位置依各自录文。已见只说明该时已用。兼收第十轮诸案时，最少须给 659 字。','第十一轮复核 117 字，疑难含少证。留取和宽取都待实证。','兼收十一轮诸案，最少须给 654 字。任何最小解下禁用甲都不能推出乙，称乙须经甲。点字可追查前后关系。','第十二轮复核 95 字。只补笔形的“幸”仍列待证。','甲为取件时须经的字，乙在所取文献中先见。按乙字检索，可点甲字参看。','每对单独禁一字均有反例，同时禁用则所有最小解都无法推出本字。','兼收十八案，最少起字 650 个。还形按十订稿计算。推导轮次不能作年代。','77 字按语取自第十三轮。留取和宽取皆为试案。','依照所选文献分组所作的一份推演。四组未见的字可以先用。组内不限先后，轮次不等于创制时间。','兼收第十三轮十八案。按本版规则，最少起字 648 个。原 53 字及 60 项合禁另按十一订稿复算。','第十四轮逐字复核。13 案均为宽取，余 46 字待证。','逐一试过连续片段，再同时写回本字。新谱可从 595 整字与 49 段推通，撤幸案后须保留幸的整字。','十三订谱。最少 644 个起字，依四组先见顺序须给 659 个。点字查取件条件、书证先后和预用局部的差别。'];
 let mode=0,subset=0,at=0,current='𗅿',pool=[],trail=[];
 const size=()=>innerWidth>720?36:innerWidth>380?16:12;
 function nav(){
@@ -267,6 +275,44 @@ function card(x){
  let s='<div class="head"><div class="g">'+(missingIDS[x]?'<img alt="'+cp+' 构件示意" width="78" height="78" src="assets/diagrams/'+x.codePointAt(0).toString(16).toUpperCase()+'.svg">':glyph(x))+'</div><div><h2>'+(gloss[x]||'')+' <code>'+cp+'</code></h2><div class="meta">'+(status==='纳入'?'末端构件 '+len+' 件':status)+'　·　'+cn+(merged==='1'?'（来源并列）':'')+'</div></div></div>';
  const sec=(t,b)=>{if(b)s+='<h3>'+t+'</h3>'+b};
  const detail12=(modeID,label,title,body)=>sec(label,'<div class="proof6"><details'+(mode===modeID?' open':'')+'><summary>'+esc(title)+'</summary>'+body+'</details></div>');
+ if(cases14.has(x)){
+  const [,grp,form,sound,miss,was,grade,way,donors,how,proof,limit,source,comment]=cases14.get(x);
+  let d='<p class="meta">'+({难:'疑难',少:'疑难 · 少证',余:'其余'})[grp]+'　上轮'+esc(miss)+(was==='是'?'　原无式':'')+'</p><p>'+esc(form)+'　'+esc(sound==='—/—/—/—'?'四栏无可核读音':sound)+'</p>';
+  if(way)d+='<p>供字　'+donors.split(' ').map(v=>[...v].map(button).join(' ＋ ')).join(' 或 ')+' → '+x+'</p><p>'+esc(how)+'</p><p>'+esc(proof)+'</p><p class="meta">'+esc(limit)+'</p>';
+  if(comment&&comment!==limit&&comment!==proof)d+='<p>'+esc(comment)+'</p>';
+  d+='<a href="tables.html#fourteenth">59 字考按</a>　<a href="tables.html#'+esc(source)+'">据表</a>　<a href="paper/tangut.pdf#page=151">论文</a>';
+  sec('第十四轮　·　'+grade+(way?'　'+esc(way):''),'<div class="proof6">'+d+'</div>');
+ }
+ if(x==='𘓧'||x==='𘓦'){
+  sec('悟与幸　·　共用首件 𘧛','<div class="proof6"><p>'+button('𘓦')+' 切 '+button('𗶤')+' '+button('𗟥')+'，李音 ljịj1。'+button('𘓧')+' 音未定。九对可比字仅三对同声母，两对同音。可先查 l 声，尚无传本反切。</p><p>两种末件另有 86 个字可比李音。仅 '+button('𗩟')+' 余音连调同悟，切下不同。</p><a href="tables.html#rare14_luck">字书与异写</a>　<a href="tables.html#twins14">对照</a>　<a href="tables.html#tail14">两末件</a>　<a href="paper/tangut.pdf#page=149">论文</a></div>');
+ }
+ if(pieces14.has(x)){
+  const [,form,old,first,part]=pieces14.get(x);
+  const [,,,,,,peers,,sound,same,only,ids]=role14.get(x);
+  const [,level,src,cut,where,halves]=path14.get(x);
+  let q='<p>本形 '+esc(form)+'　旧段 '+esc(old)+(first==='1'?'，原段足用。':'，原段不足。')+'</p>';
+  if(part) q+='<p>改从 595 整字和 49 段起，用 '+esc(part)+'。第 '+level+' 轮从 '+[...src].map(button).join(' ＋ ')+' 取形。'+esc(where)+'　'+esc(halves)+'</p>';
+  else q+='<p>一件独有，另一件的其余出处都受本字制约。只给一段不能写回，须给整字。</p>';
+  if(x==='𘓧')q+='<p>撤掉由悟、杏、庆合成幸的试案，5,989 字独缺幸。保留幸的整字，其余 48 段仍足用。</p>';
+  q+='<p>旧段有 '+peers+' 个可对读的字形。'+(sound?'四栏同音 '+buttons([...sound]):'未见四栏同音')+(same?'，兼同切 '+buttons([...same]):'')+(ids?'，相关词号 '+esc(ids):'')+'。</p>';
+  detail12(34,'写回原字　·　十三订谱',part?'给 '+part+'　例中第 '+level+' 轮':'保留整字',q+'<a href="tables.html#return14_test">各段</a>　<a href="tables.html#carry14_order">逐轮</a>　<a href="tables.html#carry14_test">音义</a>　<a href="tables.html#tail14_withhold">撤幸案</a>');
+ }
+ if(gate14.has(x)){
+  const [,,state,root,example,n,a,m,b,pre,post,early,,lv,more,full]=gate14.get(x);
+  let d='<p>最小解中'+state+(example?'，入例一':'')+'。'+(early?'四组先见于'+({瓜:'瓜州',碑:'凉州碑',牌:'拜寺沟木牌',珠:'《掌中珠》'})[early]:'四组未见')+'。</p>';
+  if(a)d+='<p>须经　'+buttons([...a])+'</p>';
+  if(b)d+='<p>禁去本字还会失去　'+buttons([...b])+'</p>';
+  if(pre&&a!==pre)d+='<p>去掉间接关系后须经　'+buttons([...pre])+'</p>';
+  if(post&&b!==post)d+='<p>去掉间接关系后牵连　'+buttons([...post])+'</p>';
+  const step=t=>t==='0'?'起字':t?'第 '+t+' 轮':'未得';
+  d+='<p>从无式 332 字起　'+step(lv)+'<br>从必给 369 字起　'+step(more)+'<br>从例一 644 字起　'+step(full)+'</p>';
+  const [,when,stage,round,supply,cut,how]=steps14.get(x);
+  d+='<p>依四组先见另排，最少给 659 字。本字在“'+stage+'”阶段'+(supply?'第 '+round+' 轮取 '+[...supply].map(button).join(' ＋ ')+(cut?'，分在第 '+cut+' 件后':'，据补案'):'作为起字')+'。</p>';
+  const r=from14.get(x)||reverse14.get(x);
+  if(r)d+='<p>逆见　'+button(r[1])+' 须在 '+buttons([...r[2]])+' 之前供形，书证却后见。'+esc(r[5])+' '+esc(r[4])+(r[6]?'。禁其整形仍受阻 '+buttons([...r[6]]):r[1]==='𘝻'?'。另可从 '+button('𗜆')+' 或 '+button('𗨞')+' 预取末件':'')+'。</p>';
+  if('𘑨𘂶'.includes(x))d+='<p>加入俄藏《同义》甲本 32B4 题记后，此字在所选材料的首见提前到 1188 年。表中四组按原样保留。</p>';
+  detail12(35,'十三订谱　·　取件与先见',state+'　须经 '+n+' 字　牵连 '+m+' 字',d+'<a href="tables.html#gate14">全谱</a>　<a href="tables.html#gate14_order">先见次序</a>　<a href="tables.html#prior14_groups">十四组</a>　<a href="tables.html#colophon14_at">题记</a>');
+ }
  if(cases13.has(x)){
   const [,grp,form,sound,miss,was,grade,way,donors,how,proof,limit,source,comment]=cases13.get(x);
   let d='<p class="meta">'+({难:'疑难',少:'疑难 · 少证',余:'其余'})[grp]+'　上轮'+esc(miss)+(was==='是'?'　原无式':'')+'</p><p>'+esc(form)+'　'+esc(sound==='—/—/—/—'?'四栏无可核读音':sound)+'</p>';

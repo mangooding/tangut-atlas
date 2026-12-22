@@ -79,3 +79,10 @@
 - 刘永增，[《敦煌“西夏石窟”的年代问题》](https://www.dpm.org.cn/Uploads/File/2020/04/07/u5e8bf25fd6df0.pdf#page=10)，《故宫博物院院刊》2020 年第 3 期，第 13–14 页、图十。第 65 窟只取图十局部试读，以原文所述校年为假设。未收入图版。
 - 孙伯君，[《西夏文〈妙法莲华心经〉考释》](https://www.sinoss.net/uploadfile/2012/0620/20120620033238390.pdf)，俄藏 Инв. №4072、天理 26-16、英藏 No.3862。魏安，[Tangut Discoveries at the Shanzuigou Caves](https://www.babelstone.co.uk/Blog/2020/07/shanzuigou.html)，C.1，K2:197，《万病散》。检索文本据 [tinbreaker/tangut-text 固定版本](https://github.com/tinbreaker/tangut-text/tree/820fe592c8c0b1512867c70e5c84395a042667f3)，文件名和规范化散列见 [witness13](data/witness13.tsv)。只发布字位和比对统计，不附转录全文。
 - “幸”的对译、异形与汉字音义参 [rare13_sources](data/rare13_sources.tsv) 所列魏安索引及字形表、《御定音韵阐微》卷十、《释名》卷五、WG2 N5217R2。古今文字集成与历轮字、词、例证库沿用旧版。各资料的权利归原权利人，仓库的许可范围不因索引或引用而变更。
+
+## 十三订稿补记
+
+- 魏安编 [1997 年《夏汉字典》部首索引](https://www.babelstone.co.uk/Tangut/XHZD_Index.html)、[西夏文异写表](https://babelstone.co.uk/Fonts/Tangut_Variants.html)。据 [rare14_luck](data/rare14_luck.tsv) 所列资料核对“幸”的音栏、英文索引、异写及条目定位。核到转录或索引的地方均未当作已见原书。两文件在原输入目录沿用 `few11xh.html`、`few11var.html`。
+- 魏安编俄藏佛典目录提纲，[1963 年本](https://www.babelstone.co.uk/Tangut/1963_Catalog.html#No_315) 与 [1999 年本](https://www.babelstone.co.uk/Tangut/1999_Catalog.html#Tang_315)。原始 HTML 分别存作 `IOM14old.html`、`IOM14.html`，两份原始数据的 SHA-256 见 [catalog14.py](scripts/catalog14.py)。只按带写本标记的目录题名定位，不以书目题名代替写本原叶。
+- V. Zaytsev、A. West，[Preliminary study of a manuscript fragment in an unidentified script from the Western Xia Shānzuǐgōu site，第 347 页注 7](https://www.babelstone.co.uk/Publications/Sofronov_2024_Zaytsev_West.pdf#page=6)，参 [Unicode L2/25-143 第 10 页](https://www.unicode.org/L2/L2025/25143-tangut-glyph-changes.pdf#page=10)。俄藏《同义》甲本 Tang. 24/1，旧号 2539，第 32B4 行，取题记纪年十三字。Andrew West，[Grains of Gold](https://babelstone.co.uk/Blog/2015/05/grains-of-gold.html)，取俄藏《碎金》741 号抄者署名五字。上述比对据已刊录文，未重刊影本。
+- 字书、词例、四家拟音、古今文字集成、异体、笔序与《掌中珠》均沿用前版。新增的取件假说、声韵分组与次序试验由本文负责。未附第三方原始字库或目录全文。
