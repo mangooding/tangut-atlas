@@ -4,6 +4,74 @@
 
 所有 TSV 文件为 UTF-8，首行列名。西夏字为补充平面字符。按 Unicode 码点读，不可把 UTF-16 的代理项拆开。行数均不含表头。
 
+## 第八轮
+
+[按字查](https://mangooding.github.io/tangut-atlas/tables.html#eighth) · [按层次查](https://mangooding.github.io/tangut-atlas/tables.html#order_full) · [原 32 解逐项对照](https://mangooding.github.io/tangut-atlas/tables.html#order_cross)
+
+疑难 80 字是 207 字的子集，少证 28 字又在疑难组内。四表合收 41 条试案记录。同一字的同一对供字可因依据不同而重列，按目标和两个有序供字去重得 39 组，按目标去重得 36 字。分组的余数依次为 171、62、22。表中“形式”指各分界可选的不同供字组合数之和。一个字可以有许多拼法而没有足以选定的解释，也可以靠异写、省中、笔段或框嵌列案。
+
+| 文件 | 行数 | 内容 |
+| --- | ---: | --- |
+| [eighth](eighth.tsv) | 207 | 逐字登记试案、未拟原因和局部证据。首条只供索引，替代解法见据表 |
+| [order_full](order_full.tsv) | 409 | 原组每字层次。八解按 order_keys 最后八行排列，0 是先给的字 |
+| [order_modes](order_modes.tsv) | 9 | 原表及加入新字后依次开关共尾、刀条、同音三种条件 |
+| [order_keys](order_keys.tsv) | 248 | 各条件下穷举的最小起点组合。先给未拟字，三层人数不含起点 |
+| [order_cross](order_cross.tsv) | 32 | 原有各解在八轮合表的排法及其对应的两个新最小组合 |
+| [order_required](order_required.tsv) | 23 | 逐字扣留后不可得到的有案字。16 对八解恒先，7 对随起点而变。末列从左到右对应 order_modes 第 2 至第 9 行数据，1 为该条件所有最小组合下均须在先 |
+| [lineage_loops](lineage_loops.tsv) | 10 | 旧五对的共段、层次、切字、四栏异同和不带对字的见例 |
+| [lineage_routes](lineage_routes.tsv) | 5 | 既有字的备选来源，不另计新案 |
+| [lineage_cases](lineage_cases.tsv) | 6 | 本轮四个新字的词族与义类试案。梵语一字有三种对读 |
+| [lineage_sanskrit](lineage_sanskrit.tsv) | 18 | 汉释含梵的双字词与杂类字位，含反例 |
+| [lineage_counts](lineage_counts.tsv) | 8 | 各种字首、字尾共段分布及全组可取的数目。5 表示至少五字 |
+| [lineage_families](lineage_families.tsv) | 18 | 合式全组的词序与两表结构。全收三字以上组，二字组仅列涉及本轮者 |
+| [lineage_segments](lineage_segments.tsv) | 345 | 二百零七字每一处连续分界的可供字数及不同材料内的有序供字对数 |
+| [lineage_split](lineage_split.tsv) | 27 | 单件字与另一字分取两件的 927 组，按固定字与位置合计 |
+| [lineage_swaps](lineage_swaps.tsv) | 4 | 待考字用件和重数全同的其他字及同词例 |
+| [lineage_partial](lineage_partial.tsv) | 11 | 仅一端有据或另有单字解法，未计入双源案 |
+| [lineage_dates](lineage_dates.tsv) | 7 | 用碑录和词书实际所见字起步，分别按单件齐备与整字递推计算 |
+| [lineage_locations](lineage_locations.tsv) | 264 | 相关字的碑录段号、正文、俄影位置。夏词和汉语左注分别列出 |
+| [resound_cases](resound_cases.tsv) | 19 | 四栏拟音、词伴、释文等互证的试案。附每一件的取位及异写来源 |
+| [resound_scan](resound_scan.tsv) | 207 | 四栏可比、词伴、逆切、省中与外框的逐字检验 |
+| [resound_trials](resound_trials.tsv) | 9 | 合音或异调嵌件的原候选，含未选取的对照 |
+| [resound_control](resound_control.tsv) | 18 | 九种规则分全体与疑难两组的读音重排对照 |
+| [resound_neighbors](resound_neighbors.tsv) | 34 | 两邻有共同词伴的三字串，含德行集第十段 |
+| [lexeme_cases](lexeme_cases.tsv) | 12 | 同译异词、局部语境、词义及异拆对读，三字与 resound_cases 重见 |
+| [lexeme_scan](lexeme_scan.tsv) | 207 | 各字的词例和前后文可检情况 |
+| [lexeme_links](lexeme_links.tsv) | 141 | 形式上可供两段的词与前后文，含不采的解法 |
+| [lexeme_order](lexeme_order.tsv) | 3 | 双字词按有无逆序及构件是否对调逐步限制 |
+| [lexeme_turn](lexeme_turn.tsv) | 3 | 字序可倒且构件对调的三对实词 |
+| [lexeme_notes](lexeme_notes.tsv) | 6 | 词例与字形有别解而未列作新双源案的理由 |
+| [lexeme_tests](lexeme_tests.tsv) | 4 | 词义与字形互查的分母和检验 |
+| [scarce_cases](scarce_cases.tsv) | 4 | 少证组中同码、异写与笔段四条试案 |
+| [scarce_notes](scarce_notes.tsv) | 28 | 旁证最少组逐字考按。仅记这一轮笔码、异形检查，其他途径见 eighth |
+| [scarce_strokes](scarce_strokes.tsv) | 124 | 有序词内分取笔段的记录，命中不等于采用 |
+| [scarce_check](scarce_check.tsv) | 12 | 六种取法分别以 28 字和 5,920 字为分母的对照 |
+| [scarce_back](scarce_back.tsv) | 35 | 后字异写回补前字的宽式八向检索 |
+| [scarce_compare](scarce_compare.tsv) | 586 | 各取末五码及逆序同训等条件的全体比照 |
+
+### 复算第八轮
+
+在仓库根目录用 Python 3.10 或更新版本。只用公开表即可复核第七轮的 32 组起点、新案的合并、从每组起点能推出的字和先后关系。各表的取件和考按是待检验的输入。默认逐行比对，只有带 `--write` 的相应脚本会改写派生表。
+
+```sh
+python scripts/resound.py
+python scripts/lexemes.py
+python scripts/eighth.py
+```
+
+核对原始词表、引例及拟音，沿用[输入清单](../legacy/inputs.tsv)、第七轮的异形表和《掌中珠》合编条件。lineage 调用 pearl.py，使用 DuckDB 和四个 Parquet 文件，也可读取其同名 JSON 转储。碑录取 attest.json.gz 中的 wikisource-liangzhou-stele，按电子录文段号索引。补充材料只公开本研究的定位与分析，原作另按来源条款取得。
+
+```sh
+python scripts/resound.py --inputs ../tangut-inputs
+python scripts/lexemes.py --inputs ../tangut-inputs
+python scripts/scarce.py --inputs ../tangut-inputs --variants ../tangut-inputs/few11var.html
+python scripts/lineage.py --inputs ../tangut-inputs
+python scripts/eighth.py
+python scripts/viewer.py
+```
+
+同一解法的两字都须已知，几种解法有一种具备即可。仅从 409 字以外起步可排 226 字。若先给未拟的 171 字，可排 231 字。余 7 字中任选最少 3 字先给，八种组合都可排完。给定每一组合，再逐一扣住任一有案字，直到其余字都不能续排。扣住甲使乙排不出，才将甲记作乙的必要前项，含间接关系。表 76 中的 16 对在八解中都符合这一条件。开关三项旁证，八种条件共 216 种最小组合，仍有 13 对全合。order_keys 另含七轮的 32 解。规则允许多解，求得的是在本套试案下不可免的先后。
+
 ## 第七轮
 
 | 文件 | 行数 | 内容 |
@@ -222,7 +290,7 @@ strata 合并七轮实际采用的 202 个目标字，按目标、两供字和�
 | [unplaced](unplaced.tsv) | 26 | 文字栏未收的 26 字。换一件限等长同序，含同批待考字。前段、后段全字分别列出各分界的可能，双拼须在同一处分界 |
 | [prefix_test](prefix_test.tsv) | 37 | 从有可分读音的字逐个抽去自身，再依首段预测声母。只列满足门槛的字。亲缘字族重叠，不作独立样本 |
 | [whole_test](whole_test.tsv) | 231 | 按构件序能分作两个整字的有读字及其来源组合，不要求原有层级不变。逐对比较声母及余音，未预设两音一定相合 |
-| [basis](basis.tsv) | 58 | 手编例组，六订稿增至 58 项，列代表字、功能、参看字、出处和限制。与原表 5 个全形起点的选取口径不同，不可相加 |
+| [basis](basis.tsv) | 65 | 手编例组，七订稿增至 65 项，列代表字、功能、参看字、出处和限制。与原表 5 个全形起点的选取口径不同，不可相加 |
 
 ### 复核规则
 

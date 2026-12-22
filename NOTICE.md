@@ -43,3 +43,9 @@
 
 - 影录合编据[清光山西厳寺藏本，国文学研究资料馆](https://doi.org/10.20730/100354804)，图像依 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)，作等比缩放、框选与局部展示。参用 [FlagRain 分栏及选页](https://huggingface.co/datasets/FlagRain/TangutOCR-Bench/tree/fe7c0abadff5d96b3b6c6935a45b623a6e894510)。分栏数据集标明研究用途。所据《俄藏黑水城文献》第十册与《番汉合时掌中珠整理与研究》的影印和排印内容均留在外部。请依各来源的使用条件自行取得材料。公开仓库含定位、订读、简短引例、录入和编排程序。研究用影录本不适用项目的开源许可。
 - 异写参 [Andrew West, Tangut Variants](https://www.babelstone.co.uk/Fonts/Tangut_Variants.html)，例如 F0568、F0289 及 F045F。卷中轮图另参 [West 2006，Mani Stones in Many Scripts](https://www.babelstone.co.uk/Blog/2006/11/mani-stones-in-many-scripts.html) 所引铜镜摹文。各类来源与字形判定见论文第五十三至六十五节。旧版分母校正见第四十四节。
+
+## 七订稿
+
+- 张光伟，[《西夏文字典〈文海〉的网络分析》](https://achieve.dhcn.cn/site/works/dhjournal/202201/20374.html)，《数字人文》2022 年第 1 期。本文借鉴有关循环解释和定义距离的讨论。四百零九字的依赖表由本项目各轮试案合并，允许一字有多种取法。
+- 凉州碑纪年参[中央美术学院拓片著录](https://dlibgate.cafa.edu.cn/rubbing/item/4946--?offset=6)及[维基文库西夏文录文](https://wikisource.org/wiki/%F0%97%B4%82%F0%97%B9%AD%F0%97%82%A7%F0%98%9C%B6%F0%98%8D%9E%F0%97%83%9B%F0%97%89%94%F0%97%BF%A3%F0%97%BF%B7%F0%97%BD%94%F0%98%97%A3%F0%97%97%99%F0%98%90%86%F0%98%9D%9E)。核字使用 [mkpoli 的录例文件](https://github.com/mkpoli/tangut-input/blob/0d10b6020a7020000a53ee22b55c7eda646755f8/app/data/tangut-attestation.json.gz)，号依录文分段。附表列编码及位置，未重刊录本。碑与《掌中珠》用字的历时比较不能替代逐行拓片校勘。
+- 四栏、词目、笔码、文例与异形使用上述各版的材料。异体查 [West 的异写表](https://www.babelstone.co.uk/Fonts/Tangut_Variants.html)，例如 F0040、F063C、F15EC。原录与编者取舍见附表及论文第六十六至八十节。所有“首次”“仅见”均以实际检索的材料为限。

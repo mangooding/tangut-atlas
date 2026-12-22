@@ -10,6 +10,26 @@
 
 论文[《西夏文构形回推的证据与限度》](paper/tangut.pdf)以 90 条已有说解检验这一办法，另考察 409 个待考字。“浊”的解释已见龚煌城 1982 年论文第 174 页。值得追问的还有一个相反的例子，程序给“蜂”找到了另一个同样可以译成“虫”的字，字形和汉译都合，却引错了字。
 
+## 七订稿 v1.7.0
+
+[207 字逐字表](https://mangooding.github.io/tangut-atlas/tables.html#eighth) · [少证 28 字](https://mangooding.github.io/tangut-atlas/tables.html#scarce_notes) · [409 字取件次序](https://mangooding.github.io/tangut-atlas/tables.html#order_full) · [起点组合](https://mangooding.github.io/tangut-atlas/tables.html#order_keys) · [先后关系](https://mangooding.github.io/tangut-atlas/tables.html#order_required) · [65 组基础字与构件](https://mangooding.github.io/tangut-atlas/tables.html#basis)
+
+“劳苦”有几种写法？《文海》刻①77A23a 同条写出 <img src="assets/type/18350.png" width="29" height="28" align="absmiddle" alt="U+18350">、<img src="assets/type/184C7.png" width="29" height="28" align="absmiddle" alt="U+184C7">、<img src="assets/type/18356.png" width="29" height="28" align="absmiddle" alt="U+18356">、<img src="assets/type/18357.png" width="29" height="28" align="absmiddle" alt="U+18357">。把第二字的两件拆开，分别在左边加上第一字，恰是后两字。合看 5,989 字，这样的四字组合有 927 组。用本研究所收 7,819 条引例复查，只有这一组四字同见于一条。反过来从后两字各去掉共同的苦旁，也可合出劳。见[论文第 70 页](paper/tangut.pdf#page=70)。
+
+| 本轮范围 | 核查 | 新列双源试案 | 仍未立案 |
+| --- | ---: | ---: | ---: |
+| 上轮余字 | 207 | 36 | 171 |
+| 其中疑难 | 80 | 18 | 62 |
+| 疑难中少证 | 28 | 6 | 22 |
+
+少证六字中，有在“圣”和“寿”间考词伴的，也有从“集乳”校到同码旁字的。各案的证据停在不同地方。余下 171 字中，122 字用两个不同字的连续形段可以拼全，尚缺理由选定来源。另 49 字连这一条件也不合。可查[每个分界](https://mangooding.github.io/tangut-atlas/tables.html#lineage_segments)及[局部证据](https://mangooding.github.io/tangut-atlas/tables.html#lineage_partial)。
+
+- [表 65 至 68](paper/tangut.pdf#page=66)　“青虚”补出三个叠词共尾的第四字。《文海》杂类连续四条梵语例同换末件。紧随的“盈盈”不合。
+- [表 70 至 74](paper/tangut.pdf#page=71)　四栏可比的 151 字中，两侧都连续取件，无一严合。准一侧省去中间一件，有三字在后段供声时合式，只有两字另有切字或词伴支持。《掌中珠》分查夏词、左注与俄影。
+- [表 75 至 77](paper/tangut.pdf#page=76)　原五对循环新增“丘陵”一对，三类外证又各能绕过一对。先给未拟字，三类均采时还须给三个字，最小组合八种。三类各分取舍共 216 种最小组合，13 对取件次序始终不变。只从原组以外起步，238 个有案字能排入 226 字，三层各 213、12、1。此为解释顺序，断代另列[碑录和词书位置](https://mangooding.github.io/tangut-atlas/tables.html#lineage_locations)。
+
+七订稿共 87 页，作者万彬。在线查字谱选“八考”或“先后”，同一字卡保留旧版解释。[复算方法](data/README.md#复算第八轮)列出公开表核验和带原始材料的重算步骤。下文各版数字为当时结果。
+
 ## 六订稿 v1.6.0
 
 [第七轮逐字表](https://mangooding.github.io/tangut-atlas/tables.html#seventh) · [少证 32 字考按](https://mangooding.github.io/tangut-atlas/tables.html#few_notes) · [四栏组外检验](https://mangooding.github.io/tangut-atlas/tables.html#tone_test) · [409 字取件层次](https://mangooding.github.io/tangut-atlas/tables.html#strata) · [《掌中珠》校记](https://mangooding.github.io/tangut-atlas/tables.html#palm_edits) · [58 个基础例组](https://mangooding.github.io/tangut-atlas/tables.html#basis)
@@ -26,9 +46,9 @@
 
 - [表 55、56](paper/tangut.pdf#page=56) 将三行两列的六字引到克恰诺夫栏，仍合。抽去六字，三种首件仅 7/61 合声，两种末件仅 9/27 合余音及韵调。尚无通行全体的拼音规则。
 - [表 58、59](paper/tangut.pdf#page=59) 从“植栽／蚯蚓”检验成对换件，从“黑参参、冷飕飕、白皑皑”检验重叠字。共尾 <img src="assets/type/1884A-18893.png" width="55" height="28" align="absmiddle" alt="U+1884A U+18893"> 未必专表一种读音。第四十四节双字相异词种数由 16,048 校为 15,831，初统计包含 217 种重叠词。
-- [表 63、64](paper/tangut.pdf#page=64) 重排七轮试案。409 字中有案 202 字，给定组外字，180 字可排第一层，4 字可排第二层。再把未拟的 207 字当作已知，尚有 12 字不能排入。须在五对互借字里各先给一字，[最小组合有 32 种](https://mangooding.github.io/tangut-atlas/tables.html#anchors)。这五对与论文表 65 依另外三法所得的五个起点，问题和条件均不同。
+- [表 63、64](paper/tangut.pdf#page=64) 重排七轮试案。409 字中有案 202 字，给定组外字，180 字可排第一层，4 字可排第二层。再把未拟的 207 字当作已知，尚有 12 字不能排入。须在五对互借字里各先给一字，[最小组合有 32 种](https://mangooding.github.io/tangut-atlas/tables.html#anchors)。这五对与现稿表 79 依另外三法所得的五个起点，问题和条件均不同。
 
-论文共 73 页。查字谱选“七考”，点击字卡中的“取件层次”下方供字，可以沿线返回前几轮。早期条目保留当时判断。本轮校录保留 46 图位置、844 处序文与正文坐标、罗跋、卷末 52 栏正误及 29 栏补遗。其中 34 处有本轮校记，11 处改录。卷末异形以栏图和摘记为主，“掃星”首注存疑，“三類化”左注残。全卷影录合编限个人研究，公开位置、读法修订和[本地重建方法](data/README.md#复算第七轮)。
+六订稿共 73 页。查字谱选“七考”，点击字卡中的“取件层次”下方供字，可以沿线返回前几轮。早期条目保留当时判断。本轮校录保留 46 图位置、844 处序文与正文坐标、罗跋、卷末 52 栏正误及 29 栏补遗。其中 34 处有本轮校记，11 处改录。卷末异形以栏图和摘记为主，“掃星”首注存疑，“三類化”左注残。全卷影录合编限个人研究，公开位置、读法修订和[本地重建方法](data/README.md#复算第七轮)。
 
 ## 五订稿 v1.5.0
 
@@ -230,7 +250,7 @@ python scripts/viewer.py
 
 [历史程序](legacy/README.md)保存字形分析、文献配准、校读与旧版字谱的生成过程。含私人校读底稿、受限影印件、整部第三方转录和释义的本地合订网页不随库发布。部分早期人工底表只有字段说明及指纹，完整复刻旧网页仍需自备。公开版字谱、论文和上述主分析不依赖这些底表。
 
-> 万彬，2026，《西夏文构形回推的证据与限度——以〈文海〉九十条拆字说解与四百零九个待考字为中心》，《西夏文造字谱》六订稿，v1.6.0。
+> 万彬，2026，《西夏文构形回推的证据与限度——以〈文海〉九十条拆字说解与四百零九个待考字为中心》，《西夏文造字谱》七订稿，v1.7.0。
 
 [引用元数据](CITATION.cff) · [代码 MIT](LICENSE) · [论文、原创图表及研究编排 CC BY 4.0，第三方材料另见说明](NOTICE.md)
 
