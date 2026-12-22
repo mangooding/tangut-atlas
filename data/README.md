@@ -4,6 +4,85 @@
 
 所有 TSV 文件为 UTF-8，首行列名。西夏字为补充平面字符。按 Unicode 码点读，不可把 UTF-16 的代理项拆开。行数均不含表头。
 
+## 第十一轮
+
+[查 117 字](https://mangooding.github.io/tangut-atlas/tables.html#eleventh) · [四处缺口所在的笔形表](https://mangooding.github.io/tangut-atlas/tables.html#gap11_scan) · [初文举例](https://mangooding.github.io/tangut-atlas/tables.html#origins11) · [禁字结果](https://mangooding.github.io/tangut-atlas/tables.html#gate11) · [瓜州两读](https://mangooding.github.io/tangut-atlas/tables.html#gua11_sound)
+
+在 eleventh 中按“分组”查“少”即得 17 字，与“难”30 字合为 47 字。按“原所缺”查“笔码仍缺”可看四处原缺口。能分两段的 94 字分列 hard11_notes、lex11_scan，其余 23 字见 gap11_scan。四栏齐缺仍保留空值标记。“留取”“宽取”都属试案。按字计新增 5、17 案，待证 95 字。多种取法以空格隔开。
+
+在 gate11 中，“必给”包括没有取法的 339 字与另 37 字。“不用”指不在任何最小起字集合中。以每种最小解为起点，禁去甲且不准中途补入，若均推不出乙，记乙须经甲。近前、近后已除传递可得的关系。gua11_path 只从 339 字起推，轮次空白表示未得。此处的拼形与逐案考订条件不同，故字已有形段路径仍可待证。gua11_compare 只列两端分组有别者，完整分母见 gua11_test。英藏写本与方塔尾题不参加四组排序。
+
+表名 | 行数 | 内容
+--- | ---: | ---
+[eleventh](eleventh.tsv) | 117 | 第十一轮 117 字逐字考按，含 17 字少证组
+[eleventh_cycles](eleventh_cycles.tsv) | 5 | 逐案条件下的循环和各次最少解
+[eleventh_keys](eleventh_keys.tsv) | 80 | 各组补给字与逐轮计数
+[eleventh_order](eleventh_order.tsv) | 409 | 409 字按各组取法分别推导
+[gap11_cases](gap11_cases.tsv) | 5 | 五项笔码或分件试案
+[gap11_control](gap11_control.tsv) | 12 | 同框、换列、换词等条件的全表对照
+[gap11_lower](gap11_lower.tsv) | 324 | 上下分层并交叉取下件的检验
+[gap11_scan](gap11_scan.tsv) | 23 | 23 字拟位、字典号和笔码复核
+[gap11_window](gap11_window.tsv) | 1 | 帝敕一例的词伴与连文次序
+[gate11](gate11.tsv) | 5,989 | 全表必给、可换、无式及必经关系
+[gate11_change](gate11_change.tsv) | 21 | 两组换取的二十一种可行组合
+[gate11_new](gate11_new.tsv) | 4,040 | 十订例一禁字关系与首个反例号
+[gate11_new_steps](gate11_new_steps.tsv) | 141 | 十订上限逐例缩小的过程
+[gate11_old](gate11_old.tsv) | 4,025 | 九订例一禁字关系与首个反例号
+[gate11_old_steps](gate11_old_steps.tsv) | 121 | 九订上限逐例缩小的过程
+[gate11_pairs](gate11_pairs.tsv) | 1,755 | 两版须经关系并集及去传递前后
+[gate11_proof](gate11_proof.tsv) | 179 | 一百七十九个最小解的逐轮复算
+[gua11_chains](gua11_chains.tsv) | 1,232 | 按终字列出最长必经路线
+[gua11_compare](gua11_compare.tsv) | 105 | 两种司名下分组有别的各对
+[gua11_heads](gua11_heads.tsv) | 7 | 三字以上共首共切的七段
+[gua11_path](gua11_path.tsv) | 5,989 | 单从 339 字起步，每轮各取一条路径
+[gua11_sound](gua11_sound.tsv) | 4 | 监军司异读与四个同切字的字序
+[gua11_start](gua11_start.tsv) | 6 | 瓜州十二字在不同起点下的推导
+[gua11_test](gua11_test.tsv) | 12 | 司名、左注和整书取舍对先见的影响
+[hard11_adjacent](hard11_adjacent.tsv) | 32 | 疑难字的供字相邻检验
+[hard11_cases](hard11_cases.tsv) | 5 | 五项疑难字试案
+[hard11_control](hard11_control.tsv) | 2 | 同释、合形与词序对照
+[hard11_notes](hard11_notes.tsv) | 34 | 能分两段的三十四个疑难字
+[hard11_paths](hard11_paths.tsv) | 112 | 词序、取件次序与引文位置
+[hard11_rare](hard11_rare.tsv) | 8 | 分段可合的八个少证字补按
+[hard11_variant](hard11_variant.tsv) | 2 | 两个单源异写候选和换件位置
+[lex11_cases](lex11_cases.tsv) | 12 | 余组十二项取件试案
+[lex11_paths](lex11_paths.tsv) | 27 | 词例、切口与取件路径
+[lex11_scan](lex11_scan.tsv) | 60 | 余组六十字的形音检验
+[lex11_test](lex11_test.tsv) | 12 | 改变条件后的命中与对照
+[loss11](loss11.tsv) | 344 | 逐禁原 344 字的影响
+[loss11_back](loss11_back.tsv) | 5,989 | 按所考字反查旧法禁用的影响
+[loss11_sets](loss11_sets.tsv) | 4 | 四种给字方式下的禁字数
+[ms11](ms11.tsv) | 297 | 英藏字位、草书图数及方塔尾行
+[ms11_compare](ms11_compare.tsv) | 3 | 单件字与含件字的藏文对音比较
+[ms11_counts](ms11_counts.tsv) | 5 | 英藏五号分别计数
+[ms11_root](ms11_root.tsv) | 27 | 原无式字的二十七个对音字位
+[origins11](origins11.tsv) | 11 | 表意、表音与共用构件十一组
+[origins11_early](origins11_early.tsv) | 44 | 瓜州或碑录先见的无式字
+[origins11_order](origins11_order.tsv) | 26 | 逐案不变次序在全表的存废
+[xing11_hits](xing11_hits.tsv) | 161 | 三字连文合形的所在与取序
+[xing11_scan](xing11_scan.tsv) | 12 | 三字正倒取形与不同范围对比
+[xing11_switch](xing11_switch.tsv) | 2 | 暂许幸字异写时两套起字的对照
+
+### 第十一轮复算
+
+沿用[第十轮](#第十轮)输入。把魏安网站 [Tangut 目录](https://www.babelstone.co.uk/Tangut/TangutTibetan.html)下的 Or_12380_1842.html、Or_12380_3495.html、Or_12380_3909.html、Or_12380_3910.html、Or_12380_3911.html 以及 [CursiveExamples.html](https://www.babelstone.co.uk/Tangut/CursiveExamples.html) 的原始响应分别存到同一输入目录，文件名前加 `ms11_`。哈希校验值见 [ms11.py](../scripts/ms11.py)。人工释读、笔码校补和引例见程序与[资料说明](../NOTICE.md#十订稿)。
+
+在仓库根目录依次运行以下命令，默认重算并与已发布的表逐项比较。重建请依序加 `--write`。gate11 对两版分别缩小上限，耗时较长。
+
+```sh
+python scripts/gap11.py --inputs ../tangut-inputs
+python scripts/hard11.py --inputs ../tangut-inputs
+python scripts/lex11.py --inputs ../tangut-inputs
+python scripts/eleventh.py
+python scripts/loss11.py --inputs ../tangut-inputs
+python scripts/ms11.py --inputs ../tangut-inputs
+python scripts/gate11.py --inputs ../tangut-inputs
+python scripts/gua11.py --inputs ../tangut-inputs
+python scripts/xing11.py --inputs ../tangut-inputs
+python scripts/origins11.py
+python scripts/viewer.py
+```
+
 ## 第十轮
 
 [137 字逐项读](https://mangooding.github.io/tangut-atlas/tables.html#tenth) · [19 字考按](https://mangooding.github.io/tangut-atlas/tables.html#rare10_notes) · [瓜州残片](https://mangooding.github.io/tangut-atlas/tables.html#early10_gua) · [四组位置](https://mangooding.github.io/tangut-atlas/tables.html#early10) · [逐次替换](https://mangooding.github.io/tangut-atlas/tables.html#tenth_swaps)

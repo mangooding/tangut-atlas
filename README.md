@@ -10,6 +10,28 @@
 
 论文[《西夏文构形回推的证据与限度》](paper/tangut.pdf)以 90 条已有说解检验这一办法，另考察 409 个待考字。“浊”的解释已见龚煌城 1982 年论文第 174 页。值得追问的还有一个相反的例子，程序给“蜂”找到了另一个同样可以译成“虫”的字，字形和汉译都合，却引错了字。
 
+## 十订稿 v1.10.0
+
+[117 字逐字考按](https://mangooding.github.io/tangut-atlas/tables.html#eleventh) · [笔形校记](https://mangooding.github.io/tangut-atlas/tables.html#gap11_scan) · [瓜州司名](https://mangooding.github.io/tangut-atlas/tables.html#gua11_sound) · [写本行位](https://mangooding.github.io/tangut-atlas/tables.html#ms11) · [初文十一组](https://mangooding.github.io/tangut-atlas/tables.html#origins11) · [全表必经关系](https://mangooding.github.io/tangut-atlas/tables.html#gate11) · [复算方法](data/README.md#第十一轮)
+
+“政” <img src="assets/type/17E52.png" width="29" height="28" align="absmiddle" alt="U+17E52"> 可以从九订稿列出的 344 个无式字中拼成，且只有一种拼法。两字的释义恰好是“责骂”和“掘”。换从《德行集》同一句中的“公正”“立政”入手，查“正德”“平坦”，又得一组供字。可是把“正德”换成“悖德”也能拼。最后支持取“正”的，是《文海》刻①12B33b 的一条释语。[详见论文第 115 页](paper/tangut.pdf#page=115)。
+
+| 第十一轮 | 字数 | 留取 | 宽取 | 待证 |
+| --- | ---: | ---: | ---: | ---: |
+| 可按两段拼合 | 94 | 3 | 14 | 77 |
+| 须另查笔形及分件 | 23 | 2 | 3 | 18 |
+| 合计 | 117 | 5 | 17 | 95 |
+| 其中疑难 | 47 | 1 | 5 | 41 |
+| 疑难中少证 | 17 | 0 | 2 | 15 |
+
+四处笔形缺口分开处理。<img src="assets/type/17F27.png" width="29" height="28" align="absmiddle" alt="U+17F27">“敕”按 [N4522](https://www.unicode.org/wg2/docs/n4522.pdf#page=459) 的字典号校回笔码。<img src="assets/type/178A1.png" width="29" height="28" align="absmiddle" alt="U+178A1"> 由“遗言”两写和“君命”的换字补中件。<img src="assets/type/185A1.png" width="29" height="28" align="absmiddle" alt="U+185A1"> 可在同一上件下交叉取左右两列，音义未补。<img src="assets/type/184E7.png" width="29" height="28" align="absmiddle" alt="U+184E7">“幸”的异写虽可从《德行集》连续三字拼出，句义不合，仍存疑。[若暂准此案](https://mangooding.github.io/tangut-atlas/tables.html#xing11_switch)，最少起字数不变。
+
+原 409 字累计 314 字有试案。仅按这些试案，先给组外字，可推出 300 字。全表另允许两字各供连续一段。兼收宽案后，5,989 字至少须给 654 字，376 字在每个最小解中必给，其中 339 字按现法无式。禁用一个无式字，牵连他字的只有 72 个。[179 个具体取法](https://mangooding.github.io/tangut-atlas/tables.html#gate11_proof)都能推到全表。
+
+依瓜州残纸、凉州碑、拜寺沟木牌和《掌中珠》暂分先后。在 1,687 对必经关系中，37 对顺见，16 对逆见，74 对同组，1,560 对缺一端或两端。瓜州司名第四字有同切异写之疑，保留魏安原释，另列依《律令》等官称作的试读。[两读及删去左注的影响](https://mangooding.github.io/tangut-atlas/tables.html#gua11_test)可逐项核查。文献所能确定的是当时已用，造字先后只在给定取法下讨论。
+
+在线查字谱新增“十一考”“必经”两栏。论文共 130 页，新增考订见第 111 至 122 页。下列历次数字保留当时的取法，不能相加。
+
 ## 九订稿 v1.9.0
 
 [137 字逐项核查](https://mangooding.github.io/tangut-atlas/tables.html#tenth) · [19 个少证字](https://mangooding.github.io/tangut-atlas/tables.html#rare10_notes) · [书证定位](https://mangooding.github.io/tangut-atlas/tables.html#early10) · [表意、表音与构件](https://mangooding.github.io/tangut-atlas/tables.html#early10_basis) · [附表与复算](data/README.md#第十轮)
@@ -313,7 +335,7 @@ python scripts/viewer.py
 
 [历史程序](legacy/README.md)保存字形分析、文献配准、校读与旧版字谱的生成过程。含私人校读底稿、受限影印件、整部第三方转录和释义的本地合订网页不随库发布。部分早期人工底表只有字段说明及指纹，完整复刻旧网页仍需自备。公开版字谱、论文和上述主分析不依赖这些底表。
 
-> 万彬，2026，《西夏文构形回推的证据与限度——以〈文海〉九十条拆字说解与四百零九个待考字为中心》，《西夏文造字谱》九订稿，v1.9.0。
+> 万彬，2026，《西夏文构形回推的证据与限度——以〈文海〉九十条拆字说解与四百零九个待考字为中心》，《西夏文造字谱》十订稿，v1.10.0。
 
 [引用元数据](CITATION.cff) · [代码 MIT](LICENSE) · [论文、原创图表及研究编排 CC BY 4.0，第三方材料另见说明](NOTICE.md)
 
