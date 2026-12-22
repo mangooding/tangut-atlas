@@ -136,6 +136,9 @@ const buttons=L=>uniq(L).map(button).join('');
 const heads='𘔥𗃎𗚐𘉟𘛣';
 const J=index(D.recheck),snd=group(D.sound_pairs),lex=group(D.word_pairs),var6=index(D.variants),un=index(D.unplaced);
 const cited6=group(D.sound_pairs.flatMap(([x,g,u,v])=>[[u,x],[v,x]]));
+const five=index(D.seed_status),start=index(D.seed_order),gap9=index(D.ninth_gaps);
+const f9=index(D.ninth),order9=index(D.ninth_order),near9=index(D.motives_near),pairs9=index([...D.motives_cases,...D.minor9_cases,...D.indica_cases,...D.redivide_cases]);
+const always9=new Set(D.ninth_required.filter(r=>r[3]==='32').flatMap(r=>r.slice(0,2)));
 const f8=index(D.eighth),order8=index(D.order_full),route8=index(D.lineage_routes),loc8=index(D.lineage_locations);
 const all8=group([...D.resound_cases,...D.lexeme_cases,...D.scarce_cases,...D.lineage_cases]);
 const levels7=index(D.strata),donors7=index(D.suppliers);
@@ -186,7 +189,10 @@ const sets=[
  ['六考',uniq([...'𘐭𘖲𗓭𘂵𗄇𗾁𘋎𗍻𘚺',...f6.keys()])],['三栏对读',uniq([...'𘆗𘚢𗓇𗒠𗆧𗌟𗴭𗌫',...D.crossings.flatMap(r=>[...r[1]]),...D.paired_words.flatMap(r=>[...r[0]+r[1]]),...D.roots.map(r=>r[0])])],
  ['七考',uniq([...'𗊰𗕺𗷋𘓴𗧄𗶌𘈄𗇚𗍇𗎎',...f7.keys()])],
  ['八考',uniq([...'𗠴𘍚𗫝𗋧𗓯𗮜𗸧𘀨𗻒𘔩𗷜',...f8.keys()])],
- ['先后',uniq([...'𗎎𘇨𘟟𗘵𘍄𘘎𗹊𘍚𘍜𗳲𗼶',...order8.keys()])]
+ ['八序',uniq([...'𗎎𘇨𘟟𗘵𘍄𘘎𗹊𘍚𘍜𗳲𗼶',...order8.keys()])],
+ ['九考',uniq([...'𘑤𗯇𘎅𗰲𗉦𗂾𘚤𘙠𘅈𘏅',...f9.keys()])],
+ ['先后',uniq([...'𗁄𗂾𗎬𗯂𗑼𘑎𗘏𗄏𗦩𗑖𘍚𘍜',...order9.keys()])],
+ ['起字',uniq([...'𗑦𗔜𗣃𗤲𘞕𘜯𘍐𘝣𗟙𘆗𘚢𗰲𘎅',...start.keys()])]
 ];
 const filters=[
  [['全部候选',x=>1],['仅一对来源',x=>uniq(proposals(x).map(r=>r[3]+r[4])).length===1],['多组来源',x=>uniq(proposals(x).map(r=>r[3]+r[4])).length>1],['反切候选',x=>proposals(x)[0][1]!=='释文取件']],
@@ -207,9 +213,12 @@ const filters=[
  [['全部',x=>1],['同件双字词',x=>word6(x).length],['同形异声',x=>box6(x).length],['六族',x=>root6(x).length]],
  [['239 字',x=>1],['疑难 97 字',x=>f7.get(x)[1]!=='余'],['少证 32 字',x=>few7.has(x)],['新增试案 32 字',x=>f7.get(x)[9]],['尚无方案 207 字',x=>!f7.get(x)[9]],['《掌中珠》12 字',x=>f7.get(x)[7]],['四栏拟音',x=>tc7(x).length],['词例',x=>wc7(x).length]],
  [['全部',x=>1],['疑难',x=>f8.get(x)[1]!=='余'],['少证',x=>f8.get(x)[1]==='少'],['新增试案',x=>all8(x).length],['未拟',x=>!all8(x).length],['局部旁证',x=>f8.get(x)[19]],['《掌中珠》',x=>f8.get(x)[4]]],
- [['全部',x=>1],['改取他字',x=>route8.has(x)],['首层',x=>order8.get(x)[3]==='1'],['第二层',x=>order8.get(x)[3]==='2'],['第三层',x=>order8.get(x)[3]==='3'],['未能排入',x=>order8.get(x)[3]==='待证'],['八解恒先',x=>order8.get(x)[7]]]
+ [['全部',x=>1],['改取他字',x=>route8.has(x)],['首层',x=>order8.get(x)[3]==='1'],['第二层',x=>order8.get(x)[3]==='2'],['第三层',x=>order8.get(x)[3]==='3'],['未能排入',x=>order8.get(x)[3]==='待证'],['八解恒先',x=>order8.get(x)[7]]],
+ [['全部',x=>1],['疑难',x=>f9.get(x)[1]!=='余'],['少证',x=>f9.get(x)[1]==='少'],['连续可合',x=>f9.get(x)[2]==='连续可合'],['连续不合',x=>f9.get(x)[2]==='连续不合'],['有试案',x=>f9.get(x)[8]],...['留取','宽取','待取证'].map(n=>[n,x=>f9.get(x)[7]===n])],
+ [['全部',x=>1],['六对恒先',x=>always9.has(x)],['新案',x=>order9.get(x)[1]==='新'],...['1','2','3','受阻','未拟'].map(n=>[isNaN(n)?n:'第 '+n+' 层',x=>order9.get(x)[2]===n])],
+ [['全表',x=>1],...['必给','可换','不用'].map(n=>[n,x=>start.get(x)[1]===n]),['五法必给',x=>five.get(x)[6]],['例一起字',x=>start.get(x)[4]],...['1','2','3','4','5','6'].map(n=>['例一第 '+n+' 轮',x=>start.get(x)[5]===n])]
 ];
-const help=['同一来源对可以有不止一种取法。','遮住拆字原录，检验回推能否重获原对。','在前几次筛选后留待核查的 409 字。','三法保留的五个起点，供音方向仍须考证。','少数新补字用十六进制码位代示。','列出书名、字位及词字与注音的区别。','检索原考察未拼全的字，音形候选不作传本反切。','按功能选列代表字。点击参看字核查，顺序不代表年代。','续考 336 字。取件、换件与共用末段各有条件，均不表示确知来源。','按首两件分族。试拟只及声母，末段的读法可另查。','本轮 304 字。重点 120 字中，旁证最少的 45 字均附考按。','横向比声母，纵向比余音。三个严合的四格来自同一组六字。','每一试案都列出取件和限制。旁证最少组同时可查原提案拟位和笔画码。','三对字在共段前或后加件。遮读栏目逐条列出据三字推测第四字的成败。','第六轮从 283 字逐项核对。书证、取件假说与未立案分列。','三种拟音的四字组合，另查同加一件的双字词及六族末段。','同一字的不同试案只计一字。少证组含在疑难组内。点开供字即可比较前后两段。','第八轮逐字查四栏、词伴、异写和碑录。少证字已计入疑难组。','以四百零九字之外的字起步。八解均成立的先后关系仍以表中试案为限。'];
+const help=['同一来源对可以有不止一种取法。','遮住拆字原录，检验回推能否重获原对。','在前几次筛选后留待核查的 409 字。','三法保留的五个起点，供音方向仍须考证。','少数新补字用十六进制码位代示。','列出书名、字位及词字与注音的区别。','检索原考察未拼全的字，音形候选不作传本反切。','按功能选列代表字。点击参看字核查，顺序不代表年代。','续考 336 字。取件、换件与共用末段各有条件，均不表示确知来源。','按首两件分族。试拟只及声母，末段的读法可另查。','本轮 304 字。重点 120 字中，旁证最少的 45 字均附考按。','横向比声母，纵向比余音。三个严合的四格来自同一组六字。','每一试案都列出取件和限制。旁证最少组同时可查原提案拟位和笔画码。','三对字在共段前或后加件。遮读栏目逐条列出据三字推测第四字的成败。','第六轮从 283 字逐项核对。书证、取件假说与未立案分列。','三种拟音的四字组合，另查同加一件的双字词及六族末段。','同一字的不同试案只计一字。少证组含在疑难组内。点开供字即可比较前后两段。','第八轮逐字查四栏、词伴、异写和碑录。少证字已计入疑难组。','以四百零九字之外的字起步。八解均成立的先后关系仍以表中试案为限。','少证已计入疑难。留取和宽取供两次复算，并非可靠性评分。','第九轮全部试案，按三类旧旁证均采用、逐层取件的条件排列。六对关系另经直取检验。','限于两字各取连续一段。必给、可换、不用依全部最小解判定。点供字可逐层上溯。'];
 let mode=0,subset=0,at=0,current='𗅿',pool=[],trail=[];
 const size=()=>innerWidth>720?36:innerWidth>380?16:12;
 function nav(){
@@ -230,6 +239,42 @@ function card(x){
  const [,cp,status,len,st,older,q,cn,merged,a]=I.get(x),w=R.get(x),old=C.get(x);
  let s='<div class="head"><div class="g">'+(missingIDS[x]?'<img alt="'+cp+' 构件示意" width="78" height="78" src="assets/diagrams/'+x.codePointAt(0).toString(16).toUpperCase()+'.svg">':glyph(x))+'</div><div><h2>'+(gloss[x]||'')+' <code>'+cp+'</code></h2><div class="meta">'+(status==='纳入'?'末端构件 '+len+' 件':status)+'　·　'+cn+(merged==='1'?'（来源并列）':'')+'</div></div></div>';
  const sec=(t,b)=>{if(b)s+='<h3>'+t+'</h3>'+b};
+ if(start.has(x)){
+  const [,what,why,id,chosen,step,u,v,atCut]=start.get(x);
+  const meaning={'必给':'每套最小解都须先给','可换':'有的最小解先给，有的不先给','不用':'所有最小解都由别字推出'}[what];
+  const line=chosen?'例一选作起字':'例一第 '+step+' 轮　'+button(u)+' ＋ '+button(v)+' → '+x+'<br>本字在第 '+atCut+' 件后分开。两段分别取自前后供字。';
+  const body='<p>'+line+'</p><p class="meta">'+meaning+'。'+why+' '+id+'。只按构件次序推导，未限音义、位置与年代。</p><p>各法所选　'+five.get(x).slice(1,6).map((v,i)=>'ABCDE'[i]+' '+v).join('　')+'</p><p class="meta">A 只看连续段。B 加留取，C 加全部新案，D 加旧案，E 兼取新旧。限表内供字。</p><a href="tables.html#seed_order">逐字路径</a>　<a href="tables.html#seed_blocks">各组选择</a>　<a href="paper/tangut.pdf#page=95">下限证明</a>';
+  sec('最少起字　·　两字各取一段','<div class="proof6"><details'+(mode===21?' open':'')+'><summary>'+what+'　·　'+(chosen?'例一起字':'例一第 '+step+' 轮')+'</summary>'+body+'</details></div>');
+ }
+ if(f9.has(x)){
+  const [,g,kind,z,phon,loc,num,grade,way,donors,ev,lim,table,tests,note]=f9.get(x);
+  let detail='<p class="meta">'+({难:'疑难',少:'疑难 · 少证',余:'其余'})[g]+'　'+kind+'　'+esc(z)+'　'+esc(phon)+'</p>';
+  if(way){
+   const r=pairs9.get(x),d=[...donors];
+   const chips=d.map((y,i)=>button(y)+' 取 '+(table==='redivide_cases'?esc(r[10+i]):r?esc(x==='𗉦'?r[8+i]:r[4+i]):[...z][i]));
+   detail+='<p>'+chips.join(' ＋ ')+'</p>';
+   if(table==='redivide_cases')detail+='<p>目标笔码　'+esc(r[8])+' ＋ '+esc(r[9])+'</p>';
+   if(x==='𗉦')detail+='<p>原段先合为 '+button('𗉣')+'，再试换中件。</p>';
+   detail+='<p>'+esc(ev)+'</p><p class="meta">'+esc(lim)+'</p><p><a href="tables.html#'+table+'">'+grade+'组 · 详据</a></p>';
+  }
+  if(gap9.has(x)){
+   const [, ,lack,cuts,fixed,absent,all]=gap9.get(x);
+   detail+='<details><summary>'+esc(lack)+(fixed?'　必含 '+esc(fixed):'')+'</summary><p>各切口的两段、可供字数与至多三字的短表</p><p>'+esc(all)+'</p><p class="meta">形段的限制不能判定取件用意。</p><a href="tables.html#ninth_gaps">137 字待证表</a></details>';
+  }
+  if(note)detail+='<p>'+esc(note)+'</p>';
+  if(near9.has(x)&&near9.get(x)[6])detail+='<p>一码近形字另见于换序词　'+buttons([...near9.get(x)[6]])+'</p>';
+  detail+='<p class="meta">'+esc(tests)+'。'+(num==='0'?'笔段按码计。':'按连续段可拼 '+num+' 式。')+'</p>';
+  detail+='<a href="tables.html#ninth">逐字复核</a>　<a href="tables.html#'+(num==='0'?'redivide_scan':'motives_audit')+'">原分组</a>'+(g==='少'?'　<a href="tables.html#minor9_notes">少证考按</a>':'');
+  sec('第九轮　·　'+(way||'待另证'),'<div class="proof6">'+detail+'</div>');
+ }
+ if(order9.has(x)){
+  const [,phase,lv,other,pre,post]=order9.get(x);
+  const place=n=>Number(n)?'第 '+n+' 层':n;
+  let detail='<p>组外起步　'+place(lv)+'　·　另给未拟 137 字　'+place(other)+'</p>';
+  if(pre||post)detail+='<p>条件 15 的 32 种起点下均须先后相承</p><p>'+(pre?buttons([...pre])+' → ':'')+x+(post?' → '+buttons([...post]):'')+'</p>';
+  if(always9.has(x))detail+='<p>在全部 32 种条件下仍成立的关系</p><p>'+D.ninth_required.filter(r=>r[3]==='32'&&r.slice(0,2).includes(x)).map(r=>button(r[0])+' → '+button(r[1])).join('　')+'</p>';
+  sec('取件次序　·　第九轮','<div class="proof6">'+detail+'<p class="meta">按试案排先决条件，不能用作断代。</p><a href="tables.html#ninth_order">逐字层次</a>　<a href="tables.html#ninth_required">抽去一字复核</a></div>');
+ }
  if(f8.has(x)){
   const [,g,z,phon,loc,status,N,n,both,total,pairs,,way,u,v,a,b,ev,lim,extra,note]=f8.get(x);
   let detail='<p class="meta">'+({难:'疑难',少:'疑难 · 少证',余:'其余'})[g]+'　'+esc(z)+'　'+esc(phon)+'</p>';

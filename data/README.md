@@ -4,6 +4,103 @@
 
 所有 TSV 文件为 UTF-8，首行列名。西夏字为补充平面字符。按 Unicode 码点读，不可把 UTF-16 的代理项拆开。行数均不含表头。
 
+## 第九轮
+
+[171 字逐项读](https://mangooding.github.io/tangut-atlas/tables.html#ninth) · [按来源重排 409 字](https://mangooding.github.io/tangut-atlas/tables.html#ninth_order) · [全部条件下的先后](https://mangooding.github.io/tangut-atlas/tables.html#ninth_required)
+
+自 eighth 中“途径”空白者起。122 字原本能由两个异字各取连续一段拼全，另 49 字不合。两组各列 14、20 案。前者在字书、音系和词例中择据，后者重查笔码、省件和释语。两字取件 32 案，三字取件 2 案。62 个疑难字得 10 案，内含 22 个少证字所得 3 案。原 409 字累计有案 272 字，余 137 字含疑难 52 字、少证 19 字。资料传承、独立书证和推想详见[第八十至九十九节](../paper/tangut.pdf#page=80)。
+
+**复算分组。** 先留 15 案，再加入宽取 19 案。后者含少证三案，词义须多经一层推断的失、杂种、带三案，另有 11 案须试改笔、省笔、跨件切分等，以及含虚字的呼犊声与左件来源较弱的嘴。逐字分组是编者选择，用来检验结果对这些选择是否敏感。两组都只是构形假说。单源异形已能解释的情况在限制栏列明。未拟字保留所有逐字检索，不增补原书音义。
+
+| 表 | 行数 | 内容 |
+| --- | ---: | --- |
+| [ninth](ninth.tsv) | 171 | 总表，含全形、四栏、原类、复算组、主案与待考依据 |
+| [motives_audit](motives_audit.tsv) | 122 | 连续拼形的 126,565 式按字汇计。反切、释语、同词位、换序各自列数 |
+| [motives_cases](motives_cases.tsv) | 11 | 以词义与词伴选出的双源试案。另三案在 minor9_cases |
+| [motives_permute](motives_permute.tsv) | 48 | 双字词中两字用件及重数相同而次序不同，顺倒归一 |
+| [motives_near](motives_near.tsv) | 13 | 可拼组内少证字的笔码近邻与换序词对 |
+| [minor9_notes](minor9_notes.tsv) | 22 | 每个少证字的提案来源、对应页、同框换件及考按 |
+| [minor9_cases](minor9_cases.tsv) | 3 | 同切拼合后换件、同左及菜名换位三案 |
+| [minor9_controls](minor9_controls.tsv) | 5 | 少证字的同类检索范围、分母和限制 |
+| [minor9_cross](minor9_cross.tsv) | 10 | 四栏及切语相同的三字依位置拼合，逐切列出 |
+| [minor9_neighbors](minor9_neighbors.tsv) | 4 | 单源近形、同号与同码异构的反证 |
+| [redivide_scan](redivide_scan.tsv) | 49 | 原构件序不能拼全者的笔码来源及切分统计 |
+| [redivide_cases](redivide_cases.tsv) | 17 | 笔段重分试案。前后段是目标索引，实际切口以码和取位为准 |
+| [redivide_choices](redivide_choices.tsv) | 146 | 词例切音及其他条件下的笔段备选。一码有异的也列原码 |
+| [redivide_comparison](redivide_comparison.tsv) | 9 | 以 5,920 字与 49 字分别核对每种条件 |
+| [redivide_omit](redivide_omit.tsv) | 5 | 省内件、取完整件或跨件的对照，包括未采用的解法 |
+| [indica_replace](indica_replace.tsv) | 1107 | 末件换入 <img src="../assets/type/18A3C.png" width="29" height="28" align="absmiddle" alt="U+18A3C"> 后有对应字的词及汉释有梵的对照词 |
+| [indica_lines](indica_lines.tsv) | 47 | 大悲陀罗尼对读 46 行与题尾一行。括内拟补另计 |
+| [indica_sounds](indica_sounds.tsv) | 9 | 四组字音对读，区分明载与承用切语 |
+| [indica_frames](indica_frames.tsv) | 16 | 《文海宝韵》释语中三字各供一件，起位从释词标记后第一字算起 |
+| [indica_controls](indica_controls.tsv) | 12 | 按六种条件比较三件字本条命中与全体配对 |
+| [indica_endpoints](indica_endpoints.tsv) | 8 | 八种首末取法与同首件、同外层结构组内的互换期望 |
+| [indica_three](indica_three.tsv) | 2 | 犊之呼、根下二。三供字须同时给定 |
+| [indica_drop](indica_drop.tsv) | 7 | 互相入释的三件字中一方去中件，另一方保留首尾 |
+| [indica_cases](indica_cases.tsv) | 1 | 嘴、尖互释及省中双源试案 |
+| [indica_compete](indica_compete.tsv) | 10 | 六对所取形段在 5,989 字中的竞争者，排除后字自身 |
+| [ninth_order](ninth_order.tsv) | 409 | 主列逐字先后及各套供字，先给未拟与只给组外分列 |
+| [ninth_bypass](ninth_bypass.tsv) | 43 | 上溯一级检验，可直取、跨界、自指或间接关系 |
+| [ninth_modes](ninth_modes.tsv) | 32 | 五项条件各自取舍。编号 15、31 的差异仅在直取 |
+| [ninth_keys](ninth_keys.tsv) | 3456 | 按条件编号列出全部最小起点及再排层数 |
+| [ninth_required](ninth_required.tsv) | 34 | 各种组合下出现过的先后关系及逐条件编码 |
+| [ninth_locations](ninth_locations.tsv) | 115 | 新案、参照字、六对先后在凉州碑和《掌中珠》的位置，空栏表示该栏未检得 |
+| [ninth_dates](ninth_dates.tsv) | 7 | 只给碑、珠实际见字的重算，逐层新增不含起始字 |
+| [ninth_gaps](ninth_gaps.tsv) | 137 | 未立案字的可行切位、必含字、全表缺段和笔码旁证 |
+| [ninth_fixed](ninth_fixed.tsv) | 636 | 两段取件时有必含供字的全部字头，含循环及与六对的比照 |
+| [ninth_control](ninth_control.tsv) | 90 | 以原录供字检验连续段必含字 |
+| [seed_blocks](seed_blocks.tsv) | 3785 | 五种取法的下限分组、交叠组及各套起字的选择 |
+| [seed_modes](seed_modes.tsv) | 614 | 五种取法逐套列起字数及每轮新增 |
+| [seed_order](seed_order.tsv) | 5989 | A 法例一的逐字取件次序与切口，另列全部最小解中地位 |
+| [seed_status](seed_status.tsv) | 5989 | A 至 E 各法在所有最小解上的判断及五法交集 |
+
+“同位同译”只要求同词位替换及汉译字符串相同。释义出自同一底本的转录不另计独立证据。三件字试验以释文条为单位，允许同一字头的不同条分别入样。固定字头、释文各一条，不论其中有多少相合的窗口都只计一格。各取位规则下，全体可合格数除以条数即任意交换字头时的期望命中条数。按类互换时先逐类相除再相加。检索规则由观察得来，未作独立样本检验。
+
+**先后关系。** 模式编号由五个开关相加。共尾记 1，刀条记 2，同音记 4，宽取记 8，直取记 16。15 是逐字表采用的主列，31 另许越过中间字。直取仅允许从前字已记载的某一来源所实际供给的完整形段中截取，来源不能是后字本身。它检验形体上是否必经前字，不承诺替代解释在音义上同样可取。
+
+每种方案中必须同时有该案的全部供字。先只给 409 字以外的字，按整轮并行排层。另一次再给未拟字，找能解除其余循环的全部最小起点组合。对每种组合，轮流扣留一个字，包括本来先给的字，然后求其余字可达的最小闭包。因扣留甲而不能取得乙才计甲须先于乙。每组条件编号对应的最小解数见 ninth_modes。四组各有 864 条，ninth_required 末四列依编号 0–7、8–15、16–23、24–31 分别累计。32 位编码从左至右对应 0 至 31，1 表示在该条件的每组最小解下均须在先。这些数字没有给各解释赋予历史概率。
+
+### 全表最少起字
+
+论文第 94 至 98 页。这里把 5,989 字全部计入成本。第九轮的 409 字局部试验可以预先使用组外字，两者的起始条件不同。依 inventory 的“纳入”范围，沿用 scripts/extend.py 中四处校形。只读末端构件序，跨结构边界也能取段。连续段可以等于供字全形，不能取空段，前后两字须不同。每轮只用前几轮已有的字。
+
+- A 只许各取一段。B、C 在 A 的基础上分别加本轮留取 15 字、全部新案 34 字。D 加旧案 237 字。E 合收新旧 271 字。旧案 𗷊 的两式均需表外字，五法都不采用。按 ninth_order 的据表栏分开同一字的不同来源组合，任一组合供字齐备即准采用。新旧拟案是否符合文本须另校，复算只检查其给定的依赖关系。
+- seed_blocks 中 S 为单字，B 为不相交的多字组，O 为交叠组。检验每一组时，对组中每个字的每个切口，在组外分别找两段的供字。若两边都有字且并集至少二字，就能从外取得，整组即失效。另加的取件式若有一式可全由组外取得，也失效。通过的组至少要给一字，否则组内无从产生第一个字。S、B 跨组不重叠，数两类组即得下限。O 不计入下限。
+- 在同一模式的每条 S、B 记录中，取“选择”栏的第 k 个 Unicode 字符，即组成该模式第 k 套起字。第 k 套各轮新增见 seed_modes。A 法第一套逐字列在 seed_order。例一的前供字、后供字各取一段，切位从 1 起，按目标构件数计。所列供字只是可行的一个选择。下限恰能排全表，故为最少数。
+- 达到下限时绝无多余位置，S、B 每组恰取一字，组外不能取。某 O 组若只剩某一个 S 或 B 组仍可供选择，便把该组可选范围缩至交集。迭代至不再变化。所附各套起字的并集恰好等于尚能入选的全部字，交集恰好等于缩至单字的各组所定的字。两面相合，才可把未入选、可选、必选的判断推及全部最小解。
+- 各法给出的可行例数依次为 29、135、133、158、159。这 614 例用以验证各字的可选性，不是最小解的总数，也不能据出现频率推断可能性。“可换”只表明另有一个最小解可以取舍此字，有时还须同时调整其他字。各例均不表示文献次序或年代。
+- 搜索时先从共用一件的字群和互为必含供字的循环入手，在小组之间找尽量多的互不相交组，再选起字以覆盖各组。若有余字拼不出，余字本身便是一组。试去其中一字并取尽能推出的字，反复缩小余组，再把所得的组加入约束。附表保留证明所需的分组和实选结果，复核不依赖原搜索顺序。
+
+### 复算第九轮
+
+Python 3.10 以上，在仓库根目录运行。仅用公开表即可核算前轮基数、合并试案、起点和先后关系。ninth.py 同时核对前版的逐对计数，并对编号 15 用逐字删除法复验批量计算。默认不改表。
+
+```sh
+python scripts/eighth.py
+python scripts/ninth.py
+python scripts/gaps.py
+python scripts/minimum.py
+```
+
+minimum.py 默认核对分组、交叠、选择、逐轮合计和例一供字的先后。要验证每个下限组和全部 614 套解的实际拼形，只需按 [inputs.tsv](../legacy/inputs.tsv) 提供 TangutIDS.txt、sup.json.gz，脚本核对两项 SHA-256。seed_blocks.tsv 是待验的证明材料，不能用 --write 覆盖。find_minimum.py 另从两份输入和加案表重新搜索下限及足数的列法，不读取 seed 系列各表。它核验五个最少数，不要求重现每套解的具体选字。
+
+核对形音来源和语料时，按[既有输入清单](../legacy/inputs.tsv)和[第八轮说明](#复算第八轮)备料。异写沿用 few11var.html。dates9 复用 lineage 的碑录、正文和俄影定位，Parquet 读取需 DuckDB，也可沿用同名 JSON 转储。完整外部语料依各自条款取得。indica 默认按 attest.json.gz 的版本和行次计数，可另存[第 909689 版](https://wikisource.org/w/index.php?oldid=909689)原始页面，在 indica 命令后加 `--html 路径` 核对小字标签及梵语行。模板改版可能改变标签。逐字评语为考释意见，重跑核对其所依记录与计算条件。
+
+```sh
+python scripts/motives.py --inputs ../tangut-inputs
+python scripts/redivide.py --inputs ../tangut-inputs
+python scripts/minor9.py --inputs ../tangut-inputs
+python scripts/indica.py --inputs ../tangut-inputs
+python scripts/ninth.py
+python scripts/dates9.py --inputs ../tangut-inputs
+python scripts/gaps.py --inputs ../tangut-inputs
+python scripts/minimum.py --inputs ../tangut-inputs
+python scripts/find_minimum.py --inputs ../tangut-inputs --mode all
+python scripts/viewer.py
+```
+
+只有重建派生表才在相应脚本后另加 `--write`，按上述次序运行。viewer.py 直接重建两份网页。第八轮的定位表保留当时的 65 组代表字，新增十组见第九轮位置表。
+
 ## 第八轮
 
 [按字查](https://mangooding.github.io/tangut-atlas/tables.html#eighth) · [按层次查](https://mangooding.github.io/tangut-atlas/tables.html#order_full) · [原 32 解逐项对照](https://mangooding.github.io/tangut-atlas/tables.html#order_cross)
@@ -290,7 +387,7 @@ strata 合并七轮实际采用的 202 个目标字，按目标、两供字和�
 | [unplaced](unplaced.tsv) | 26 | 文字栏未收的 26 字。换一件限等长同序，含同批待考字。前段、后段全字分别列出各分界的可能，双拼须在同一处分界 |
 | [prefix_test](prefix_test.tsv) | 37 | 从有可分读音的字逐个抽去自身，再依首段预测声母。只列满足门槛的字。亲缘字族重叠，不作独立样本 |
 | [whole_test](whole_test.tsv) | 231 | 按构件序能分作两个整字的有读字及其来源组合，不要求原有层级不变。逐对比较声母及余音，未预设两音一定相合 |
-| [basis](basis.tsv) | 65 | 手编例组，七订稿增至 65 项，列代表字、功能、参看字、出处和限制。与原表 5 个全形起点的选取口径不同，不可相加 |
+| [basis](basis.tsv) | 75 | 手编例组，八订稿增至 75 项，列代表字、功能、参看字、出处和限制。与原表 5 个全形起点的选取口径不同，不可相加 |
 
 ### 复核规则
 

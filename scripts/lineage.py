@@ -221,7 +221,7 @@ def partials(Z,save):
         rows.append([x,REG[x]['分组'],y,Z[x],Z[y],k,why,lim])
     check('lineage_partial','字 分组 参照 本序 参照序 关系 依据 限制',rows,save)
 
-def witnesses(path,Z,E,save):
+def attested_columns(path):
     contents=(path/'attest.json.gz').read_bytes()
     assert sha256(contents).hexdigest()=='a2bae2cfbd4e1b7e353015b23e462981daee099d55fd5b0ff7d1afcdcfa8a1c2'
     lines=json.loads(gzip.decompress(contents))['lines']
@@ -238,13 +238,18 @@ def witnesses(path,Z,E,save):
             for j in [0,1]:
                 for x in sorted(set(r[5+j*2])&VALID):
                     cols[offset+j][x].append(r[0])
+    return cols
+
+
+def witnesses(path,Z,E,save):
+    cols=attested_columns(path)
     witness_sets=[set(c)for c in cols]
     a,b,c,d,e=witness_sets
     assert len(a)==614 and not a&SUB and len(b|c|d|e)==1511
     assert len((b|c|d|e)&REG.keys())==10
     assert any('𗶟𘒂' in v['text'] and '68B22a' in v['location'] for v in E.values())
     focus=set(''.join(CYCLES)+'𗍗𗎒𗴂𗘍𗘓𗍇𗂴𗬩𗲩𘆪𘆷𘍬𘍮𘗔𘗘𗄃𗄅𗄍𗘌𗡮𗋂𘝣𘝤𘍐𘍗𘍖𘓇𘍙𗘾𘛆𗶟𘒂')
-    focus.update(r['代表字']for r in read('basis'))
+    focus.update(r['代表字']for r in read('basis')[:65])  # v1.7 sample
     pairs=collect()+[(r['字'],r['前字'],r['后字'],k) for k in TABS+['lineage_routes']for r in read(k)]
     focus.update(''.join(x+u+v for x,u,v,k in pairs))
     check('lineage_locations','字 凉州录段 珠正文夏词 珠正文左注 俄影夏词 俄影左注',

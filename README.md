@@ -10,6 +10,44 @@
 
 论文[《西夏文构形回推的证据与限度》](paper/tangut.pdf)以 90 条已有说解检验这一办法，另考察 409 个待考字。“浊”的解释已见龚煌城 1982 年论文第 174 页。值得追问的还有一个相反的例子，程序给“蜂”找到了另一个同样可以译成“虫”的字，字形和汉译都合，却引错了字。
 
+## 八订稿 v1.8.0
+
+[171 字逐字核查](https://mangooding.github.io/tangut-atlas/tables.html#ninth) · [22 个少证字](https://mangooding.github.io/tangut-atlas/tables.html#minor9_notes) · [409 字取件次序](https://mangooding.github.io/tangut-atlas/tables.html#ninth_order) · [先后检验](https://mangooding.github.io/tangut-atlas/tables.html#ninth_required) · [75 组基础字与构件](https://mangooding.github.io/tangut-atlas/tables.html#basis)
+
+《文海》释 <img src="assets/type/18464.png" width="29" height="28" align="absmiddle" alt="U+18464">，先说呼唤牛犊，再说梵语。释文开头“犊、之、呼”三字，依次取首件、首件、末件，恰合 <img src="assets/type/18464.png" width="29" height="28" align="absmiddle" alt="U+18464">。按同样的办法查 849 条三件字释文，只另得一例 <img src="assets/type/17BC7.png" width="29" height="28" align="absmiddle" alt="U+17BC7">，其释语连书“根、下、二”。去掉含常见虚字的三字组，前一例就消失了。两例和八种取位的对照见[第 88 页](paper/tangut.pdf#page=88)及[取位检验](https://mangooding.github.io/tangut-atlas/tables.html#indica_endpoints)。
+
+| 范围 | 本次复查 | 新列试案 | 仍待取证 |
+| --- | ---: | ---: | ---: |
+| 连续段可拼 | 122 | 14 | 108 |
+| 须查笔形与重新分件 | 49 | 20 | 29 |
+| 合计 | 171 | 34 | 137 |
+| 其中疑难 | 62 | 10 | 52 |
+| 疑难中少证 | 22 | 3 | 19 |
+
+新增 32 项双来源、2 项三来源。分两次复算，先留 15 项，再加 19 项宽取。原 409 字累计 272 字有构形试案。从组外字起步，三层分别排出 244、13、1 字，共 258 字。进一步只许从凉州碑及《掌中珠》实际出现的字起步，可在原有见字之外排出 70 字，其中 5 字属新案。
+
+- [第 80 至 85 页](paper/tangut.pdf#page=80)　从“说不听”查耳塞、耳珰，从薄荷与葱蒜查少证字。附[122 字原切与词伴](https://mangooding.github.io/tangut-atlas/tables.html#motives_audit)、[49 字笔码](https://mangooding.github.io/tangut-atlas/tables.html#redivide_scan)及[重分试案](https://mangooding.github.io/tangut-atlas/tables.html#redivide_cases)。
+- [第 86 至 89 页](paper/tangut.pdf#page=86)　“盈盈”若照前四组换末件，会与“衣衣”的次字同形。梵夏对读的小字标长和字内部件分开检验。
+- [第 90 至 93 页](paper/tangut.pdf#page=90)　允许从上一层供字直接取回同一形段，原十三对先后仍有五对成立。加上“疲 → 魔”，共六对在 [32 种条件](https://mangooding.github.io/tangut-atlas/tables.html#ninth_modes)、[3,456 组起点记录](https://mangooding.github.io/tangut-atlas/tables.html#ninth_keys)下都成立。所能确定的是各试案所要求的取件顺序，现有书证尚不足以推定六对字实际创制的年代。
+
+- [第 94 至 99 页](paper/tangut.pdf#page=94)　先把尚缺解释的 [137 字](https://mangooding.github.io/tangut-atlas/tables.html#ninth_gaps)逐个切开。十五字无论怎样拼都离不开同一个供字。但在另有原录可核的九十条中，六条能这样定出一个字，其中两条与原录不符。
+
+### 写出 5,989 字，最少要先给多少字？
+
+若每次从两个不同的已知字各取连续一段，**最少要给 691 字**。有 377 字在全表中无从拼出。另有互不重叠的 314 组，每组都得先给至少一字。反过来，实选 691 字，六轮恰能拼完其余 5,298 字。[例一可逐字回查](https://mangooding.github.io/tangut-atlas/tables.html#seed_order)，[每组的选择可逐列复核](https://mangooding.github.io/tangut-atlas/tables.html#seed_blocks)。
+
+| 可用的取法 | 最少起字 | 每套最小解都须先给 | 有的最小解先给 |
+| --- | ---: | ---: | ---: |
+| A　两字各取连续一段 | 691 | 422 | 1,077 |
+| B　A 加本轮留取 15 案 | 684 | 415 | 1,077 |
+| C　A 加本轮全部 34 案 | 672 | 402 | 1,089 |
+| D　A 加旧案中供字齐全的 237 字 | 684 | 409 | 1,131 |
+| E　A 加新旧共 271 字的取法 | 665 | 389 | 1,143 |
+
+[五种办法都须先给的 389 字](https://mangooding.github.io/tangut-atlas/tables.html#seed_status)中，四字也是前文七十五组的代表字，分别是 <img src="assets/type/18350.png" width="29" height="28" align="absmiddle" alt="U+18350">“劳苦”、<img src="assets/type/18763.png" width="29" height="28" align="absmiddle" alt="U+18763">“浊”、<img src="assets/type/1872F.png" width="29" height="28" align="absmiddle" alt="U+1872F">“鞍”及与 <img src="assets/type/186A4.png" width="29" height="28" align="absmiddle" alt="U+186A4"> 同音的 <img src="assets/type/177D9.png" width="29" height="28" align="absmiddle" alt="U+177D9">。只按连续段取件，单件字必在起点。要说明哪一件曾表音、哪一件曾表义，还得回到反切、训释和异写。最少起字数不能用来推定创制年代。
+
+论文共 106 页，署名万彬。在线字谱选“九考”“先后”或“起字”。各旧版数字保留其当时口径。[附表和复算命令](data/README.md#第九轮)
+
 ## 七订稿 v1.7.0
 
 [207 字逐字表](https://mangooding.github.io/tangut-atlas/tables.html#eighth) · [少证 28 字](https://mangooding.github.io/tangut-atlas/tables.html#scarce_notes) · [409 字取件次序](https://mangooding.github.io/tangut-atlas/tables.html#order_full) · [起点组合](https://mangooding.github.io/tangut-atlas/tables.html#order_keys) · [先后关系](https://mangooding.github.io/tangut-atlas/tables.html#order_required) · [65 组基础字与构件](https://mangooding.github.io/tangut-atlas/tables.html#basis)
@@ -28,7 +66,7 @@
 - [表 70 至 74](paper/tangut.pdf#page=71)　四栏可比的 151 字中，两侧都连续取件，无一严合。准一侧省去中间一件，有三字在后段供声时合式，只有两字另有切字或词伴支持。《掌中珠》分查夏词、左注与俄影。
 - [表 75 至 77](paper/tangut.pdf#page=76)　原五对循环新增“丘陵”一对，三类外证又各能绕过一对。先给未拟字，三类均采时还须给三个字，最小组合八种。三类各分取舍共 216 种最小组合，13 对取件次序始终不变。只从原组以外起步，238 个有案字能排入 226 字，三层各 213、12、1。此为解释顺序，断代另列[碑录和词书位置](https://mangooding.github.io/tangut-atlas/tables.html#lineage_locations)。
 
-七订稿共 87 页，作者万彬。在线查字谱选“八考”或“先后”，同一字卡保留旧版解释。[复算方法](data/README.md#复算第八轮)列出公开表核验和带原始材料的重算步骤。下文各版数字为当时结果。
+七订稿共 87 页，作者万彬。在线查字谱选“八考”或“八序”，同一字卡保留旧版解释。[复算方法](data/README.md#复算第八轮)列出公开表核验和带原始材料的重算步骤。下文各版数字为当时结果。
 
 ## 六订稿 v1.6.0
 
@@ -193,6 +231,7 @@ python scripts/grids.py
 python scripts/links.py
 python scripts/traces.py
 python scripts/patterns.py
+python scripts/ninth.py
 ```
 
 - **全谱。** 在 6,177 个码位中，5,989 字进入结构比较。三种全形判据都保留且有同组、共反切根据的起点有五个。起点随判据改变，不能据此确定“最早五字”。
@@ -250,7 +289,7 @@ python scripts/viewer.py
 
 [历史程序](legacy/README.md)保存字形分析、文献配准、校读与旧版字谱的生成过程。含私人校读底稿、受限影印件、整部第三方转录和释义的本地合订网页不随库发布。部分早期人工底表只有字段说明及指纹，完整复刻旧网页仍需自备。公开版字谱、论文和上述主分析不依赖这些底表。
 
-> 万彬，2026，《西夏文构形回推的证据与限度——以〈文海〉九十条拆字说解与四百零九个待考字为中心》，《西夏文造字谱》七订稿，v1.7.0。
+> 万彬，2026，《西夏文构形回推的证据与限度——以〈文海〉九十条拆字说解与四百零九个待考字为中心》，《西夏文造字谱》八订稿，v1.8.0。
 
 [引用元数据](CITATION.cff) · [代码 MIT](LICENSE) · [论文、原创图表及研究编排 CC BY 4.0，第三方材料另见说明](NOTICE.md)
 
