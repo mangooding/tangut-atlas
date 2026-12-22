@@ -10,6 +10,25 @@
 
 论文[《西夏文构形回推的证据与限度》](paper/tangut.pdf)以 90 条已有说解检验这一办法，另考察 409 个待考字。“浊”的解释已见龚煌城 1982 年论文第 174 页。值得追问的还有一个相反的例子，程序给“蜂”找到了另一个同样可以译成“虫”的字，字形和汉译都合，却引错了字。
 
+## 十二订稿 v1.12.0
+
+[77 字逐条考按](https://mangooding.github.io/tangut-atlas/tables.html#thirteenth) · [幸字十词五句](https://mangooding.github.io/tangut-atlas/tables.html#rare13_luck) · [16 对逆见](https://mangooding.github.io/tangut-atlas/tables.html#epoch13_reverse) · [5,989 字依文献顺序试排](https://mangooding.github.io/tangut-atlas/tables.html#gate13_order)
+
+“幸” <img src="assets/type/184E7.png" width="29" height="28" align="absmiddle" alt="U+184E7"> 和“悟” <img src="assets/type/184E6.png" width="29" height="28" align="absmiddle" alt="U+184E6"> 的首件 <img src="assets/type/189DB.png" width="29" height="28" align="absmiddle" alt="U+189DB"> 只见于这两个字。若准许幸从悟、杏、庆三处取件，给悟就能写幸，给幸也能写悟。五处汉译虽有“幸”或“倖”，西夏文原句却没有一处见这个幸字。它的读音仍缺。
+
+| 本轮 | 复核 | 留取 | 宽取 | 待证 |
+| --- | ---: | ---: | ---: | ---: |
+| 少证 | 12 | 0 | 4 | 8 |
+| 其余疑难 | 21 | 1 | 6 | 14 |
+| 其余 | 44 | 0 | 7 | 37 |
+| 合计 | 77 | 1 | 17 | 59 |
+
+- [53 字整批替换](https://mangooding.github.io/tangut-atlas/tables.html#bundle13)。固定十一订稿，把 53 字同时换成最短片段，从例一出发最少还须另换两处起字，其余 5,936 字方能全部写出。原 [60 项双重依赖](https://mangooding.github.io/tangut-atlas/tables.html#gate13_joint) 在新取法下仍有 56 项须两字合禁，2 项单禁即失，另 2 项已有绕行的取法。
+- [最少起字与文献次序](https://mangooding.github.io/tangut-atlas/tables.html#sensitivity13)。十一订稿只限 16 对逆见需 664 字，依瓜、碑、牌、珠四组先见需 665 字。十二订稿兼收 18 个新案后，按四组先见需 663 字，不限次序需 648 字。两项减幅都取决于“尾”“梁”两条笔码假说。
+- [24 种次序](https://mangooding.github.io/tangut-atlas/tables.html#permute13)。按十一订稿，将晚出的《掌中珠》排到最前，最少起字反降到 662。省字不能证明史实。今谱列出 [1,764 对须经关系](https://mangooding.github.io/tangut-atlas/tables.html#gate13_pairs)，其中 37 对顺见、16 对逆见。另校莫高窟第 65 窟题记局部及[四件写本录文](https://mangooding.github.io/tangut-atlas/tables.html#witness13)。
+
+论文共 156 页，新增第 135 至 148 页。在线查字选择“十三考”“依序”“今谱”。[复算流程和 39 张新表](data/README.md#第十三轮)。历次记录各用当时的取法与样本。
+
 ## 十一订稿 v1.11.0
 
 [95 字逐条考按](https://mangooding.github.io/tangut-atlas/tables.html#twelfth) · [16 对逆见](https://mangooding.github.io/tangut-atlas/tables.html#contrary12) · [七十二字还形](https://mangooding.github.io/tangut-atlas/tables.html#twig12_roots) · [两字合禁](https://mangooding.github.io/tangut-atlas/tables.html#joint12) · [表意、表音与共件](https://mangooding.github.io/tangut-atlas/tables.html#roots12) · [复算说明](data/README.md#第十二轮)
@@ -357,7 +376,7 @@ python scripts/viewer.py
 
 [历史程序](legacy/README.md)保存字形分析、文献配准、校读与旧版字谱的生成过程。含私人校读底稿、受限影印件、整部第三方转录和释义的本地合订网页不随库发布。部分早期人工底表只有字段说明及指纹，完整复刻旧网页仍需自备。公开版字谱、论文和上述主分析不依赖这些底表。
 
-> 万彬，2026，《西夏文构形回推的证据与限度——以〈文海〉九十条拆字说解与四百零九个待考字为中心》，《西夏文造字谱》十一订稿，v1.11.0。
+> 万彬，2026，《西夏文构形回推的证据与限度——以〈文海〉九十条拆字说解与四百零九个待考字为中心》，《西夏文造字谱》十二订稿，v1.12.0。
 
 [引用元数据](CITATION.cff) · [代码 MIT](LICENSE) · [论文、原创图表及研究编排 CC BY 4.0，第三方材料另见说明](NOTICE.md)
 

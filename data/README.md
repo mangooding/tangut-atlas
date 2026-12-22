@@ -4,6 +4,80 @@
 
 所有 TSV 文件为 UTF-8，首行列名。西夏字为补充平面字符。按 Unicode 码点读，不可把 UTF-16 的代理项拆开。行数均不含表头。
 
+## 第十三轮
+
+[77 字合表](https://mangooding.github.io/tangut-atlas/tables.html#thirteenth) · [幸的对译](https://mangooding.github.io/tangut-atlas/tables.html#rare13_luck) · [按先见试排](https://mangooding.github.io/tangut-atlas/tables.html#gate13_order) · [全谱](https://mangooding.github.io/tangut-atlas/tables.html#gate13)
+
+少、难、余三组互不重叠，分别为 12、21、44 字。前两组共 33 个疑难字。77 字各有一条“核查”。18 项取法按形序连写供字，空格另起一式。四栏依次为李、龚、三宅、克氏。少证 12 字的试读不回填原拟音。用既有取法也可以拼字，举新案还须说明为什么取自这个字。留取 1、宽取 17 均属待验解释。
+
+### 两个版本和两种先后
+
+- bundle13、epoch13、permute13、witness13 的主试验固定用十一订稿。S 是该版例一，A 是能入至少一种最少解的字的并集。A 只供计算界限。替换后的形段各自只有一个来源身份，不能代为满足指名用字的条件。bundle13 的 12 行只改变三处选择。单换不足的证明见脚本中四次只添不撤的试验。
+- epoch13_reverse 以甲为所须经的字，乙在文献先见。“组”对接 epoch13_blocks 中“十六对”的组号。其下限只要逐对禁各自的甲便成立。求上限时要求全部乙先于全部甲。完整四组依次用瓜州两处、凉州碑录、拜寺沟木牌开工日、《掌中珠》词和左注。epoch13_blocks 的“截止阶段”从 1 起算，空“指定字”表示无条件的必取组。组有指定字时，禁去各后组，即使组外其余各字全给也不能起出组中第一字。互不相交的组数给出下限。所取字表逐阶段可推通全谱，给出相等上限。
+- “去左注”保留正文及俄影的夏词。“仅正文”只保留正文夏词。“撤珠”撤去全组。试读改变瓜州司名。预支只在相应字未开放时给形，开放时撤换为原字。permute13 每次重定跨组字的首见。碑、牌虽均可断代，取样量悬殊。
+- gate13 兼收新案。gate13 与 gate13_pairs 的首见沿用上述四组。“最少解”地位由不交组和相交组限制、180 个可行例交叉验证。“例一轮次”不限文献顺序。gate13_order 为另一个受先见限制的最小解。每行先给字，或从已给的两字分别取连续段，或用一项已有补案。阶段与阶段内轮次合在一起排序。四组未见者可以在任何阶段使用，不表示该字见于当期史料。gate13_all 中“其中待考”沿用 gate11 的 117 字历史样本，gate13 的“待考”是 77 字。gate13_joint 只重验原 60 项。
+- 三份《妙法莲华心经》属同一文本的不同抄本。witness13_at 只列本轮、逆见、原 53 字、十四组及专查字范围内的命中，字位从 1 起，只计入表字。天理本残缺不按俄本补齐。莫高窟另作图版试读。没有把抄件的出版年、入藏年或出土地当作写成年代。
+
+表名 | 行数 | 内容
+--- | ---: | ---
+[bundle13](bundle13.tsv) | 12 | 五十三字同撤时三处换取的全部组合
+[bundle13_joint](bundle13_joint.tsv) | 60 | 六十项合禁的两方最短片段
+[bundle13_roots](bundle13_roots.tsv) | 53 | 五十三个片段逐一抽去后的牵连
+[epoch13](epoch13.tsv) | 11 | 先见限制和预支片段的十一种条件
+[epoch13_blocks](epoch13_blocks.tsv) | 1,329 | 十六对及四组先见的下限证明
+[epoch13_order](epoch13_order.tsv) | 5,989 | 十一订稿依四组先见的逐字上限证明
+[epoch13_reverse](epoch13_reverse.tsv) | 16 | 逆见逐对与十四个必取组
+[gate13](gate13.tsv) | 5,989 | 十二订稿全部字的地位及三种起步
+[gate13_all](gate13_all.tsv) | 4,078 | 不限先见时例一的单禁与可免例
+[gate13_all_steps](gate13_all_steps.tsv) | 142 | 求全表须经关系的上下限
+[gate13_dated](gate13_dated.tsv) | 663 | 十二订稿依先见的六百六十三个必取组
+[gate13_joint](gate13_joint.tsv) | 60 | 原六十项在十二订稿下的去留
+[gate13_order](gate13_order.tsv) | 5,989 | 依四组先见可行的一份完整推演
+[gate13_pairs](gate13_pairs.tsv) | 1,776 | 十一、十二订稿须经关系的并集
+[gate13_proof](gate13_proof.tsv) | 180 | 一百八十个最小解相对旧例一的增删
+[hard13_cases](hard13_cases.tsv) | 7 | 疑难组七案
+[hard13_notes](hard13_notes.tsv) | 21 | 疑难组二十一字考按
+[hard13_pairs](hard13_pairs.tsv) | 133 | 同搭档取件命中项及本组全部例
+[lex13_cases](lex13_cases.tsv) | 7 | 余组七案
+[lex13_notes](lex13_notes.tsv) | 44 | 余组四十四字考按
+[lex13_parallel](lex13_parallel.tsv) | 4 | 依两上和乙下分取的四例
+[lex13_test](lex13_test.tsv) | 30 | 反切与同词取件比较
+[permute13](permute13.tsv) | 24 | 四组材料全部换序
+[rare13_cases](rare13_cases.tsv) | 4 | 少证四案
+[rare13_cross](rare13_cross.tsv) | 69 | 两路换件逐字隐藏本音的对照
+[rare13_luck](rare13_luck.tsv) | 15 | 幸的十个对照词和五句用例
+[rare13_notes](rare13_notes.tsv) | 12 | 幸字三件与声母分布
+[rare13_parts](rare13_parts.tsv) | 9 | 少证十二字考按
+[rare13_sources](rare13_sources.tsv) | 5 | 汉字音义及西夏字异形出处
+[sensitivity13](sensitivity13.tsv) | 10 | 尾、梁、幸等试案的收撤
+[thirteenth](thirteenth.tsv) | 77 | 七十七字试案与逐字复核
+[thirteenth_cycles](thirteenth_cycles.tsv) | 3 | 新旧案的循环和共有先后
+[thirteenth_keys](thirteenth_keys.tsv) | 48 | 三种条件各十六个起点组合
+[thirteenth_order](thirteenth_order.tsv) | 409 | 四百零九字逐案顺推轮次
+[witness13](witness13.tsv) | 4 | 四份写本转录出处及命中
+[witness13_at](witness13_at.tsv) | 21 | 写本所见选字的位置
+[witness13_dunhuang](witness13_dunhuang.tsv) | 2 | 第六十五窟图十的两种试读
+[witness13_omit](witness13_omit.tsv) | 15 | 预支十五形后每次撤回一种
+[witness13_roles](witness13_roles.tsv) | 14 | 十四组形音义与新谱地位
+
+### 复核本轮
+
+从仓库根目录运行。脚本默认与已发表的 TSV 逐项核对，另加 `--write` 才改写。沿用此前的输入目录和原表。四份新增转录按 [witness13](witness13.tsv) 的链接从指定提交取原始文本，以“本地文件”栏命名，置于输入目录。散列为 UTF-8 去 BOM、统一 LF、去首尾空白后的 SHA-256。只做全谱、时序或读表，可略过写本脚本。外部原始资料的授权及取得办法见 [NOTICE](../NOTICE.md) 与 [输入索引](../legacy/inputs.tsv)。
+
+```shell
+python scripts/rare13.py --inputs ../tangut-inputs
+python scripts/hard13.py --inputs ../tangut-inputs
+python scripts/lex13.py --inputs ../tangut-inputs
+python scripts/thirteenth.py
+python scripts/epoch13.py --inputs ../tangut-inputs
+python scripts/bundle13.py --inputs ../tangut-inputs
+python scripts/gate13.py --inputs ../tangut-inputs
+python scripts/permute13.py --inputs ../tangut-inputs
+python scripts/sensitivity13.py --inputs ../tangut-inputs
+python scripts/witness13.py --inputs ../tangut-inputs
+python scripts/viewer.py
+```
+
 ## 第十二轮
 
 [95 字逐字考按](https://mangooding.github.io/tangut-atlas/tables.html#twelfth) · [逆见十六对](https://mangooding.github.io/tangut-atlas/tables.html#contrary12) · [七十二字](https://mangooding.github.io/tangut-atlas/tables.html#twig12_roots) · [合禁](https://mangooding.github.io/tangut-atlas/tables.html#joint12) · [全表](https://mangooding.github.io/tangut-atlas/tables.html#gate12)

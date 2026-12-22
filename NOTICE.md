@@ -73,3 +73,9 @@
 - 依 Andrew West [Examples of Tangut Huaya](https://www.babelstone.co.uk/Tangut/Huaya.html) 整理位置。瓜州增取 [Academia Sinica 188119](https://www.babelstone.co.uk/Tangut/Huaya.html#Academia_Sinica_188119) 押上两字。所取为押上文字，不据花押拟字。另参 [英藏 Or.12380/2349](https://www.babelstone.co.uk/Tangut/Huaya.html#Or_12380_2349) 的印、写年款，[俄藏 5949-29](https://www.babelstone.co.uk/Tangut/Huaya.html#IOM_5949_29) 及 [4597](https://www.babelstone.co.uk/Tangut/Huaya.html#IOM_4597) 的契尾署名与署职，[武威 G31·003](https://www.babelstone.co.uk/Tangut/Huaya.html#G31_003) 契尾和[国图 B11·023](https://www.babelstone.co.uk/Tangut/Huaya.html#B11_023) 写经末行。均据网页所释，未据原件重新释草。按[国家图书馆所述序年](https://www.nlc.cn/pcab/zy/pxjz/20181120_173931.shtml)暂置《掌中珠》于 1190 年，不由序年断定每词初见。
 - 字形参 [West 异写表](https://www.babelstone.co.uk/Fonts/Tangut_Variants.html)。F05DB 所指为国图 B11·052《过去庄严劫千佛名经》57-46 的另一字，供省笔类比。F1537 据《夏汉字典》2008 年本第 1334 号。Or.12380/1843 (N)《杂字》12B4.03 与聂氏字形亦据该表定位。F 编号是该表私用编号。
 - [WG2 N4522](https://www.unicode.org/wg2/docs/n4522.pdf) 对照按拟编位置与李号分列，参第 28、56、252、379、402、423、533、612、685 页等。提案拟位和现码不得直接对接。公开表只列校核结果。词例、碑段、切语与拟音沿用前述各版数据。还形、合禁及对照试验均由本文另作。
+
+## 十二订稿补记
+
+- 刘永增，[《敦煌“西夏石窟”的年代问题》](https://www.dpm.org.cn/Uploads/File/2020/04/07/u5e8bf25fd6df0.pdf#page=10)，《故宫博物院院刊》2020 年第 3 期，第 13–14 页、图十。第 65 窟只取图十局部试读，以原文所述校年为假设。未收入图版。
+- 孙伯君，[《西夏文〈妙法莲华心经〉考释》](https://www.sinoss.net/uploadfile/2012/0620/20120620033238390.pdf)，俄藏 Инв. №4072、天理 26-16、英藏 No.3862。魏安，[Tangut Discoveries at the Shanzuigou Caves](https://www.babelstone.co.uk/Blog/2020/07/shanzuigou.html)，C.1，K2:197，《万病散》。检索文本据 [tinbreaker/tangut-text 固定版本](https://github.com/tinbreaker/tangut-text/tree/820fe592c8c0b1512867c70e5c84395a042667f3)，文件名和规范化散列见 [witness13](data/witness13.tsv)。只发布字位和比对统计，不附转录全文。
+- “幸”的对译、异形与汉字音义参 [rare13_sources](data/rare13_sources.tsv) 所列魏安索引及字形表、《御定音韵阐微》卷十、《释名》卷五、WG2 N5217R2。古今文字集成与历轮字、词、例证库沿用旧版。各资料的权利归原权利人，仓库的许可范围不因索引或引用而变更。
