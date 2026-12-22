@@ -12,13 +12,16 @@ T={t['字']:t for t in read('tenth') if not t['途径']}
 def chars(seq):
     return ''.join(sorted(seq))
 
-def masks(z,ops,initial,exclude):
+def masks(z,ops,initial,exclude,paired=False):
     """Bit i is the run in which exclude[i] never becomes available.
     Each piece needs a supplier, their union needs at least two.
     Include an undeleted reference run at bit len(exclude).
     """
     allbits=(1<<(len(exclude)+1))-1
-    banned={x:1<<i for i,x in enumerate(exclude)}
+    banned=defaultdict(int)
+    for i,key in enumerate(exclude):
+        for x in (key if paired else (key,)):
+            banned[x]|=1<<i
     keep={x:allbits^banned.get(x,0)for x in z}
     seen={x:keep[x] if x in initial else 0 for x in z}
     index=defaultdict(set)

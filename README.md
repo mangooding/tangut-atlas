@@ -10,6 +10,28 @@
 
 论文[《西夏文构形回推的证据与限度》](paper/tangut.pdf)以 90 条已有说解检验这一办法，另考察 409 个待考字。“浊”的解释已见龚煌城 1982 年论文第 174 页。值得追问的还有一个相反的例子，程序给“蜂”找到了另一个同样可以译成“虫”的字，字形和汉译都合，却引错了字。
 
+## 十一订稿 v1.11.0
+
+[95 字逐条考按](https://mangooding.github.io/tangut-atlas/tables.html#twelfth) · [16 对逆见](https://mangooding.github.io/tangut-atlas/tables.html#contrary12) · [七十二字还形](https://mangooding.github.io/tangut-atlas/tables.html#twig12_roots) · [两字合禁](https://mangooding.github.io/tangut-atlas/tables.html#joint12) · [表意、表音与共件](https://mangooding.github.io/tangut-atlas/tables.html#roots12) · [复算说明](data/README.md#第十二轮)
+
+凉州碑第 65 段的 <img src="assets/type/18666.png" width="29" height="28" align="absmiddle" alt="U+18666">，禁去任何一个别字，都有办法绕过去。若同时禁去 <img src="assets/type/17160.png" width="29" height="28" align="absmiddle" alt="U+17160">“牛”和 <img src="assets/type/18582.png" width="29" height="28" align="absmiddle" alt="U+18582">“獐”，这个字却推不出来。<img src="assets/type/17AD5.png" width="29" height="28" align="absmiddle" alt="U+17AD5">、<img src="assets/type/1839C.png" width="29" height="28" align="absmiddle" alt="U+1839C"> 也同受影响。三字共用的末两件还见于十个字，不能一概按兽名解释。逐一查验《掌中珠》的位置，“獐”仅见于俄影补收的一处。去掉这处，用文献分组所作的推断便会改变。[论文第 132、133 页](paper/tangut.pdf#page=132)专论此例。
+
+| 第十二轮 | 复核 | 留取 | 宽取 | 待证 |
+| --- | ---: | ---: | ---: | ---: |
+| 可按两段拼合 | 77 | 1 | 13 | 63 |
+| 另查笔形和分件 | 18 | 1 | 3 | 14 |
+| 合计 | 95 | 2 | 16 | 77 |
+| 其中疑难 | 41 | 0 | 8 | 33 |
+| 疑难中少证 | 15 | 0 | 3 | 12 |
+
+**“幸”字仍待证。** <img src="assets/type/184E7.png" width="29" height="28" align="absmiddle" alt="U+184E7"> 可试由 <img src="assets/type/184E6.png" width="29" height="28" align="absmiddle" alt="U+184E6">“悟”末件省一笔，再从 <img src="assets/type/17D1B.png" width="29" height="28" align="absmiddle" alt="U+17D1B"> 或 <img src="assets/type/181F4.png" width="29" height="28" align="absmiddle" alt="U+181F4"> 内取六码。笔码可合，所查词例、文段和拟音仍不足以说明为何这样取。见[拟位复核](https://mangooding.github.io/tangut-atlas/tables.html#spot12_pdfcuts)与[音义对照](https://mangooding.github.io/tangut-atlas/tables.html#spot12_meet)。原 409 字中，累计 332 字有试案。先给组外字，依逐案取法可推出 318 字。
+
+**哪些字必须先有。** 兼收十八案后，5,989 字至少先给 650 字。372 字须在每个最小解里，其中 335 字按现法无式。无式而牵连别字的 72 字名单未变。若允许用一段无名的字形代供，原 72 字中有 53 字只须给一个短于全形的片段，便足以恢复所牵连的全部字。只从依赖关系还推不出这些整字最早造。
+
+十订稿的 1,687 对须经关系，去 9 对、增 13 对，今有 [1,691 对](https://mangooding.github.io/tangut-atlas/tables.html#gate12_pairs)。37 对顺见，16 对逆见。逆见中有 6 对四栏拟音相同。另查瓜州押上文字、英俄所藏契据、国图写经题名及武威契尾，未据此改判逆序。专从 112 个目标字回查，得到 60 项须同时禁用两个字才显出的限制。取件次序以所列规则为前提，文献只能证明当时已见。
+
+查字谱新增“十二考”“逆见”“合禁”“新谱”。[论文](paper/tangut.pdf)共 142 页，本次新增第 123 至 134 页。以下保留各次发表时的统计口径。
+
 ## 十订稿 v1.10.0
 
 [117 字逐字考按](https://mangooding.github.io/tangut-atlas/tables.html#eleventh) · [笔形校记](https://mangooding.github.io/tangut-atlas/tables.html#gap11_scan) · [瓜州司名](https://mangooding.github.io/tangut-atlas/tables.html#gua11_sound) · [写本行位](https://mangooding.github.io/tangut-atlas/tables.html#ms11) · [初文十一组](https://mangooding.github.io/tangut-atlas/tables.html#origins11) · [全表必经关系](https://mangooding.github.io/tangut-atlas/tables.html#gate11) · [复算方法](data/README.md#第十一轮)
@@ -335,7 +357,7 @@ python scripts/viewer.py
 
 [历史程序](legacy/README.md)保存字形分析、文献配准、校读与旧版字谱的生成过程。含私人校读底稿、受限影印件、整部第三方转录和释义的本地合订网页不随库发布。部分早期人工底表只有字段说明及指纹，完整复刻旧网页仍需自备。公开版字谱、论文和上述主分析不依赖这些底表。
 
-> 万彬，2026，《西夏文构形回推的证据与限度——以〈文海〉九十条拆字说解与四百零九个待考字为中心》，《西夏文造字谱》十订稿，v1.10.0。
+> 万彬，2026，《西夏文构形回推的证据与限度——以〈文海〉九十条拆字说解与四百零九个待考字为中心》，《西夏文造字谱》十一订稿，v1.11.0。
 
 [引用元数据](CITATION.cff) · [代码 MIT](LICENSE) · [论文、原创图表及研究编排 CC BY 4.0，第三方材料另见说明](NOTICE.md)
 

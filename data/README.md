@@ -4,6 +4,89 @@
 
 所有 TSV 文件为 UTF-8，首行列名。西夏字为补充平面字符。按 Unicode 码点读，不可把 UTF-16 的代理项拆开。行数均不含表头。
 
+## 第十二轮
+
+[95 字逐字考按](https://mangooding.github.io/tangut-atlas/tables.html#twelfth) · [逆见十六对](https://mangooding.github.io/tangut-atlas/tables.html#contrary12) · [七十二字](https://mangooding.github.io/tangut-atlas/tables.html#twig12_roots) · [合禁](https://mangooding.github.io/tangut-atlas/tables.html#joint12) · [全表](https://mangooding.github.io/tangut-atlas/tables.html#gate12)
+
+第十二轮以十订稿的 95 字为固定样本。twelfth 的少、难、余各 15、26、54 字。疑难组为前两类合计 41 字。先查“核查”及“限制”，按“依表”回到各案。十八个试案分留取 2、宽取 16，未列为定论。幸字 U+184E7 只记省笔后可拼形，仍保留“待证”。四栏次序为李、龚、三宅、克氏。词序、碑段、字位沿用前版编号。
+
+### 如何复查先后
+
+- contrary12 按甲在推导中为乙所须、乙在四组中却早见列出各对。四组第一见指所取范围内的最先一组。“失段异形”只列该形不含所试字串的情形。去传递删去可以经另一字说明的关系。
+- twig12 以十订稿 654 字为最小起点。禁用甲，另准许一段甲的形体像一个无名供字那样使用。连续取件时可取该段内部，取两段仍须两个来源。点名取甲的补案不能代用。“全形”含甲本来只有一件者。“字名”表示给出整形仍不能恢复。每条最短段在全部可能起字并集上检验下限，同时附实际可行的证例号。后者按 gate11_proof 编号。
+- gate12 及 joint12 兼收新案，最少给 650 字。gate12_proof 中“另删”按第十轮调整后的起字基准累计列九字，较上一版新删四字。第 1 例及换取规则见 gate12_change，旧例的来源可查 gate11.py 与 seed_blocks。gate12_all 中的“其中待考”沿用 117 字历史分组。
+- joint12 的每一组是两个各自可免、同时禁用却再也不能得到目标的字。例一所经含间接供字。先从一条来路选一字，再从避开它的一条来路选另一字，逐一检验所有可能组合。证明所需的 988 项按“禁两字、目标”去重。不能绕过的 60 项在所有容许起点的并集上仍失，其余均附可绕过的例号。“尚未定”列本轮全空。空白不表示没有三字以上的限制。
+- lock12 将首见于后组的字全禁，四组均未见的字仍可用。“仅正文”特指不取左注也不补俄影夏词。lock12_six 中“直接给”容许额外起字，“仅解禁”仍须按原法推得或本来能作起字。ink12 的序号循魏安列举次序，“名”“职”分别在署名及其职称内计位，括补与疑字不入统计。四契暂排于珠序年之前或之后，国图经尾不参加年代比较。
+
+表名 | 行数 | 内容
+--- | ---: | ---
+[contrary12](contrary12.tsv) | 16 | 逆见十六对的字位、四栏、切语与异形
+[contrary12_count](contrary12_count.tsv) | 10 | 顺逆两组各栏可比数与同音数
+[contrary12_groups](contrary12_groups.tsv) | 14 | 逆见按共字合并为十四组
+[gate12](gate12.tsv) | 5,989 | 十一订全表地位、依赖和三种起步的轮次
+[gate12_all](gate12_all.tsv) | 4,049 | 例一单禁所得各对及首个可免例
+[gate12_all_steps](gate12_all_steps.tsv) | 141 | 上下限逐次合拢
+[gate12_change](gate12_change.tsv) | 21 | 两相交组的二十一种换位
+[gate12_pairs](gate12_pairs.tsv) | 1,700 | 两版须经关系的并集与先见
+[gate12_proof](gate12_proof.tsv) | 179 | 一百七十九例推导计数
+[hard12_cases](hard12_cases.tsv) | 5 | 疑难非少证五案
+[hard12_control](hard12_control.tsv) | 4 | 夜晚、洗涤的反向对照
+[hard12_cut](hard12_cut.tsv) | 99 | 同译换词与另一首字切字取形
+[hard12_field](hard12_field.tsv) | 10 | 同位增笔及竞争例
+[hard12_notes](hard12_notes.tsv) | 26 | 疑难非少证二十六字
+[hard12_twins](hard12_twins.tsv) | 57 | 前后均能换位的五十七对
+[ink12](ink12.tsv) | 56 | 花押上字、契尾、年款与写经题名定位
+[ink12_count](ink12_count.tsv) | 6 | 按藏号分计字次及字种
+[ink12_test](ink12_test.tsv) | 8 | 纳入署文与四契后的先见变化
+[joint12](joint12.tsv) | 112 | 一百一十二字的单禁与合禁
+[joint12_proof](joint12_proof.tsv) | 273 | 例一来路与避开一字后的另一来路
+[joint12_test](joint12_test.tsv) | 988 | 合禁九百八十八项与反例号
+[lex12_cases](lex12_cases.tsv) | 10 | 余组十案的取法与限制
+[lex12_codes](lex12_codes.tsv) | 2 | 拟位、今码错位复核
+[lex12_notes](lex12_notes.tsv) | 54 | 余组五十四字逐项考按
+[lex12_test](lex12_test.tsv) | 21 | 各条筛选条件的全表检验
+[lock12](lock12.tsv) | 24 | 两版迟见字合禁与四种取样
+[lock12_family](lock12_family.tsv) | 13 | 共同末两件的十三个字
+[lock12_six](lock12_six.tsv) | 12 | 逐一解除禁令与直接补字的差异
+[roots12](roots12.tsv) | 14 | 表意、表音与共件十四例
+[roots12_order](roots12_order.tsv) | 30 | 逐案不变的先后对照全表
+[spot12_cases](spot12_cases.tsv) | 3 | 少证组三案
+[spot12_cross](spot12_cross.tsv) | 5 | 隔件另成全字的五个字
+[spot12_cuts](spot12_cuts.tsv) | 11 | 幸字依笔码逐处试分
+[spot12_drop](spot12_drop.tsv) | 6 | 末缩一笔后接六码的全表对照
+[spot12_meet](spot12_meet.tsv) | 14 | 悟及供末字的同词与共现
+[spot12_notes](spot12_notes.tsv) | 15 | 少证组十五字的笔形和证据缺口
+[spot12_pdf](spot12_pdf.tsv) | 7 | N4522 另按拟位重算省笔
+[spot12_pdfcuts](spot12_pdfcuts.tsv) | 11 | N4522 幸字前后可供字数
+[spot12_swap](spot12_swap.tsv) | 4 | 外件保留、内件更换的对照
+[twelfth](twelfth.tsv) | 95 | 第十二轮九十五字逐条考按
+[twelfth_cycles](twelfth_cycles.tsv) | 3 | 三组逐案推导与循环
+[twelfth_keys](twelfth_keys.tsv) | 48 | 各组起点组合和轮次
+[twelfth_order](twelfth_order.tsv) | 409 | 四百零九字的逐案次序
+[twig12](twig12.tsv) | 1,687 | 十订各对可恢复的最短段
+[twig12_count](twig12_count.tsv) | 5 | 分范围计恢复局部与全形的对数
+[twig12_proof](twig12_proof.tsv) | 1,656 | 各最短段能恢复的实际起字例号
+[twig12_roots](twig12_roots.tsv) | 72 | 七十二字各自恢复所牵连全组的条件
+
+### 第十二轮复算
+
+在[第十一轮](#第十一轮)输入之外，另存 [West 花押例录](https://www.babelstone.co.uk/Tangut/Huaya.html)原始网页为 `ink12.html`。提案对照另需 [N4522](https://www.unicode.org/wg2/docs/n4522.pdf) 存为 `n4522.pdf` 和 pypdf。下列程序默认重算后逐行核对，加 `--write` 才写入。可先不加 `--proposal` 跳过 spot12_pdf 和 spot12_pdfcuts 两张另校表。形段核对与用例定位不能代替人工校勘。
+
+```sh
+python scripts/spot12.py --inputs ../tangut-inputs --proposal
+python scripts/hard12.py --inputs ../tangut-inputs
+python scripts/lex12.py --inputs ../tangut-inputs
+python scripts/twelfth.py
+python scripts/gate12.py --inputs ../tangut-inputs
+python scripts/twig12.py --inputs ../tangut-inputs
+python scripts/contrary12.py --inputs ../tangut-inputs
+python scripts/ink12.py --inputs ../tangut-inputs
+python scripts/lock12.py --inputs ../tangut-inputs
+python scripts/joint12.py --inputs ../tangut-inputs
+python scripts/roots12.py
+python scripts/viewer.py
+```
+
 ## 第十一轮
 
 [查 117 字](https://mangooding.github.io/tangut-atlas/tables.html#eleventh) · [四处缺口所在的笔形表](https://mangooding.github.io/tangut-atlas/tables.html#gap11_scan) · [初文举例](https://mangooding.github.io/tangut-atlas/tables.html#origins11) · [禁字结果](https://mangooding.github.io/tangut-atlas/tables.html#gate11) · [瓜州两读](https://mangooding.github.io/tangut-atlas/tables.html#gua11_sound)

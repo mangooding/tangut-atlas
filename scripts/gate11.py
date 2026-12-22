@@ -9,7 +9,7 @@ def rules():
     from eleventh import fresh
     return ALL|fresh('全')
 
-def bounds(z,ops,write):
+def bounds(z,ops,write,prefix='gate11'):
     ix=defaultdict(set)
     parts={x:segments(s) for x,s in z.items()}
     for x,ss in parts.items():
@@ -49,12 +49,12 @@ def bounds(z,ops,write):
         counts,_=expand(w,z,parts,ops)
         assert sum(counts)+len(w)==len(U)
         run.append([i,len(w),chars(new),' '.join(map(str,counts))])
-    check('gate11_proof','例号 最少 另删 逐轮',run,write)
-    check('gate11_change','甲 乙 命中交组 例号 逐轮',[[x,y,chars(crossing&{x,y}),i+1,run[i][3]]for x,y in pairs for i in [starts.index(fixed|{x,y})]],write)
+    check(prefix+'_proof','例号 最少 另删 逐轮',run,write)
+    check(prefix+'_change','甲 乙 命中交组 例号 逐轮',[[x,y,chars(crossing&{x,y}),i+1,run[i][3]]for x,y in pairs for i in [starts.index(fixed|{x,y})]],write)
     print('new roots',chars(new),len(starts[0]),Counter(t[0]for t in state.values()),flush=True)
     return starts,state
 
-def bracket(z,ops,starts,edition,save):
+def bracket(z,ops,starts,edition,save,prefix='gate11'):
     def lost(start,X):
         b,d=masks(z,ops,start,sorted(X))
         assert b==U
@@ -78,8 +78,8 @@ def bracket(z,ops,starts,edition,save):
     print(edition,'sets checked',len(census),'bounds',len(lowerbound),len(first),len(upper),'focus',sum(y in T for x,y in lowerbound),flush=True)
     assert not upper-lowerbound,sorted(upper-lowerbound)[:10]
     rows=[[x,y,ruled.get((x,y),''),'所需' if (x,y)in lowerbound else '可免',T.get(y,{}).get('分组','')] for x,y in sorted(first)]
-    check('gate11_'+edition,'禁字 所考字 首次可免例 判别 其中待考',rows,save)
-    check('gate11_'+edition+'_steps','取案 例号 下限 上限 本例排除 余差',census,save)
+    check(prefix+'_'+edition,'禁字 所考字 首次可免例 判别 其中待考',rows,save)
+    check(prefix+'_'+edition+'_steps','取案 例号 下限 上限 本例排除 余差',census,save)
     return lowerbound
 
 def reduce_edges(pairs):
