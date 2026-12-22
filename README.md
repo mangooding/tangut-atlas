@@ -10,6 +10,21 @@
 
 论文[《西夏文构形回推的证据与限度》](paper/tangut.pdf)以 90 条已有说解检验这一办法，另考察 409 个待考字。“浊”的解释已见龚煌城 1982 年论文第 174 页。值得追问的还有一个相反的例子，程序给“蜂”找到了另一个同样可以译成“虫”的字，字形和汉译都合，却引错了字。
 
+## 十四订稿 v1.14.0
+
+[46 字逐案](https://mangooding.github.io/tangut-atlas/tables.html#fifteenth) · [幸的读音](https://mangooding.github.io/tangut-atlas/tables.html#rare15_luck) · [《碎金》残页](https://mangooding.github.io/tangut-atlas/tables.html#hand15_pieces) · [整字与形段](https://mangooding.github.io/tangut-atlas/tables.html#reduce15_seed) · [逐字取件](https://mangooding.github.io/tangut-atlas/tables.html#reduce15_order) · [四组先见](https://mangooding.github.io/tangut-atlas/tables.html#gate15_order)
+
+“猿” <img src="assets/type/17CBE.png" width="29" height="28" align="absmiddle" alt="U+17CBE"> 和“孙” <img src="assets/type/1743E.png" width="29" height="28" align="absmiddle" alt="U+1743E"> 四栏同音，又同切 <img src="assets/type/17E12-18139.png" width="55" height="28" align="absmiddle" alt="U+17E12 U+18139">。在“猿”左边添 <img src="assets/type/1884A.png" width="29" height="28" align="absmiddle" alt="U+1884A"> 便是“孙”。可是在所取的四组书证里，凉州碑先有“孙”，到《掌中珠》组才见“猿”。能否在“猿”还没有写出来时，先把“孙”写出来？
+
+试从 <img src="assets/type/1742F.png" width="29" height="28" align="absmiddle" alt="U+1742F">、<img src="assets/type/173F3.png" width="29" height="28" align="absmiddle" alt="U+173F3">、<img src="assets/type/17256.png" width="29" height="28" align="absmiddle" alt="U+17256"> 三个已成字各取一段，合成 <img src="assets/type/1743E.png" width="29" height="28" align="absmiddle" alt="U+1743E">，再省掉首件，就可以倒过来写。这种试验也能用于另两组同音字。上一版所余六对逆见，四对同音，其中两对共用一个短形，只能计作三次独立的省写。另两对音有别，不能一律解释为同音加件。[增换同一件的 382 对](https://mangooding.github.io/tangut-atlas/tables.html#three15_peers) · [三字分供](https://mangooding.github.io/tangut-atlas/tables.html#three15_parts) · [先长后省](https://mangooding.github.io/tangut-atlas/tables.html#three15_reverse)
+
+- **46 字新得 13 个宽取案，33 字仍待证。** 16 个疑难字中试取 6 字。旁证最少的 7 字中，只有 <img src="assets/type/17AD8.png" width="29" height="28" align="absmiddle" alt="U+17AD8"> 可试从“天窗”的两种写法取笔。累计 409 字有 376 案。按《文海》核对七处反切，下字皆是“悟” <img src="assets/type/184E6.png" width="29" height="28" align="absmiddle" alt="U+184E6">。“幸” <img src="assets/type/184E7.png" width="29" height="28" align="absmiddle" alt="U+184E7"> 暂无确读。[两种天窗](https://mangooding.github.io/tangut-atlas/tables.html#rare15_window) · [七条反切](https://mangooding.github.io/tangut-atlas/tables.html#rare15_lower)
+- **给 68 个整字、575 个形段，十一轮可写出全部 5,989 字。** 沿上版 595 整字和 49 段的出处逐字试换，再纳入新案，固定这份 643 字名单，每字最多留一段。575 段中有 355 段仅在原字中见。若撤去幸的旧案，把幸改给整字，69 整字和 574 段也能写全。此试验衡量拆到哪一步还原得了原字，不能据以认定最早只造了 68 字。[撤案检验](https://mangooding.github.io/tangut-atlas/tables.html#reduce15)
+- **一件在字末和不在字末，表音情况不同。** <img src="assets/type/189EB.png" width="29" height="28" align="absmiddle" alt="U+189EB"> 在字首或字中所见七字同音同切，两个用在末尾的字却各有读音。<img src="assets/type/18AE8.png" width="29" height="28" align="absmiddle" alt="U+18AE8"> 见于砍、削、刻一组的三个字，可作表意候选。[件位与反切](https://mangooding.github.io/tangut-atlas/tables.html#role15_at)
+- **书证能约束先后，仍留下多种排法。** 只给整字时，自由推演最少 643 字，依四组先见最少 658 字。预用十段后为 648 字，准许三组同音字各三取一次，减到 645 字。其余两组也准三取，才回到 643 字。各步假设和下限分别列出。[六种条件](https://mangooding.github.io/tangut-atlas/tables.html#date15)
+
+万彬《西夏文构形回推的证据与限度》共 180 页，新增[第 161 至 172 页](https://mangooding.github.io/tangut-atlas/paper/tangut.pdf#page=161)。查字谱新增“十五考”“起件”“今谱”。[第十五轮 54 张新表和复算办法](data/README.md#第十五轮)。以下历次记录沿用各版口径。
+
 ## 十三订稿 v1.13.0
 
 [59 字逐案](https://mangooding.github.io/tangut-atlas/tables.html#fourteenth) · [悟与幸](https://mangooding.github.io/tangut-atlas/tables.html#twins14) · [回造 53 字](https://mangooding.github.io/tangut-atlas/tables.html#return14) · [逆见 14 组](https://mangooding.github.io/tangut-atlas/tables.html#prior14_groups) · [按文献先见逐字推演](https://mangooding.github.io/tangut-atlas/tables.html#gate14_order)
@@ -390,7 +405,7 @@ python scripts/viewer.py
 
 [历史程序](legacy/README.md)保存字形分析、文献配准、校读与旧版字谱的生成过程。含私人校读底稿、受限影印件、整部第三方转录和释义的本地合订网页不随库发布。部分早期人工底表只有字段说明及指纹，完整复刻旧网页仍需自备。公开版字谱、论文和上述主分析不依赖这些底表。
 
-> 万彬，2026，《西夏文构形回推的证据与限度——以〈文海〉九十条拆字说解与四百零九个待考字为中心》，《西夏文造字谱》十三订稿，v1.13.0。
+> 万彬，2026，《西夏文构形回推的证据与限度——以〈文海〉九十条拆字说解与四百零九个待考字为中心》，《西夏文造字谱》十四订稿，v1.14.0。
 
 [引用元数据](CITATION.cff) · [代码 MIT](LICENSE) · [论文、原创图表及研究编排 CC BY 4.0，第三方材料另见说明](NOTICE.md)
 

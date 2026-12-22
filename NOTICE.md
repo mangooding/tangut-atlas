@@ -86,3 +86,10 @@
 - 魏安编俄藏佛典目录提纲，[1963 年本](https://www.babelstone.co.uk/Tangut/1963_Catalog.html#No_315) 与 [1999 年本](https://www.babelstone.co.uk/Tangut/1999_Catalog.html#Tang_315)。原始 HTML 分别存作 `IOM14old.html`、`IOM14.html`，两份原始数据的 SHA-256 见 [catalog14.py](scripts/catalog14.py)。只按带写本标记的目录题名定位，不以书目题名代替写本原叶。
 - V. Zaytsev、A. West，[Preliminary study of a manuscript fragment in an unidentified script from the Western Xia Shānzuǐgōu site，第 347 页注 7](https://www.babelstone.co.uk/Publications/Sofronov_2024_Zaytsev_West.pdf#page=6)，参 [Unicode L2/25-143 第 10 页](https://www.unicode.org/L2/L2025/25143-tangut-glyph-changes.pdf#page=10)。俄藏《同义》甲本 Tang. 24/1，旧号 2539，第 32B4 行，取题记纪年十三字。Andrew West，[Grains of Gold](https://babelstone.co.uk/Blog/2015/05/grains-of-gold.html)，取俄藏《碎金》741 号抄者署名五字。上述比对据已刊录文，未重刊影本。
 - 字书、词例、四家拟音、古今文字集成、异体、笔序与《掌中珠》均沿用前版。新增的取件假说、声韵分组与次序试验由本文负责。未附第三方原始字库或目录全文。
+
+## 十四订稿补记
+
+- 按 [Unicode WG2 N4522](https://www.unicode.org/wg2/docs/n4522.pdf) 核天窗两写及相关字的笔序，详 [rare15_window](data/rare15_window.tsv)、[lex15_codes](data/lex15_codes.tsv)。提案拟位只用于查页，现行码位依字头取。对照时沿用前版古今文字集成、异体记录、词表、反切、四栏拟音与《掌中珠》校表。
+- 韩小忙《西夏文词典》世俗文献部分第八卷（2021），第 1 页，[文字预览](https://dokumen.pub/8-l-5467251.html)，检索 L.1334。预览混栏。按引文在《文海》的位置核对反切，未据识别结果转录西夏字或校定原版字句。汉文句位和限制见 [rare15_luck](data/rare15_luck.tsv)。
+- Andrew West，[Golden Guide](https://www.babelstone.co.uk/Tangut/Golden-Guide.html)、[Grains of Gold](https://babelstone.co.uk/Blog/2015/05/grains-of-gold.html)、[2019 年所录印背](https://www.babelstone.co.uk/Twitter/Archive_2019.html#Status_1173234756781318144)，依次存作 gold15.html、hand15.html、seal15.html。第三项只用年款入纪年试验。元德二年一印原释疑伪，未用。
+- [tinbreaker/tangut-text 固定版本](https://github.com/tinbreaker/tangut-text/tree/820fe592c8c0b1512867c70e5c84395a042667f3)《新集碎金置掌文》《佛为海龙王说法印经》两份录文，依次取原始文本为 ms15_1.txt、ms15_2.txt。参 [Andrew West 经文目录与录文](https://www.babelstone.co.uk/Tangut/DragonKing.html)。整理本重复收录同一材料不增加独立见证。所用文本及网页散列列在 [hand15_sources](data/hand15_sources.tsv)，按 UTF-8 去开头 BOM，换行统一为 LF，去首尾空白，取 SHA-256。网页如经更新，须对照所用版本。仓库不附第三方全文。

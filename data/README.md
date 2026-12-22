@@ -4,6 +4,96 @@
 
 所有 TSV 文件为 UTF-8，首行列名。西夏字为补充平面字符。按 Unicode 码点读，不可把 UTF-16 的代理项拆开。行数均不含表头。
 
+## 第十五轮
+
+[46 字逐案](https://mangooding.github.io/tangut-atlas/tables.html#fifteenth) · [起字下限](https://mangooding.github.io/tangut-atlas/tables.html#gate15) · [试换形段](https://mangooding.github.io/tangut-atlas/tables.html#reduce15) · [三取再省](https://mangooding.github.io/tangut-atlas/tables.html#three15_reverse) · [六种条件](https://mangooding.github.io/tangut-atlas/tables.html#date15)
+
+从 fourteenth 中取出所有待证字。“少”7 字和“难”9 字合为疑难 16 字，“余”30 字。依次宽取 1、5、7 字。反切、词伴和笔码允许提出候选，不能据合形一项认定当初确实从该字取笔。四栏次序为李、龚、三宅、克氏。供字按取用次序连写，空格隔开不同方案。取舍见“限制”和“核查”。fifteenth_order 的空值须结合无案与循环互待两种情况读。
+
+### 三种先后分别查哪一张表
+
+1. **一般取件条件**。gate15_pairs 收两订稿并集，限“十四订”为 1 才是本版 1,783 对。再限“去传递”为 1，余 1,362 对。先见顺、逆只计两端有书证且分处异组的字。gate15_order 为依四组先见所作的一解。首见留空表示四组未见，仍可先用。起字地位指符合条件的最少解，轮次只属于某一解。
+2. **长短两形能否倒排**。three15 系列沿十三订谱固定原例，十段先用，每组指定一个长形，容许三个已经写出的不同整字分供。两份逐字表皆先写长形，前表另拼短形，后表改换首组中两长形的先后，并从长形直接省出三个短形。对照 reduce15_order 中先短后长的次序时，须同时改变起点和规则。date15 按十四订谱另验下限，不能将试加的三取当作原谱常规。
+3. **给定局部能否写回出处**。nucleus15 固定前稿 644 个出处。reduce15 去掉雨露一字，固定 643 个出处。每个出处保留整字或至多一个非空、非整形的连续段。列“保留原段”“改一段”空白即给整字。“段段”“字段”等分别标明两端在使用时的身份。段的出处字只是标签，未生成前不能以它充作整字。两个给法都写回全部出处。68 是换一段后这份固定名单的整字下限，所选 575 段互不相同，其中 355 段仅在本字中见。撤案表固定其余输入，所缺不代表重新择取后的最少数。
+
+《碎金》按去序、题、款后的正文计第 1 至 1,000 位。残片原标和实录对齐分列，同一底本的不同转录不重复计年。印背只取乾祐六年年款。未将无确年习字纸纳入纪年排序。
+
+表 | 行数 | 内容
+---|---:|---
+[fifteenth](fifteenth.tsv) | 46 | 四十六字的供字、反切、词例与取舍。
+[fifteenth_order](fifteenth_order.tsv) | 409 | 四百零九字各案的写出轮次。
+[fifteenth_cycles](fifteenth_cycles.tsv) | 3 | 遮去本轮试案后的互待环。
+[fifteenth_keys](fifteenth_keys.tsv) | 48 | 每种口径下的全部最小起步组合。
+[rare15_notes](rare15_notes.tsv) | 7 | 旁证最少七字逐字考按。
+[rare15_cases](rare15_cases.tsv) | 1 | 由天窗两写拼接的一案。
+[rare15_test](rare15_test.tsv) | 14 | 同一上字同一汉译下的分供试验。
+[rare15_hits](rare15_hits.tsv) | 7 | 两端合形的字对和切位。
+[rare15_three](rare15_three.tsv) | 6 | 三个下字所成的有序字对。
+[rare15_window](rare15_window.tsv) | 8 | 提案笔序、索引与合编对校。
+[rare15_lower](rare15_lower.tsv) | 7 | 悟作反切下字的七处。
+[rare15_luck](rare15_luck.tsv) | 6 | 幸的音证归栏与三处汉文定位。
+[hard15_notes](hard15_notes.tsv) | 9 | 其余九个疑难字的词序与笔码。
+[hard15_cases](hard15_cases.tsv) | 5 | 九字中五项宽取。
+[hard15_controls](hard15_controls.tsv) | 45 | 省形和换件的同类例及词序。
+[hard15_sound](hard15_sound.tsv) | 36 | 疑难字按笔码分界取声、韵调。
+[lex15_notes](lex15_notes.tsv) | 30 | 余三十字的异写、反切及未取理由。
+[lex15_codes](lex15_codes.tsv) | 7 | 七字补查第二十一笔。
+[lex15_cases](lex15_cases.tsv) | 7 | 余三十字中的七项宽取。
+[lex15_matches](lex15_matches.tsv) | 8 | 取自词伴和切字的各段。
+[lex15_test](lex15_test.tsv) | 3 | 嵌入、省腹和词首接反切的全表对照。
+[hand15](hand15.tsv) | 24 | 四份录文和二十个残片号面。
+[hand15_at](hand15_at.tsv) | 43 | 目标字在录文中的行次和字次。
+[hand15_diff](hand15_diff.tsv) | 22 | 碎金两录正文相异的二十二个位置。
+[hand15_pieces](hand15_pieces.tsv) | 20 | 英藏残片所标范围与逐字对齐的位置。
+[hand15_seal](hand15_seal.tsv) | 13 | 印背年款、姓名与疑伪例。
+[hand15_sources](hand15_sources.tsv) | 5 | 五项输入的文件名、散列和出处。
+[three15](three15.tsv) | 5 | 十三订谱限定三取和反向省写的试验。
+[three15_parts](three15_parts.tsv) | 18 | 六个长形各段的可用出处和实例。
+[three15_order](three15_order.tsv) | 5,989 | 十三订谱先写长形，短形另拼。
+[three15_reverse](three15_reverse.tsv) | 5,989 | 十三订谱换一路先写长形，再直省三字。
+[three15_peers](three15_peers.tsv) | 382 | 按同处增换同一件检出的全表字对。
+[three15_count](three15_count.tsv) | 6 | 六种增换的同音同切比例。
+[nucleus15](nucleus15.tsv) | 10 | 十三订起点逐级改作形段。
+[nucleus15_seed](nucleus15_seed.tsv) | 644 | 固定六百四十四个出处的给法。
+[nucleus15_test](nucleus15_test.tsv) | 3,719 | 逐出处撤整试段，记录能否写回。
+[nucleus15_bound](nucleus15_bound.tsv) | 69 | 更换起字后仍不能全改局部的组。
+[nucleus15_order](nucleus15_order.tsv) | 5,989 | 十三订谱七十整字与五百七十四段的推导。
+[gate15](gate15.tsv) | 5,989 | 十四订谱逐字起点、牵连与直接依赖。
+[gate15_proof](gate15_proof.tsv) | 191 | 自由起步的最小解实例与逐轮计数。
+[gate15_all](gate15_all.tsv) | 4,136 | 逐项核查各最小解可免的关系。
+[gate15_all_steps](gate15_all_steps.tsv) | 187 | 排除可免关系的各步。
+[gate15_pairs](gate15_pairs.tsv) | 1,814 | 两订谱依赖关系的并集与先见顺逆。
+[gate15_joint](gate15_joint.tsv) | 60 | 对前版六十项合禁重作检验。
+[gate15_dated](gate15_dated.tsv) | 658 | 四组先见下的下限与取字。
+[gate15_order](gate15_order.tsv) | 5,989 | 十四订谱按四组先见逐字推导。
+[reduce15](reduce15.tsv) | 20 | 两处共缺、改段及撤案检验。
+[reduce15_seed](reduce15_seed.tsv) | 643 | 固定六百四十三个出处的两种给法。
+[reduce15_order](reduce15_order.tsv) | 5,989 | 六十八整字和五百七十五段的逐轮取法。
+[reduce15_pairs](reduce15_pairs.tsv) | 553 | 所给段在他字中的音义联系。
+[role15](role15.tsv) | 2,061 | 六百八十七件的分位统计。
+[role15_at](role15_at.tsv) | 29 | 重点构件各字的反切、拟音与词号。
+[date15](date15.tsv) | 6 | 四组、增纪年、预给十段和三取的下限。
+[date15_proof](date15_proof.tsv) | 3,895 | 六种条件下的互不相交字组与取字。
+
+### 复算第十五轮
+
+沿用前版输入目录。新增五个文件及对应版本见 [来源说明](../NOTICE.md#十四订稿补记) 和 [散列表](hand15_sources.tsv)。从仓库根目录依次运行。核表脚本默认比对现存表，另加 `--write` 才写回。只需复核四百零九字的循环或重建网页，可直接运行 fifteenth.py 或 viewer.py，无须另备原文。viewer.py 会写出两份网页。
+
+```shell
+python scripts/rare15.py --inputs ../tangut-inputs
+python scripts/hard15.py --inputs ../tangut-inputs
+python scripts/lex15.py --inputs ../tangut-inputs
+python scripts/fifteenth.py
+python scripts/nucleus15.py --inputs ../tangut-inputs
+python scripts/three15.py --inputs ../tangut-inputs
+python scripts/hand15.py --inputs ../tangut-inputs
+python scripts/gate15.py --inputs ../tangut-inputs
+python scripts/reduce15.py --inputs ../tangut-inputs
+python scripts/role15.py --inputs ../tangut-inputs
+python scripts/date15.py --inputs ../tangut-inputs
+python scripts/viewer.py
+```
+
 ## 第十四轮
 
 [逐字考按](https://mangooding.github.io/tangut-atlas/tables.html#fourteenth) · [幸的末件](https://mangooding.github.io/tangut-atlas/tables.html#tail14) · [回造](https://mangooding.github.io/tangut-atlas/tables.html#carry14_order) · [逆见](https://mangooding.github.io/tangut-atlas/tables.html#prior14_groups) · [十三订谱](https://mangooding.github.io/tangut-atlas/tables.html#gate14)
