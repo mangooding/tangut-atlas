@@ -55,3 +55,9 @@
 - 孙伯君，2008，《[〈吉祥遍至口合本续〉中的梵文陀罗尼复原及其西夏字标音](https://www.sinoss.net/uploadfile/2010/1130/10550.pdf#page=3)》，《西夏学》第三辑，第 30 页。该文讨论小字标长。本文据所示字形比对 Unicode 字头，字内部件的比较为本研究试说。
 - [《大悲陀罗尼》梵夏对读本](https://wikisource.org/w/index.php?oldid=909689)依该版段氏对读文字，区别拟补、正文及注记。逐行表只列次数和相邻字定位。对文所列梵语为参照，未认作所据的确切梵本。
 - 继续采用既列版本的 Unicode、N4522、West 异写表、音韵资料、古今文字集成索引、TDO5 引例、词表及碑录。《掌中珠》依合编位号，校薄荷、葱、蒜、韮见 19.2.2、19.5.4、19.5.5、19.6.1 和俄影第 33 图。原影与第三方合订全文不随库转载。研究者可据各表的版次、字位、行次和用字回查。
+
+## 九订稿
+
+- 瓜州监军司司名与二年残款据 Andrew West [2020 年 10 月 31 日第 6 则起的释读](https://www.babelstone.co.uk/Twitter/Archive_2020.html#Status_1322560372826669062)与[第 7 则所在的同日记录](https://www.babelstone.co.uk/Twitter/Archive_2020.html#Status_1322562409702240256)。按傅斯年图书馆藏片释文取 5 字、7 字。方括号内的拟补不计。未据该藏原件重新释草。国家图书馆[《第四批珍贵古籍名录专辑》印页 31](https://www.nlc.cn/migrated/www.nlc.cn/newhxjy/wjsy/wjls/wjqcsy/wjd44q/201401/P020140108539744419669.pdf#page=4)第 11233 号为另一藏件，元年款只供参校。
+- 拜寺沟墨书木牌据 [West 图集 F065](https://babelstone.co.uk/Tangut/BaisigouFangta.html#F065)所列开工日期，十二个字位中“三”重出。凉州碑和《掌中珠》沿用上版录文及定位。取样有别，不能以未见断定某字后造。
+- 索引依 [West 校录李范文 1997 年本](https://www.babelstone.co.uk/Tangut/XHZD_Index.html)。另查 [N4522](https://www.unicode.org/wg2/docs/n4522.pdf) 第 378、486、510、515 页。异写、字头、词序、四栏拟音、反切、构件序、笔码及刻本引例沿用前述资料。数词另参[龚勋拟音表](https://homepage.univie.ac.at/xun.gong/tangut/phonology-202409.html)。本轮新增的取件案、对照条件和先后推论由本文负责。

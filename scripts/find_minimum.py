@@ -69,8 +69,9 @@ def cover(blocks, weight):
     return set(select(mask)), [blocks[i] for i in pack(mask)]
 
 
-def discover(z, mode):
-    ops = additions(mode)
+def discover(z, mode, initial=frozenset(), extra=None):
+    ops = additions(mode) | (extra or {})
+    assert initial <= z.keys()
     index = defaultdict(set)
     parts = {x:segments(s) for x,s in z.items()}
     for x in z:
@@ -132,9 +133,10 @@ def discover(z, mode):
         return len(required.get(x,())), sum(1/len(index[p]) for p in sorted(parts[x])),x
 
     roots = {x for x in z if not sources[x] and x not in ops}
+    roots |= set(initial)
     groups = {frozenset(t) for t in index.values() if t.isdisjoint(roots)}
     groups.update(frozenset((x,y)) for x in required for y in required[x]
-                  if x in required.get(y,()))
+                  if x in required.get(y,()) and x not in roots and y not in roots)
     blocks = minimal(t for t in groups if not any(possible(x,t) for x in t))
     for _ in range(40):
         start,packing = cover(blocks,weight)
@@ -146,10 +148,13 @@ def discover(z, mode):
             assert len(disjoint)==len(set.union(set(),*disjoint) & start)==len(start)
             assert sum(map(len,disjoint))==len(set.union(set(),*disjoint))
             for t in disjoint:
-                lower(t,z,index,ops)
+                if t.isdisjoint(initial):
+                    lower(t,z,index,ops)
+                else:
+                    assert len(t)==1
             counts,_ = expand(start,z,parts,ops)
             print(mode,'minimum',len(start),'one schedule',counts)
-            return
+            return start,packing,roots,counts
         blocks = minimal(set(blocks)|set(shrink(rest)))
     raise ValueError('Search did not reach equality')
 

@@ -4,6 +4,75 @@
 
 所有 TSV 文件为 UTF-8，首行列名。西夏字为补充平面字符。按 Unicode 码点读，不可把 UTF-16 的代理项拆开。行数均不含表头。
 
+## 第十轮
+
+[137 字逐项读](https://mangooding.github.io/tangut-atlas/tables.html#tenth) · [19 字考按](https://mangooding.github.io/tangut-atlas/tables.html#rare10_notes) · [瓜州残片](https://mangooding.github.io/tangut-atlas/tables.html#early10_gua) · [四组位置](https://mangooding.github.io/tangut-atlas/tables.html#early10) · [逐次替换](https://mangooding.github.io/tangut-atlas/tables.html#tenth_swaps)
+
+沿用第九轮尚无试案的 137 字。108 字可按连续段分拼，另 29 字须查别法。两组各得 14、6 案。疑难 52 字得 5 案，其中少证 19 字得 2 案。下表行数按各表所列对象计，同一字的多种取法不能相加。所有试案均为研究判断。复算验证所引条件及据此推出的结果，无法代替校勘。
+
+表名 | 行数 | 内容
+--- | ---: | ---
+[tenth](tenth.tsv) | 137 | 第十轮逐字考按，含无案字及限制
+[link10_scan](link10_scan.tsv) | 108 | 连续段、反切、拟音、两起字和转释
+[link10_control](link10_control.tsv) | 90 | 直连及转释与原对照核
+[link10_routes](link10_routes.tsv) | 14 | 词伴、释语与中间字的参照
+[link10_tied](link10_tied.tsv) | 15 | 必含供字与另一段的音形关系
+[link10_cases](link10_cases.tsv) | 8 | 转释等途径所取八案
+[rare10_notes](rare10_notes.tsv) | 19 | 少证字的提案页、形段与考按
+[rare10_pairs](rare10_pairs.tsv) | 57 | 供字逐栏同读的可拼对
+[rare10_tail](rare10_tail.tsv) | 18 | 两供字末件相合的全表对照
+[rare10_variant](rare10_variant.tsv) | 1 | 近形与同音异写参照
+[rare10_index](rare10_index.tsv) | 8 | 魏安校录旧号与韵表参照
+[rare10_cases](rare10_cases.tsv) | 2 | 少证两字的歧解
+[shape10_scan](shape10_scan.tsv) | 29 | 笔码、异形、同切字及处置
+[shape10_cases](shape10_cases.tsv) | 6 | 改从省形、换件或合笔所拟六案
+[shape10_control](shape10_control.tsv) | 8 | 求雨与金银锭正倒序比较
+[shape10_gold](shape10_gold.tsv) | 16 | 两切下字均合的记录对
+[cross10_cases](cross10_cases.tsv) | 2 | 释语或词伴与独供同韵案
+[cross10_paths](cross10_paths.tsv) | 489 | 两向所试取法与供字
+[cross10_control](cross10_control.tsv) | 36 | 反向、同调及排除全形前后
+[follow10_cases](follow10_cases.tsv) | 2 | 急速与木檻两案
+[follow10_bucket](follow10_bucket.tsv) | 25 | 由同首词转查汉译末字
+[follow10_chain](follow10_chain.tsv) | 26 | 同词兼入释与再转一条释文
+[follow10_gloss](follow10_gloss.tsv) | 27 | 同译词相应字各有共件
+[follow10_mutual](follow10_mutual.tsv) | 853 | 四字共件、译末及互释
+[tenth_order](tenth_order.tsv) | 409 | 只据各案，从组外起步的轮次
+[tenth_cycles](tenth_cycles.tsv) | 4 | 另给全部无案字后的互待及条件
+[tenth_keys](tenth_keys.tsv) | 112 | 四种条件下的局部最少起字
+[tenth_proof](tenth_proof.tsv) | 159 | 旧 E 法各例删六字后的逐轮新得
+[tenth_subsets](tenth_subsets.tsv) | 64 | 六项新法逐项取舍的最小值
+[tenth_swaps](tenth_swaps.tsv) | 39 | 限最小解必给的各字，替换后各轮所得
+[early10](early10.tsv) | 5989 | 司名、残款、碑段、木牌、掌中珠及起字推导
+[early10_sources](early10_sources.tsv) | 4 | 各材料分别计字，尚未去重
+[early10_basis](early10_basis.tsv) | 10 | 试论表意、表音及部件的用途与限制
+[early10_parts](early10_parts.tsv) | 687 | 各件在起字及选取材料中分布
+[early10_reach](early10_reach.tsv) | 5 | 由三类起字各自可得的范围
+[early10_gua](early10_gua.tsv) | 9 | 瓜州所缺三字分组及三套补法
+[early10_cost](early10_cost.tsv) | 4 | 累计已见各字全给时的确切补数
+[early10_blocks](early10_blocks.tsv) | 2095 | 每种已见条件下还须另给的字与组
+[early10_pairs](early10_pairs.tsv) | 10827 | 供字与本字的初见组逐一对照
+[early10_sensitivity](early10_sensitivity.tsv) | 12 | 去左注及去掌中珠的对照
+
+表中“瓜、碑、牌、珠”限于论文第 100 页所列取样。瓜、牌按录文从一数起，瓜州两片分计，牌只用开工日期。碑按录文分段。《掌中珠》列正文、俄影各自的夏词和左注位号。“先见”指所取各组中的最早一组。同组内部不分先后。空栏不代表当时没有这个字。“原389轮次”从五法必给的 389 字起，沿用表 96 E 法。“新383轮次”从兼收新案时所有最小解共有的 383 字起。起字记 0，未能推出留空。两项均允许在全表另找供字。tenth_order 则只走逐字试案所列途径。列法的区别见论文第 108 至 110 页。
+
+### 复算第十轮
+
+仅用公开附表即可运行 `python scripts/tenth.py` 核查分组及局部次序，`python scripts/roles10.py` 核查各组书证的取舍。全套复算沿用[第九轮](#第九轮)输入及 DuckDB。另将 [West 的校录索引](https://www.babelstone.co.uk/Tangut/XHZD_Index.html)原始响应存作 `few11xh.html`，所用文件 SHA-256 为 `1b1bd0bade74c1ebfc282c5fc832c3df0a23fc5623ff5d1276197072752f261a`。网站更新可致校验不符。异写表仍用 `few11var.html`。瓜州、木牌的短录文及引据见 [early10.py](../scripts/early10.py) 与[资料说明](../NOTICE.md#九订稿)。
+
+```sh
+python scripts/link10.py --inputs ../tangut-inputs
+python scripts/rare10.py --inputs ../tangut-inputs
+python scripts/shape10.py --inputs ../tangut-inputs
+python scripts/cross10.py --inputs ../tangut-inputs
+python scripts/follow10.py --inputs ../tangut-inputs
+python scripts/tenth.py --inputs ../tangut-inputs
+python scripts/early10.py --inputs ../tangut-inputs
+python scripts/roles10.py
+python scripts/viewer.py
+```
+
+前八条默认逐表比对，重建时按次序各加 `--write`。最后一条直接更新网页。全表最小值的证明以前版 E 法的 665 下限和 159 套列法为前提，原证明可用下节 minimum.py 及 find_minimum.py 独立重查。若把异写、义近视为同一字，或另许分笔方式，须重算下限。
+
 ## 第九轮
 
 [171 字逐项读](https://mangooding.github.io/tangut-atlas/tables.html#ninth) · [按来源重排 409 字](https://mangooding.github.io/tangut-atlas/tables.html#ninth_order) · [全部条件下的先后](https://mangooding.github.io/tangut-atlas/tables.html#ninth_required)
@@ -64,7 +133,7 @@
 
 论文第 94 至 98 页。这里把 5,989 字全部计入成本。第九轮的 409 字局部试验可以预先使用组外字，两者的起始条件不同。依 inventory 的“纳入”范围，沿用 scripts/extend.py 中四处校形。只读末端构件序，跨结构边界也能取段。连续段可以等于供字全形，不能取空段，前后两字须不同。每轮只用前几轮已有的字。
 
-- A 只许各取一段。B、C 在 A 的基础上分别加本轮留取 15 字、全部新案 34 字。D 加旧案 237 字。E 合收新旧 271 字。旧案 𗷊 的两式均需表外字，五法都不采用。按 ninth_order 的据表栏分开同一字的不同来源组合，任一组合供字齐备即准采用。新旧拟案是否符合文本须另校，复算只检查其给定的依赖关系。
+- A 只许各取一段。B、C 在 A 的基础上分别加本轮留取 15 字、全部新案 34 字。D 加旧案 237 字。E 合收新旧 271 字。旧案 <img src="../assets/type/17DCA.png" width="29" height="28" align="absmiddle" alt="U+17DCA"> 的两式均需表外字，五法都不采用。按 ninth_order 的据表栏分开同一字的不同来源组合，任一组合供字齐备即准采用。新旧拟案是否符合文本须另校，复算只检查其给定的依赖关系。
 - seed_blocks 中 S 为单字，B 为不相交的多字组，O 为交叠组。检验每一组时，对组中每个字的每个切口，在组外分别找两段的供字。若两边都有字且并集至少二字，就能从外取得，整组即失效。另加的取件式若有一式可全由组外取得，也失效。通过的组至少要给一字，否则组内无从产生第一个字。S、B 跨组不重叠，数两类组即得下限。O 不计入下限。
 - 在同一模式的每条 S、B 记录中，取“选择”栏的第 k 个 Unicode 字符，即组成该模式第 k 套起字。第 k 套各轮新增见 seed_modes。A 法第一套逐字列在 seed_order。例一的前供字、后供字各取一段，切位从 1 起，按目标构件数计。所列供字只是可行的一个选择。下限恰能排全表，故为最少数。
 - 达到下限时绝无多余位置，S、B 每组恰取一字，组外不能取。某 O 组若只剩某一个 S 或 B 组仍可供选择，便把该组可选范围缩至交集。迭代至不再变化。所附各套起字的并集恰好等于尚能入选的全部字，交集恰好等于缩至单字的各组所定的字。两面相合，才可把未入选、可选、必选的判断推及全部最小解。

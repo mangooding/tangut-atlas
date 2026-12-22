@@ -136,6 +136,7 @@ const buttons=L=>uniq(L).map(button).join('');
 const heads='𘔥𗃎𗚐𘉟𘛣';
 const J=index(D.recheck),snd=group(D.sound_pairs),lex=group(D.word_pairs),var6=index(D.variants),un=index(D.unplaced);
 const cited6=group(D.sound_pairs.flatMap(([x,g,u,v])=>[[u,x],[v,x]]));
+const cases10=index(D.tenth),era10=index(D.early10),rank10=index(D.tenth_order),role10=index(D.early10_basis),swaps10=index(D.tenth_swaps);
 const five=index(D.seed_status),start=index(D.seed_order),gap9=index(D.ninth_gaps);
 const f9=index(D.ninth),order9=index(D.ninth_order),near9=index(D.motives_near),pairs9=index([...D.motives_cases,...D.minor9_cases,...D.indica_cases,...D.redivide_cases]);
 const always9=new Set(D.ninth_required.filter(r=>r[3]==='32').flatMap(r=>r.slice(0,2)));
@@ -192,7 +193,9 @@ const sets=[
  ['八序',uniq([...'𗎎𘇨𘟟𗘵𘍄𘘎𗹊𘍚𘍜𗳲𗼶',...order8.keys()])],
  ['九考',uniq([...'𘑤𗯇𘎅𗰲𗉦𗂾𘚤𘙠𘅈𘏅',...f9.keys()])],
  ['先后',uniq([...'𗁄𗂾𗎬𗯂𗑼𘑎𗘏𗄏𗦩𗑖𘍚𘍜',...order9.keys()])],
- ['起字',uniq([...'𗑦𗔜𗣃𗤲𘞕𘜯𘍐𘝣𗟙𘆗𘚢𗰲𘎅',...start.keys()])]
+ ['起字',uniq([...'𗑦𗔜𗣃𗤲𘞕𘜯𘍐𘝣𗟙𘆗𘚢𗰲𘎅',...start.keys()])],
+ ['十考',uniq([...'𗽝𗼂𘏅𗰶𗵧𘜦𘛆𘈙𘅈',...cases10.keys()])],
+ ['早证',uniq([...'𗽝𗉔𗯿𗴴𗍫𗰗𗰭𗑦',...role10.keys(),...era10.keys()])]
 ];
 const filters=[
  [['全部候选',x=>1],['仅一对来源',x=>uniq(proposals(x).map(r=>r[3]+r[4])).length===1],['多组来源',x=>uniq(proposals(x).map(r=>r[3]+r[4])).length>1],['反切候选',x=>proposals(x)[0][1]!=='释文取件']],
@@ -216,9 +219,11 @@ const filters=[
  [['全部',x=>1],['改取他字',x=>route8.has(x)],['首层',x=>order8.get(x)[3]==='1'],['第二层',x=>order8.get(x)[3]==='2'],['第三层',x=>order8.get(x)[3]==='3'],['未能排入',x=>order8.get(x)[3]==='待证'],['八解恒先',x=>order8.get(x)[7]]],
  [['全部',x=>1],['疑难',x=>f9.get(x)[1]!=='余'],['少证',x=>f9.get(x)[1]==='少'],['连续可合',x=>f9.get(x)[2]==='连续可合'],['连续不合',x=>f9.get(x)[2]==='连续不合'],['有试案',x=>f9.get(x)[8]],...['留取','宽取','待取证'].map(n=>[n,x=>f9.get(x)[7]===n])],
  [['全部',x=>1],['六对恒先',x=>always9.has(x)],['新案',x=>order9.get(x)[1]==='新'],...['1','2','3','受阻','未拟'].map(n=>[isNaN(n)?n:'第 '+n+' 层',x=>order9.get(x)[2]===n])],
- [['全表',x=>1],...['必给','可换','不用'].map(n=>[n,x=>start.get(x)[1]===n]),['五法必给',x=>five.get(x)[6]],['例一起字',x=>start.get(x)[4]],...['1','2','3','4','5','6'].map(n=>['例一第 '+n+' 轮',x=>start.get(x)[5]===n])]
+ [['全表',x=>1],...['必给','可换','不用'].map(n=>[n,x=>start.get(x)[1]===n]),['五法必给',x=>five.get(x)[6]],['例一起字',x=>start.get(x)[4]],...['1','2','3','4','5','6'].map(n=>['例一第 '+n+' 轮',x=>start.get(x)[5]===n])],
+ [['全组',x=>1],['疑难',x=>cases10.get(x)[1]!=='余'],['少证',x=>cases10.get(x)[1]==='少'],['有案',x=>cases10.get(x)[7]],...['留取','宽取','待证'].map(n=>[n,x=>cases10.get(x)[6]===n]),['疑难待证',x=>cases10.get(x)[1]!=='余'&&!cases10.get(x)[7]],['少证待证',x=>cases10.get(x)[1]==='少'&&!cases10.get(x)[7]]],
+ [['全表',x=>1],['瓜州',x=>era10.get(x)[3]||era10.get(x)[4]],['凉州碑',x=>era10.get(x)[5]],['木牌',x=>era10.get(x)[6]],['掌中珠',x=>era10.get(x).slice(7,11).some(Boolean)],['四组并查',x=>era10.get(x)[11]],['字与构件',x=>role10.has(x)],['兼收必给',x=>era10.get(x)[2]],['无式',x=>era10.get(x)[2]&&!swaps10.has(x)],['多给一字可换',x=>swaps10.has(x)],['新增取法可省',x=>era10.get(x)[1]&&!era10.get(x)[2]]]
 ];
-const help=['同一来源对可以有不止一种取法。','遮住拆字原录，检验回推能否重获原对。','在前几次筛选后留待核查的 409 字。','三法保留的五个起点，供音方向仍须考证。','少数新补字用十六进制码位代示。','列出书名、字位及词字与注音的区别。','检索原考察未拼全的字，音形候选不作传本反切。','按功能选列代表字。点击参看字核查，顺序不代表年代。','续考 336 字。取件、换件与共用末段各有条件，均不表示确知来源。','按首两件分族。试拟只及声母，末段的读法可另查。','本轮 304 字。重点 120 字中，旁证最少的 45 字均附考按。','横向比声母，纵向比余音。三个严合的四格来自同一组六字。','每一试案都列出取件和限制。旁证最少组同时可查原提案拟位和笔画码。','三对字在共段前或后加件。遮读栏目逐条列出据三字推测第四字的成败。','第六轮从 283 字逐项核对。书证、取件假说与未立案分列。','三种拟音的四字组合，另查同加一件的双字词及六族末段。','同一字的不同试案只计一字。少证组含在疑难组内。点开供字即可比较前后两段。','第八轮逐字查四栏、词伴、异写和碑录。少证字已计入疑难组。','以四百零九字之外的字起步。八解均成立的先后关系仍以表中试案为限。','少证已计入疑难。留取和宽取供两次复算，并非可靠性评分。','第九轮全部试案，按三类旧旁证均采用、逐层取件的条件排列。六对关系另经直取检验。','限于两字各取连续一段。必给、可换、不用依全部最小解判定。点供字可逐层上溯。'];
+const help=['同一来源对可以有不止一种取法。','遮住拆字原录，检验回推能否重获原对。','在前几次筛选后留待核查的 409 字。','三法保留的五个起点，供音方向仍须考证。','少数新补字用十六进制码位代示。','列出书名、字位及词字与注音的区别。','检索原考察未拼全的字，音形候选不作传本反切。','按功能选列代表字。点击参看字核查，顺序不代表年代。','续考 336 字。取件、换件与共用末段各有条件，均不表示确知来源。','按首两件分族。试拟只及声母，末段的读法可另查。','本轮 304 字。重点 120 字中，旁证最少的 45 字均附考按。','横向比声母，纵向比余音。三个严合的四格来自同一组六字。','每一试案都列出取件和限制。旁证最少组同时可查原提案拟位和笔画码。','三对字在共段前或后加件。遮读栏目逐条列出据三字推测第四字的成败。','第六轮从 283 字逐项核对。书证、取件假说与未立案分列。','三种拟音的四字组合，另查同加一件的双字词及六族末段。','同一字的不同试案只计一字。少证组含在疑难组内。点开供字即可比较前后两段。','第八轮逐字查四栏、词伴、异写和碑录。少证字已计入疑难组。','以四百零九字之外的字起步。八解均成立的先后关系仍以表中试案为限。','少证已计入疑难。留取和宽取供两次复算，并非可靠性评分。','第九轮全部试案，按三类旧旁证均采用、逐层取件的条件排列。六对关系另经直取检验。','限于两字各取连续一段。必给、可换、不用依全部最小解判定。点供字可逐层上溯。','对第九轮所余 137 字逐字复核。少证含在疑难内，留取和宽取都属试案。','四组材料分列，位置依各自录文。已见只说明该时已用。兼收新案时，最少须给 659 字。'];
 let mode=0,subset=0,at=0,current='𗅿',pool=[],trail=[];
 const size=()=>innerWidth>720?36:innerWidth>380?16:12;
 function nav(){
@@ -239,11 +244,44 @@ function card(x){
  const [,cp,status,len,st,older,q,cn,merged,a]=I.get(x),w=R.get(x),old=C.get(x);
  let s='<div class="head"><div class="g">'+(missingIDS[x]?'<img alt="'+cp+' 构件示意" width="78" height="78" src="assets/diagrams/'+x.codePointAt(0).toString(16).toUpperCase()+'.svg">':glyph(x))+'</div><div><h2>'+(gloss[x]||'')+' <code>'+cp+'</code></h2><div class="meta">'+(status==='纳入'?'末端构件 '+len+' 件':status)+'　·　'+cn+(merged==='1'?'（来源并列）':'')+'</div></div></div>';
  const sec=(t,b)=>{if(b)s+='<h3>'+t+'</h3>'+b};
+ if(cases10.has(x)){
+  const [,grp,z10,sound10,missing,was,grade,method,donors,how,proof,limit,source,review,note,variant]=cases10.get(x);
+  let body='<p class="meta">'+({难:'疑难',少:'疑难 · 少证',余:'其余'})[grp]+'　'+esc(missing)+'　'+esc(z10)+'</p><p>'+esc(sound10)+'</p>';
+  if(method){
+   body+='<p>'+[...donors].map(button).join(' ＋ ')+' → '+x+'</p><p>'+esc(how)+'</p><p>'+esc(proof)+'</p><p class="meta">'+esc(limit)+'</p>';
+   if(x==='𗽝'||x==='𗵧')body+='<p>另一取法　'+buttons([...(x==='𗽝'?'𗉔𘝸':'𗵒𘊟𗷲')])+'</p>';
+   body+='<a href="tables.html#'+source+'">取件依据</a>　';
+  }
+  for(const v of [review,note])if(v)body+='<p>'+esc(v)+'</p>';
+  if(variant)body+='<p>异写参照　'+buttons([...variant])+'</p>';
+  body+='<a href="tables.html#tenth">逐字复核</a>';
+  sec('第十轮　·　'+grade+(method?'　'+esc(method):''),'<div class="proof6">'+body+'</div>');
+ }
+ if(era10.has(x)){
+  const [,prev,now,office,year,stone,wood,main,left,fac,fl,first,step,giver,split,how,lack,newstep]=era10.get(x);
+  const slots=[office,year,stone,wood,main,left,fac,fl].map((v,i)=>v?['瓜州司名','瓜州残款','凉州碑段','木牌日期','掌中珠 · 夏词','掌中珠 · 左注','俄影 · 夏词','俄影 · 左注'][i]+'　'+esc(v):'').filter(Boolean);
+  const state=now?(swaps10.has(x)?'限最少时必给':'现法无式'):prev?'可由新案省去':'非必给';
+  let body='<p>'+(slots.join('<br>')||'四组所取范围未见。')+'</p>';
+  const level=v=>v==='0'?'起字':v?'第 '+v+' 轮':'推不出';
+  body+='<p>原 389 字起步　'+level(step)+(giver?'　'+buttons([...giver])+' '+esc(how)+(split?' · 第 '+split+' 件后切':''):'')+'<br>新 383 字起步　'+level(newstep)+'</p>';
+  if(lack)body+='<p>原 389 中未见　'+esc(lack)+'</p>';
+  if(swaps10.has(x))body+='<p>例一去本字，另给 '+buttons(swaps10.get(x).slice(1,3))+'，可从 660 字推出全表。</p>';
+  if(role10.has(x)){
+   const [,kind,form,role,see,proof,limit]=role10.get(x);
+   body+='<p>'+kind+'　'+form+'　'+esc(role)+'　'+buttons([...see])+'</p><p>'+esc(proof)+'</p><p class="meta">'+esc(limit)+'</p>';
+  }
+  body+='<p class="meta">仅据选录材料。先见与先造分开判断。</p><a href="tables.html#early10">书证</a>　<a href="tables.html#tenth_swaps">换字</a>　<a href="paper/tangut.pdf#page=99">论文</a>';
+  sec('早期书证与起字　·　兼收二十案','<div class="proof6"><details'+(mode===23?' open':'')+'><summary>'+(first?({瓜:'瓜州',碑:'碑录',牌:'木牌',珠:'掌中珠'})[first]+'先见':'四组未见')+'　·　'+state+'</summary>'+body+'</details></div>');
+ }
+ if(rank10.has(x)&&rank10.get(x)[2]){
+  const [,kind,options,old,kept,all]=rank10.get(x);
+  sec('第十轮　·　只用逐字试案','<p>供字　'+options.split(' ').map(v=>buttons([...v])).join(' 或 ')+'</p><p class="meta">先给 409 字以外的字，兼收各案后'+(all?'第 '+all+' 轮可得。':'仍有阻隔。')+' <a href="tables.html#tenth_order">逐字次序</a></p>');
+ }
  if(start.has(x)){
   const [,what,why,id,chosen,step,u,v,atCut]=start.get(x);
   const meaning={'必给':'每套最小解都须先给','可换':'有的最小解先给，有的不先给','不用':'所有最小解都由别字推出'}[what];
   const line=chosen?'例一选作起字':'例一第 '+step+' 轮　'+button(u)+' ＋ '+button(v)+' → '+x+'<br>本字在第 '+atCut+' 件后分开。两段分别取自前后供字。';
-  const body='<p>'+line+'</p><p class="meta">'+meaning+'。'+why+' '+id+'。只按构件次序推导，未限音义、位置与年代。</p><p>各法所选　'+five.get(x).slice(1,6).map((v,i)=>'ABCDE'[i]+' '+v).join('　')+'</p><p class="meta">A 只看连续段。B 加留取，C 加全部新案，D 加旧案，E 兼取新旧。限表内供字。</p><a href="tables.html#seed_order">逐字路径</a>　<a href="tables.html#seed_blocks">各组选择</a>　<a href="paper/tangut.pdf#page=95">下限证明</a>';
+  const body='<p>'+line+'</p><p class="meta">'+meaning+'。'+why+' '+id+'。只按构件次序推导，未限音义、位置与年代。</p><p>各法所选　'+five.get(x).slice(1,6).map((v,i)=>'ABCDE'[i]+' '+v).join('　')+'</p><p class="meta">A 只看连续段。B 加第九轮留取，C 加第九轮全部，D 加此前旧案，E 兼取前九轮。限表内供字。</p><a href="tables.html#seed_order">逐字路径</a>　<a href="tables.html#seed_blocks">各组选择</a>　<a href="paper/tangut.pdf#page=95">下限证明</a>';
   sec('最少起字　·　两字各取一段','<div class="proof6"><details'+(mode===21?' open':'')+'><summary>'+what+'　·　'+(chosen?'例一起字':'例一第 '+step+' 轮')+'</summary>'+body+'</details></div>');
  }
  if(f9.has(x)){

@@ -10,6 +10,28 @@
 
 论文[《西夏文构形回推的证据与限度》](paper/tangut.pdf)以 90 条已有说解检验这一办法，另考察 409 个待考字。“浊”的解释已见龚煌城 1982 年论文第 174 页。值得追问的还有一个相反的例子，程序给“蜂”找到了另一个同样可以译成“虫”的字，字形和汉译都合，却引错了字。
 
+## 九订稿 v1.9.0
+
+[137 字逐项核查](https://mangooding.github.io/tangut-atlas/tables.html#tenth) · [19 个少证字](https://mangooding.github.io/tangut-atlas/tables.html#rare10_notes) · [书证定位](https://mangooding.github.io/tangut-atlas/tables.html#early10) · [表意、表音与构件](https://mangooding.github.io/tangut-atlas/tables.html#early10_basis) · [附表与复算](data/README.md#第十轮)
+
+瓜州监军司的残纸上，已经有了 <img src="assets/type/17F5D-17254.png" width="55" height="28" align="absmiddle" alt="U+17F5D U+17254">“瓜州”。从上版五种办法都得先给的 389 字出发，能写出“州”，写不出“瓜”。连同年款的“盛”“庆”，恰好缺三字。三字各受一组字形限制，三组互不相交。至少要另给三个字才够。把纸上的三字补进去，或全换成别的字，实算的[三套补法](https://mangooding.github.io/tangut-atlas/tables.html#early10_gua)最后得到同样的 4,079 字。哪几个字当时已经在用，残纸比构形规则说得更确切。
+
+| 复核范围 | 字数 | 留取 | 宽取 | 仍待取证 |
+| --- | ---: | ---: | ---: | ---: |
+| 两段可合 | 108 | 2 | 12 | 94 |
+| 须另查分件及笔形 | 29 | 1 | 5 | 23 |
+| 合计 | 137 | 3 | 17 | 117 |
+| 其中疑难 | 52 | 0 | 5 | 47 |
+| 疑难中少证 | 19 | 0 | 2 | 17 |
+
+第十轮列出 20 个试案，其中 17 个取自二字，3 个取自三字。两档都属假说。原 409 字累计 292 字有案，仅从组外起步按这些试案可排出 [278 字](https://mangooding.github.io/tangut-atlas/tables.html#tenth_order)。余下 117 个无案字仍可逐条查到试过的取法和缺证之处。
+
+- [论文第 99 至 103 页](paper/tangut.pdf#page=99)　瓜州残款、凉州碑、拜寺沟木牌和《掌中珠》逐字对照。“瓜”用来注汉字读音有据，末件单独表韵仍待证。
+- [第 104 至 107 页](paper/tangut.pdf#page=104)　从“急速”“木檻”“打卦”“金银锭”检验换件、转释、省形和反切。少证字 <img src="assets/type/183C5.png" width="29" height="28" align="absmiddle" alt="U+183C5"> 的两供字四栏各自同音，不能就此补出本字的读音。
+- [第 108 页起](paper/tangut.pdf#page=108)　全表准许另寻供字，兼收二十案，最少起字由 665 降为 659。每套最小解都要先给 383 字。其中 344 字在现行规则下无式可得，另 [39 字](https://mangooding.github.io/tangut-atlas/tables.html#tenth_swaps)各有一套用 660 字即可替换它的列法。最小解约束和历史先后要分开读。
+
+在线字谱选“十考”或“早证”。下列历版保留各自统计口径。
+
 ## 八订稿 v1.8.0
 
 [171 字逐字核查](https://mangooding.github.io/tangut-atlas/tables.html#ninth) · [22 个少证字](https://mangooding.github.io/tangut-atlas/tables.html#minor9_notes) · [409 字取件次序](https://mangooding.github.io/tangut-atlas/tables.html#ninth_order) · [先后检验](https://mangooding.github.io/tangut-atlas/tables.html#ninth_required) · [75 组基础字与构件](https://mangooding.github.io/tangut-atlas/tables.html#basis)
@@ -30,7 +52,7 @@
 - [第 86 至 89 页](paper/tangut.pdf#page=86)　“盈盈”若照前四组换末件，会与“衣衣”的次字同形。梵夏对读的小字标长和字内部件分开检验。
 - [第 90 至 93 页](paper/tangut.pdf#page=90)　允许从上一层供字直接取回同一形段，原十三对先后仍有五对成立。加上“疲 → 魔”，共六对在 [32 种条件](https://mangooding.github.io/tangut-atlas/tables.html#ninth_modes)、[3,456 组起点记录](https://mangooding.github.io/tangut-atlas/tables.html#ninth_keys)下都成立。所能确定的是各试案所要求的取件顺序，现有书证尚不足以推定六对字实际创制的年代。
 
-- [第 94 至 99 页](paper/tangut.pdf#page=94)　先把尚缺解释的 [137 字](https://mangooding.github.io/tangut-atlas/tables.html#ninth_gaps)逐个切开。十五字无论怎样拼都离不开同一个供字。但在另有原录可核的九十条中，六条能这样定出一个字，其中两条与原录不符。
+- [第 94 至 98 页](paper/tangut.pdf#page=94)　先把尚缺解释的 [137 字](https://mangooding.github.io/tangut-atlas/tables.html#ninth_gaps)逐个切开。十五字无论怎样拼都离不开同一个供字。但在另有原录可核的九十条中，六条能这样定出一个字，其中两条与原录不符。
 
 ### 写出 5,989 字，最少要先给多少字？
 
@@ -46,7 +68,7 @@
 
 [五种办法都须先给的 389 字](https://mangooding.github.io/tangut-atlas/tables.html#seed_status)中，四字也是前文七十五组的代表字，分别是 <img src="assets/type/18350.png" width="29" height="28" align="absmiddle" alt="U+18350">“劳苦”、<img src="assets/type/18763.png" width="29" height="28" align="absmiddle" alt="U+18763">“浊”、<img src="assets/type/1872F.png" width="29" height="28" align="absmiddle" alt="U+1872F">“鞍”及与 <img src="assets/type/186A4.png" width="29" height="28" align="absmiddle" alt="U+186A4"> 同音的 <img src="assets/type/177D9.png" width="29" height="28" align="absmiddle" alt="U+177D9">。只按连续段取件，单件字必在起点。要说明哪一件曾表音、哪一件曾表义，还得回到反切、训释和异写。最少起字数不能用来推定创制年代。
 
-论文共 106 页，署名万彬。在线字谱选“九考”“先后”或“起字”。各旧版数字保留其当时口径。[附表和复算命令](data/README.md#第九轮)
+八订稿原为 106 页，署名万彬。在线字谱选“九考”“先后”或“起字”。各旧版数字保留其当时口径。[附表和复算命令](data/README.md#第九轮)
 
 ## 七订稿 v1.7.0
 
@@ -232,6 +254,8 @@ python scripts/links.py
 python scripts/traces.py
 python scripts/patterns.py
 python scripts/ninth.py
+python scripts/tenth.py
+python scripts/roles10.py
 ```
 
 - **全谱。** 在 6,177 个码位中，5,989 字进入结构比较。三种全形判据都保留且有同组、共反切根据的起点有五个。起点随判据改变，不能据此确定“最早五字”。
@@ -289,7 +313,7 @@ python scripts/viewer.py
 
 [历史程序](legacy/README.md)保存字形分析、文献配准、校读与旧版字谱的生成过程。含私人校读底稿、受限影印件、整部第三方转录和释义的本地合订网页不随库发布。部分早期人工底表只有字段说明及指纹，完整复刻旧网页仍需自备。公开版字谱、论文和上述主分析不依赖这些底表。
 
-> 万彬，2026，《西夏文构形回推的证据与限度——以〈文海〉九十条拆字说解与四百零九个待考字为中心》，《西夏文造字谱》八订稿，v1.8.0。
+> 万彬，2026，《西夏文构形回推的证据与限度——以〈文海〉九十条拆字说解与四百零九个待考字为中心》，《西夏文造字谱》九订稿，v1.9.0。
 
 [引用元数据](CITATION.cff) · [代码 MIT](LICENSE) · [论文、原创图表及研究编排 CC BY 4.0，第三方材料另见说明](NOTICE.md)
 
