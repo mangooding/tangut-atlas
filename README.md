@@ -10,6 +10,18 @@
 
 论文[《西夏文构形回推的证据与限度》](paper/tangut.pdf)以 90 条已有说解检验这一办法，另考察 409 个待考字。“浊”的解释已见龚煌城 1982 年论文第 174 页。值得追问的还有一个相反的例子，程序给“蜂”找到了另一个同样可以译成“虫”的字，字形和汉译都合，却引错了字。
 
+## 十八订稿 v1.18.0
+
+万彬《西夏文构形回推的证据与限度》共 233 页。[新增第 211 至 225 页](https://mangooding.github.io/tangut-atlas/paper/tangut.pdf#page=211) · [十六字](https://mangooding.github.io/tangut-atlas/tables.html#ring19_heads) · [六字三十二法](https://mangooding.github.io/tangut-atlas/tables.html#burn19_keys) · [二十九对逆见](https://mangooding.github.io/tangut-atlas/tables.html#reverse19) · [三字合禁](https://mangooding.github.io/tangut-atlas/tables.html#triple19_cases)
+
+**一张琴留下的焦痕。** 《类林》卷九用 <img src="assets/type/17128-17C51.png" width="55" height="28" align="absmiddle" alt="U+17128 U+17C51"> 写“烧糊”。顺取两字的起首，能拼成 <img src="assets/type/17121.png" width="29" height="28" align="absmiddle" alt="U+17121">“焦糊”。《同音》《文海宝韵》的释语也联系到第二字。试添这一案，指定供字表中的互待字从 16 减至 14，最少给字由 7 减到 6，64 种起法余 32 种。放回全表，按所需整字数比较，8 种并列最省。同取 <img src="assets/type/17466.png" width="29" height="28" align="absmiddle" alt="U+17466">、<img src="assets/type/181CF.png" width="29" height="28" align="absmiddle" alt="U+181CF">、<img src="assets/type/17CF2.png" width="29" height="28" align="absmiddle" alt="U+17CF2">。用词例证成取字动机，仍差直接的拆字说解。
+
+**一对一查不到的先后。** 原来 2,071 对依赖中有 29 对与四组材料的先见相反，分属 18 个迟见字。所选各对涉及几个迟见字，就须在 629 个整字之外多给几个。另查凉州碑 <img src="assets/type/1787C.png" width="29" height="28" align="absmiddle" alt="U+1787C">，要求它比掌珠三字中的任意两个先写，629 字都够。要求它先于三者，最少须 630 字。
+
+**八字重校。** [冬草](https://mangooding.github.io/tangut-atlas/tables.html#hard19_lines)两处语境均写二字。<img src="assets/type/17026.png" width="29" height="28" align="absmiddle" alt="U+17026"> 可先从寒冷、草木两类查义，读音仍缺。[幸](https://mangooding.github.io/tangut-atlas/tables.html#hard19_first)的旧笔码和校正形相差一笔，未据“悟”移读。[另七字](https://mangooding.github.io/tangut-atlas/tables.html#late19_options)分列异写、反切和其他取件法。收录[黑水城契年两说](https://mangooding.github.io/tangut-atlas/tables.html#early19_sources)，未用先见日期编造创字年表。
+
+[查字谱](https://mangooding.github.io/tangut-atlas/)新增“十六字”“逆见”“再校八字”“音义与全形”。[复算与表目](data/README.md#第十九轮)列出新增 59 表。
+
 ## 十七订稿 v1.17.0
 
 万彬《西夏文构形回推的证据与限度》共 218 页，新增[第 199 至 210 页](https://mangooding.github.io/tangut-atlas/paper/tangut.pdf#page=199)。[查八字](https://mangooding.github.io/tangut-atlas/tables.html#eighteenth) · [幸的读音](https://mangooding.github.io/tangut-atlas/tables.html#hard18_front) · [同切与换件](https://mangooding.github.io/tangut-atlas/tables.html#family18_full) · [二十八个单件字](https://mangooding.github.io/tangut-atlas/tables.html#root18) · [瓜州残款](https://mangooding.github.io/tangut-atlas/tables.html#root18_path)
@@ -448,7 +460,7 @@ python scripts/viewer.py
 
 [历史程序](legacy/README.md)保存字形分析、文献配准、校读与旧版字谱的生成过程。含私人校读底稿、受限影印件、整部第三方转录和释义的本地合订网页不随库发布。部分早期人工底表只有字段说明及指纹，完整复刻旧网页仍需自备。公开版字谱、论文和上述主分析不依赖这些底表。
 
-> 万彬，2026，《西夏文构形回推的证据与限度——以〈文海〉九十条拆字说解与四百零九个待考字为中心》，《西夏文造字谱》十七订稿，v1.17.0。
+> 万彬，2026，《西夏文构形回推的证据与限度——以〈文海〉九十条拆字说解与四百零九个待考字为中心》，《西夏文造字谱》十八订稿，v1.18.0。
 
 [引用元数据](CITATION.cff) · [代码 MIT](LICENSE) · [论文、原创图表及研究编排 CC BY 4.0，第三方材料另见说明](NOTICE.md)
 

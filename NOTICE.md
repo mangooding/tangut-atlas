@@ -118,3 +118,10 @@
 - 俄藏唐 22／1 末叶据 Andrew West, [One to Ten in Tangut and Flute](https://www.babelstone.co.uk/Blog/2012/12/one-to-ten-in-tangut-and-flute.html)。1173 年只系第 39a 叶年款首五字，谱侧十格另列，不据此给全书定年。
 - 异写据魏安 [Tangut Character Variants](https://www.babelstone.co.uk/Fonts/Tangut_Variants.html)。F0556 所引英藏 Or.12380/3875 的写本背景参崔紅芬著、松森秀幸訳 [イギリス所蔵の西夏語『佛頂心大陀羅尼経』の翻訳・解釈と関連する諸問題](https://toyo.repo.nii.ac.jp/record/12987/files/higashiasiabukkyou8_211-265.pdf#page=8)，页 217–218。本文未将该异写系于特定写手。F04DA、F04FA 的 Homonyms 位置与《同音》新旧索引须分开。
 - 字头、声韵及汉释检字沿用前述 tinbreaker 数据，取原始条目中与论证有关的字位、释义片段及本文统计。词序、各切字、《和坛记》分格等沿用原项目。字形对照继续用 [N4522](https://www.unicode.org/wg2/docs/n4522.pdf) 及 Unicode 字表，分辨拟编位与今码。未将第三方原件、整书转录或本地资料缓存纳入项目许可。
+
+## 十八订稿补记
+
+- 第 211 至 225 页所引词号、字书编号、夏汉平行语料行号及四栏拟音沿用前述资料。《类林》卷九 6A5、《同音》丁本 11A43、24B76 背隐与《文海宝韵》刻本卷一 7A61b 据相应转录核对。所列切语和词义须区分字书、自拟拼合与现代词表汉释。分形据魏安构件序、[N4522](https://www.unicode.org/wg2/docs/n4522.pdf) 与 [N5134 第 22 页](https://www.unicode.org/wg2/docs/n5134-Tangut-corrections.pdf#page=22)。<img src="assets/type/184E7.png" width="29" height="28" align="absmiddle" alt="U+184E7"> 的今码是 U+184E7。
+- 大安宝钱据 Andrew West, [Tangut Coins](https://www.babelstone.co.uk/Blog/2007/01/tangut-coins.html)，仅从年号定范围。正德三年首领印据其[吉美博物馆印背录文](https://www.babelstone.co.uk/Twitter/Archive_2020.html#Status_1262822773770117121)。钱与印列作纪年旁证，与纸本分记。
+- 俄藏 5949-29 内文姓名据 [Andrew West, Tangut Huaya](https://www.babelstone.co.uk/Tangut/Huaya.html#IOM_5949_29)。参校史金波[《黑水城出土西夏文卖人口契研究》](https://xbbjb.ucass.edu.cn/__local/0/95/8C/F51FE0BE342023A060035AAEF20_AFB484EE_1AC283.pdf#page=4)，2014，页 122、124、127。甲辰与纪年相违，分别试排。另参彭向前、李晓玉[黑水城夏汉合璧历日考证](https://www.sinoss.net/uploadfile/2010/1130/10734.pdf#page=3)，2009，页 52–56，不据旧拟年份收入早期字例。
+- 所列文件散列供复核本次取段。书影、外部字典、全文转录及本地缓存不随本版分发。仓库许可不延及第三方原件。

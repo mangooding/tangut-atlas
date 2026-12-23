@@ -4,6 +4,100 @@
 
 所有 TSV 文件为 UTF-8，首行列名。西夏字为补充平面字符。按 Unicode 码点读，不可把 UTF-16 的代理项拆开。行数均不含表头。
 
+## 第十九轮
+
+[七字六十四法](https://mangooding.github.io/tangut-atlas/tables.html#ring19) · [琴尾的焦痕](https://mangooding.github.io/tangut-atlas/tables.html#burn19_cases) · [圈外取形](https://mangooding.github.io/tangut-atlas/tables.html#unlock19_heads) · [先见与须经](https://mangooding.github.io/tangut-atlas/tables.html#reverse19) · [三字合禁](https://mangooding.github.io/tangut-atlas/tables.html#triple19_cases) · [纪年](https://mangooding.github.io/tangut-atlas/tables.html#time19)
+
+- 十六字取自上一轮全案未通部分。若一组内所有字的每条取法都要用到组内字，则至少须先给一字。遍查 2¹⁶ 个子集，得八个极小互待组。ring19 按指定供字，起字按整字收费，另列组外名单和同数的互不相交组。四组取先见年月，末组未见字容许提前。展示轮次按所举名单同步推演，没有对轮数另作全局优化。四百零九字条件下，表外缺口另给。
+- burn19 的两供字均须在圈外，字形限通行构件序，首段和尾段都须非空。方向依词序或其逆。全表对照限定正序、各取前缀、末供与所成字的简释正好倒序。该条件取自观察，不能据命中数估计显著性。burn19_keys 从原七字含焦糊的一半去掉焦糊，原号回查 ring19。逐一复验下限与名单。一般分取原已容许此路，gate18 不改。
+- unlock19 另试先成形再充当起字。必给、例一循通行形的两段分取，选形循 small18 固定一例，允许二至三处。先排除所有互待字，再单独尝试复得每字。选形路径中七字以外沿用供字身份，涉及异写者与纯取段实验分读。起始形种和预给整字是两个计量单位。
+- role19 可供作整形的字限二十八单件字与前文所论十一字。长字及义类计数都排除四百零九字。共切合检《文海》《合编》甲、乙切，排除本字自切与重字，四音比较原栏无问号的非空全串。role19_pieces 对照拼写声母与分类栏，包含本批。汉释去成对方头括注，所列字样命中其一即计。hard19 按旧笔码建立近形对照，另校 Unicode 新件。late19 中传本位置从平行语料查得。同段中字位自一计。
+- reverse19 对每一个迟见甲各有一组乙。仅要求选定乙先于甲时，最少数为 629 加所涉甲数。下限的 647 组互不相交。上限同遮十八甲，各添一字即能成该组全部乙，取并集仍成立。各组大小为 k 时，有 2ᵏ−1 种非空选择。将各组的一次多项式 1＋(2ᵏ−1)t 相乘即可按涉及甲数计数。只在原四组和原取法的 29 对内使用此式。
+- triple19 把碑字 <img src="../assets/type/1787C.png" width="29" height="28" align="absmiddle" alt="U+1787C"> 放在珠中三个字之前，按八个子集核验。兼静兼逆一栏同时要求满足旧谱原 29 对及钱文添出的一对。下限中只去掉三字全缓时的一组即可得其余各行下限。上限同遮所有应缓字，存解除限制前的供字次序。time19 各栏先见顺逆均用原 2,071 对，兼取静后的关系变化另见 late19_edges。契年试排两次，对应同一文书。
+- 表中空白依字段表示无此项、无材料或未得。术语“先”“后”分别按构形约束和所录文献分组理解。反切、释义、笔码与用例可以互校，不能一律当作彼此独立的证据。
+
+表 | 行数 | 内容
+---|---:|---
+[ring19](ring19.tsv) | 256 | 七字六十四法逐案放回全表，四种条件下的最少起字。
+[ring19_heads](ring19_heads.tsv) | 16 | 十六字各案及在六十四法和十六省字法中的入选次数。
+[ring19_locks](ring19_locks.tsv) | 8 | 八对最小互待组。
+[ring19_counts](ring19_counts.tsv) | 17 | 十六字各子集按预给字数计数。
+[ring19_summary](ring19_summary.tsv) | 12 | 四种条件的三档最少整字数。
+[ring19_outside](ring19_outside.tsv) | 16 | 每种条件共用的组外整字名单。
+[ring19_cert](ring19_cert.tsv) | 10,232 | 证明各档下限的不相交组。
+[ring19_steps](ring19_steps.tsv) | 4,096 | 十六字按各名单复得的轮次与供字。
+[burn19_cases](burn19_cases.tsv) | 5 | 十六字从圈外二字词各取一段的五个命中。
+[burn19_control](burn19_control.tsv) | 1 | 全表按词序取两首段且字头汉释与末供倒序。
+[burn19_heads](burn19_heads.tsv) | 18 | 十六字及烧、糊的形、音、笔码与传本定位。
+[burn19_order](burn19_order.tsv) | 409 | 增列烧糊一案后四百零九字的复得次序。
+[burn19_keys](burn19_keys.tsv) | 128 | 六字三十二法在四种条件下的上下限。
+[burn19_flip](burn19_flip.tsv) | 120 | 左右反置的一百二十对及双向词例。
+[unlock19](unlock19.tsv) | 48 | 去十六字以后，三种起法各自能给哪些段。
+[unlock19_heads](unlock19_heads.tsv) | 16 | 圈外所取与指定供字法逐字对照。
+[unlock19_keys](unlock19_keys.tsv) | 80 | 七个起字允许另拼时的轮次。
+[unlock19_path](unlock19_path.tsv) | 1,280 | 逐案逐字所取形段或指定供字。
+[unlock19_stock](unlock19_stock.tsv) | 4 | 岭字可以从四种起点另拼。
+[unlock19_tail](unlock19_tail.tsv) | 64 | 选形例补回圈外一字后写全的轮次。
+[role19](role19.tsv) | 39 | 三十九种整形复用、共切同音与须经。
+[role19_counts](role19_counts.tsv) | 30 | 遮去四百零九字后按形段检汉释。
+[role19_hits](role19_hits.tsv) | 95 | 含所查形段且汉释命中的字与出处组。
+[role19_pieces](role19_pieces.tsv) | 129 | 十种形段的共件字、四读及分类声母。
+[hard19_first](hard19_first.tsv) | 48 | 悟、幸与另四十七对近形字。
+[hard19_ends](hard19_ends.tsv) | 134 | 校正末件前后分形与旧笔码。
+[hard19_lines](hard19_lines.tsv) | 6 | 律令冬草三条索引及论语旁例。
+[hard19_trials](hard19_trials.tsv) | 312 | 一顶三列的可检字与候选词数。
+[hard19_one](hard19_one.tsv) | 45 | 唯一候选和其他有合音的词例。
+[hard19_cut](hard19_cut.tsv) | 3 | 二字词分给两端与顺倒合音的分母。
+[late19_options](late19_options.tsv) | 22 | 七字取件假设及各层的供者数。
+[late19_few](late19_few.tsv) | 40 | 限定以后所余的少数选项。
+[late19_carriers](late19_carriers.tsv) | 17 | 同一件分别联系声母与余音的十七例。
+[late19_detail](late19_detail.tsv) | 44 | 供字及对照字的四栏、笔码与切语。
+[late19_text](late19_text.tsv) | 25 | 七字词例与传本段内位置。
+[late19_forms](late19_forms.tsv) | 5 | 抄与回各异写和海的配合。
+[late19_cuts](late19_cuts.tsv) | 5 | 余六笔的五种分界及不同字对数。
+[late19_sound](late19_sound.tsv) | 18 | 声韵切分与分件取音的条件复核。
+[late19_ends](late19_ends.tsv) | 31 | 末段相关字的形义与笔码。
+[late19_reverse](late19_reverse.tsv) | 15 | 禁己或静后原案、改取及兼取的影响。
+[late19_edges](late19_edges.tsv) | 12 | 兼取静后可绕过的十二对。
+[reverse19](reverse19.tsv) | 29 | 二十九对逆见的最短路与暂缓取法。
+[reverse19_groups](reverse19_groups.tsv) | 18 | 迟见十八字单留与单撤的代价。
+[reverse19_cert](reverse19_cert.tsv) | 647 | 六百二十九个常闭组与十八个暂缓时的闭组。
+[reverse19_union](reverse19_union.tsv) | 18 | 同遮十八字，每组只补一字的复得情形。
+[reverse19_cores](reverse19_cores.tsv) | 112 | 仍迫使给足六百四十七字的最小约束子集。
+[reverse19_poly](reverse19_poly.tsv) | 19 | 以不同甲数统计所有逆见子集。
+[reverse19_single](reverse19_single.tsv) | 11,340 | 单留一组的十八份下限。
+[triple19](triple19.tsv) | 3 | 凉州碑副字先于掌珠三字的代价。
+[triple19_cases](triple19_cases.tsv) | 24 | 三字八种取舍的三套复验。
+[triple19_cert](triple19_cert.tsv) | 1,907 | 合禁时的独立下限。
+[triple19_path](triple19_path.tsv) | 509 | 副字及逆见各乙的前置供字逐步追踪。
+[early19](early19.tsv) | 3 | 钱文、印背、契内姓名的命中字数。
+[early19_at](early19_at.tsv) | 31 | 三件三十一格逐格校对。
+[early19_sources](early19_sources.tsv) | 5 | 五种资料的定位、散列和纪年取舍。
+[time19](time19.tsv) | 13 | 四组、钱印、月诗、两种契年和未见后置的起字数。
+[time19_at](time19_at.tsv) | 266 | 相关字的最早见组和起字地位。
+[time19_pairs](time19_pairs.tsv) | 812 | 沿用旧谱二千零七十一对，按各套分组辨先后。
+[time19_proof](time19_proof.tsv) | 9,507 | 十三次求解的闭组与入选字。
+
+### 复算第十九轮
+
+沿用第十八轮的本地材料。补充文件的名称、散列和取段见 [early19_sources](early19_sources.tsv)。来源及范围见[十八订稿补记](../NOTICE.md#十八订稿补记)。字库、转录和影印本等第三方输入须另备。下列命令默认重算并比对已发表的表，另加 `--write` 才改写。仅重建查字谱和附表页可直接运行最后一行。
+
+```shell
+python scripts/ring19.py --inputs ../tangut-inputs
+python scripts/unlock19.py --inputs ../tangut-inputs
+python scripts/burn19.py --inputs ../tangut-inputs
+python scripts/role19.py --inputs ../tangut-inputs
+python scripts/hard19.py --inputs ../tangut-inputs
+python scripts/late19.py --inputs ../tangut-inputs
+python scripts/early19.py --inputs ../tangut-inputs
+python scripts/reverse19.py --inputs ../tangut-inputs
+python scripts/time19.py --inputs ../tangut-inputs
+python scripts/triple19.py --inputs ../tangut-inputs
+python scripts/viewer.py
+```
+
+待仓内论文 HTML 的字体就绪，按打印样式、背景与 CSS 纸张打印，再以 `python scripts/pdf19.py 原始打印件.pdf 输出.pdf` 补署名、校正字符映射并核对各页西夏字。
+
 ## 第十八轮
 
 [八字考按](https://mangooding.github.io/tangut-atlas/tables.html#eighteenth) · [取形复验](https://mangooding.github.io/tangut-atlas/tables.html#hard18_hold) · [七组同切](https://mangooding.github.io/tangut-atlas/tables.html#family18_full) · [杂字列件](https://mangooding.github.io/tangut-atlas/tables.html#hand18_parts) · [异形下限](https://mangooding.github.io/tangut-atlas/tables.html#small18) · [起字先后](https://mangooding.github.io/tangut-atlas/tables.html#gate18_pairs)
