@@ -4,6 +4,99 @@
 
 所有 TSV 文件为 UTF-8，首行列名。西夏字为补充平面字符。按 Unicode 码点读，不可把 UTF-16 的代理项拆开。行数均不含表头。
 
+## 第十六轮
+
+[33 字考按](https://mangooding.github.io/tangut-atlas/tables.html#sixteenth) · [纯形逐轮](https://mangooding.github.io/tangut-atlas/tables.html#pieces16_order) · [单件字](https://mangooding.github.io/tangut-atlas/tables.html#role16_roots) · [原法逐轮](https://mangooding.github.io/tangut-atlas/tables.html#return16_order) · [合校字位](https://mangooding.github.io/tangut-atlas/tables.html#hand16_solo) · [草名两案](https://mangooding.github.io/tangut-atlas/tables.html#chain16)
+
+取 fifteenth 所有待证字。少 6 字、难 4 字、余 23 字互不重叠，前两组合为疑难。分别宽取 3、2、7 字。新案都列为待验证假说。供字栏按取用顺序连写，多种取法用空格分隔。四栏依次为李、龚、三宅、克氏。词号依原词表，从 1 起计。反切据录文，拟音栏的异同按原表字符串比较。词例取义依整词，不能把双字汉译直接逐字分配。
+
+### 怎样读四种推导
+
+- **从别的整字取件**。pieces16_local 暂以本字以外所有整字为供者，每个供者只取一个连续段，遍试分界，记录最少数和一例。0 表示未找到，含一件成字无法二分的情况。独见段的出处按十四订版本固定，以便复查原来的 355 字。一个例字的“独件”与“独见段”分别按单件和连续段统计。含有独件的 85 字在此条件下均无解。
+- **纯形对照**。把所有补案关掉。28 个单件整字先给，另给单件和连续双件，不给更长片段。每次从两个或三个不同出处各取一段，预给的段也算一个出处。字和以它命名的预给段只算同一出处。pieces16_supply 标明每个记号的实际内容。“字”表示已写出整字，“段”只用预给部分。单件以构件码位标识，双件以其出处字标识。纯形表只衡量组合能力。pieces16_mixed 另按原有的 655 种件并用第十五轮以前及该轮补案，不并入本次十二案。
+- **十四对为什么是下限**。全给单件还余 21 字。依 pieces16_pairs 分十四组。每组都在组外字全给的条件下验证无法写出第一个字。任何能使本组开头的双件须在本组某字中相邻，十四组的相邻双件集合互不相交。再从各组选一对同时演算，确能写出全部字。因此在只许单件整字、单件和双件作输入且不许增加别的整字的模型中，十四对为恰可达到的下限。局部试验的“全组成”只指组外全给，不保证任意十四对都能互配。
+- **原法及分组**。gate16 是整字起步的主谱。限两源连续取件，另可使用已列供字的补案。gate16_pairs 去传递为 1 才是直接关系。gate16_order 按瓜州、凉州碑、木牌、掌中珠分组，四组未见者可以先用。return16 只试固定一份最少名单，每个出处至多留一段，须写回原字。分组、固定名单、允许任意三取的结果不得混读。
+
+### 书证与反例
+
+《新集锦合辞》的正文用合校本计联和格。date16 的“合校假设”把合校正文整批排到 1187 年，只作对照，不推定底本每一字的年代。date16_links 的组号从 1 起，随“取法”改变。chain16 保持相同的省中规则，只把草名案的一位供者换成碑先见的同音同切字。所列轮次为阶段内轮次，未换供者的主谱仍保留四个新增逆例。role16_mean 中“同词复见本件”为 1 表示同词还可从别字或重写的原字找到该件，不能单凭此词把意义归给所考字。
+
+表 | 行数 | 内容
+---|---:|---
+[sixteenth](sixteenth.tsv) | 33 | 余下三十三字取形、书证及未取理由。
+[sixteenth_order](sixteenth_order.tsv) | 409 | 四百零九字在三种取舍下的轮次。
+[sixteenth_cycles](sixteenth_cycles.tsv) | 3 | 互待的十四字与最少起步数。
+[sixteenth_keys](sixteenth_keys.tsv) | 64 | 每种取法最少起步的全部选择。
+[rare16_cases](rare16_cases.tsv) | 3 | 六个少证字中的三项宽取。
+[rare16_notes](rare16_notes.tsv) | 6 | 少证六字考按。
+[rare16_scan](rare16_scan.tsv) | 11 | 分界、相邻字序与段内位置。
+[rare16_at](rare16_at.tsv) | 13 | 相邻字序在传本中的位置。
+[rare16_links](rare16_links.tsv) | 2 | 两词共字的竞争例。
+[rare16_insert](rare16_insert.tsv) | 131 | 双字词的首字嵌入次字局部。
+[rare16_luck](rare16_luck.tsv) | 10 | 以大幸的上字作取音反例。
+[rare16_tail](rare16_tail.tsv) | 2 | 两种末件的韵调可配范围。
+[other16_notes](other16_notes.tsv) | 27 | 其余二十七字的取舍。
+[other16_cases](other16_cases.tsv) | 9 | 九项宽取的切口和限制。
+[other16_test](other16_test.tsv) | 13 | 反切、三取、省形的全表对照。
+[other16_matches](other16_matches.tsv) | 14 | 取笔位置与音参字。
+[other16_orders](other16_orders.tsv) | 6 | 切字换遍六序的命中字。
+[hand16](hand16.tsv) | 8 | 合校本及写本、刻印材料的取样范围。
+[hand16_at](hand16_at.tsv) | 256 | 逐字所在联、句、列及位置。
+[hand16_solo](hand16_solo.tsv) | 355 | 三百五十五个出处在锦合辞和别本的字位。
+[hand16_cross](hand16_cross.tsv) | 5 | 锦合辞上下两句互换位置的字。
+[hand16_sound](hand16_sound.tsv) | 14 | 山嘴沟缘起偈与居庸关异本。
+[hand16_sources](hand16_sources.tsv) | 3 | 三份网页的选段和散列。
+[pieces16](pieces16.tsv) | 11 | 输入形段和允许的供形方法逐项比较。
+[pieces16_local](pieces16_local.tsv) | 5,989 | 只从别的整字取段最少要几字。
+[pieces16_unique](pieces16_unique.tsv) | 355 | 独见段分类、同时替换及写回。
+[pieces16_pairs](pieces16_pairs.tsv) | 57 | 十四组的全部相邻双件逐项检验。
+[pieces16_supply](pieces16_supply.tsv) | 674 | 纯形和兼用前案的两份输入。
+[pieces16_order](pieces16_order.tsv) | 5,989 | 停用补案的纯形对照逐轮记录。
+[pieces16_mixed](pieces16_mixed.tsv) | 5,989 | 用前版六百五十五种件兼许补案。
+[role16_roots](role16_roots.tsv) | 28 | 二十八个单件字的同音、同切者。
+[role16_sound](role16_sound.tsv) | 19 | 单件字同音的十九对。
+[role16_mean](role16_mean.tsv) | 134 | 六个构件的汉译用字及同词复见标记。
+[role16_at](role16_at.tsv) | 30 | 重点字的四栏、反切及词号。
+[role16_frames](role16_frames.tsv) | 219 | 排除最多共同后件后的参照字。
+[role16_parts](role16_parts.tsv) | 11 | 同切诸字按构件长短分查。
+[gate16](gate16.tsv) | 5,989 | 十五订谱的全部起点地位与依赖。
+[gate16_blocks](gate16_blocks.tsv) | 637 | 六百三十七个互不相交的必取组。
+[gate16_proof](gate16_proof.tsv) | 186 | 等于下限的各组整字实例。
+[gate16_all](gate16_all.tsv) | 4,334 | 各项依赖与最初可免例。
+[gate16_all_steps](gate16_all_steps.tsv) | 186 | 逐步排除非必要关系的界限。
+[gate16_pairs](gate16_pairs.tsv) | 1,926 | 两订谱的依赖及书证先后。
+[gate16_joint](gate16_joint.tsv) | 60 | 原六十项合禁的复核。
+[gate16_dated](gate16_dated.tsv) | 652 | 依原四组先见取字的下限证明。
+[gate16_order](gate16_order.tsv) | 5,989 | 按原四组先见写出的逐字取形。
+[return16](return16.tsv) | 20 | 撤六段、补整字及逐案撤去的影响。
+[return16_seed](return16_seed.tsv) | 637 | 固定六百三十七个出处后的整字和形段。
+[return16_order](return16_order.tsv) | 5,989 | 六十九整字和五百六十八段的推演。
+[date16](date16.tsv) | 7 | 七种书证和临时取法的试算。
+[date16_links](date16_links.tsv) | 551 | 分组可比的依赖字对及顺逆。
+[date16_proof](date16_proof.tsv) | 4,566 | 每种次序的互不相交字组。
+[chain16](chain16.tsv) | 24 | 同切供者互换后的三种试验。
+[chain16_donors](chain16_donors.tsv) | 4 | 草名下字的四种可比来源。
+[chain16_order](chain16_order.tsv) | 5,989 | 换供者、用十段及五组三取的逐字记录。
+[chain16_proof](chain16_proof.tsv) | 1,930 | 换供者后各项下限和达到下限的取字。
+
+### 复算第十六轮
+
+原始输入沿用前版，新增三份网页见 [来源和取段](../NOTICE.md#十五订稿补记) 与 [散列](hand16_sources.tsv)。按下列次序从仓库根目录运行。默认核对表格，加入 `--write` 才写表。只复算 409 字的组内循环可运行 sixteenth.py。viewer.py 用公开表生成查字页与附表页，会直接写回两个 HTML 文件。新轮脚本依赖旧表，请保留已发布的原始表名。
+
+```shell
+python scripts/rare16.py --inputs ../tangut-inputs
+python scripts/other16.py --inputs ../tangut-inputs
+python scripts/pieces16.py --inputs ../tangut-inputs
+python scripts/sixteenth.py
+python scripts/hand16.py --inputs ../tangut-inputs
+python scripts/role16.py --inputs ../tangut-inputs
+python scripts/gate16.py --inputs ../tangut-inputs
+python scripts/return16.py --inputs ../tangut-inputs
+python scripts/date16.py --inputs ../tangut-inputs
+python scripts/chain16.py --inputs ../tangut-inputs
+python scripts/viewer.py
+```
+
 ## 第十五轮
 
 [46 字逐案](https://mangooding.github.io/tangut-atlas/tables.html#fifteenth) · [起字下限](https://mangooding.github.io/tangut-atlas/tables.html#gate15) · [试换形段](https://mangooding.github.io/tangut-atlas/tables.html#reduce15) · [三取再省](https://mangooding.github.io/tangut-atlas/tables.html#three15_reverse) · [六种条件](https://mangooding.github.io/tangut-atlas/tables.html#date15)

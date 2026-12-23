@@ -11,7 +11,7 @@ from fifteenth import fresh
 P={(t['甲'],t['乙'])for t in read('gate14_pairs') if t['十三订']=='1'}
 B={x for x in U if G[x]['今有牵连无式']=='1'}
 
-def revised(z,ops):
+def revised(z,ops,*,basis=False):
     from loss11 import W,D,R
     from minimum import lower,positions,expand
     ix=index(z)
@@ -56,6 +56,8 @@ def revised(z,ops):
         b,=[v for v in blocks.values()if x in v]
         starts.append(starts[0]-b|{x})
     assert sum(len(b) for b in blocks.values())==len(set.union(*blocks.values()))
+    if basis:
+        return blocks,extra,starts
     state=positions(blocks,extra,starts)
     run=[]
     for i,w in enumerate(starts,1):

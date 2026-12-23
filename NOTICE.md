@@ -93,3 +93,10 @@
 - 韩小忙《西夏文词典》世俗文献部分第八卷（2021），第 1 页，[文字预览](https://dokumen.pub/8-l-5467251.html)，检索 L.1334。预览混栏。按引文在《文海》的位置核对反切，未据识别结果转录西夏字或校定原版字句。汉文句位和限制见 [rare15_luck](data/rare15_luck.tsv)。
 - Andrew West，[Golden Guide](https://www.babelstone.co.uk/Tangut/Golden-Guide.html)、[Grains of Gold](https://babelstone.co.uk/Blog/2015/05/grains-of-gold.html)、[2019 年所录印背](https://www.babelstone.co.uk/Twitter/Archive_2019.html#Status_1173234756781318144)，依次存作 gold15.html、hand15.html、seal15.html。第三项只用年款入纪年试验。元德二年一印原释疑伪，未用。
 - [tinbreaker/tangut-text 固定版本](https://github.com/tinbreaker/tangut-text/tree/820fe592c8c0b1512867c70e5c84395a042667f3)《新集碎金置掌文》《佛为海龙王说法印经》两份录文，依次取原始文本为 ms15_1.txt、ms15_2.txt。参 [Andrew West 经文目录与录文](https://www.babelstone.co.uk/Tangut/DragonKing.html)。整理本重复收录同一材料不增加独立见证。所用文本及网页散列列在 [hand15_sources](data/hand15_sources.tsv)，按 UTF-8 去开头 BOM，换行统一为 LF，去首尾空白，取 SHA-256。网页如经更新，须对照所用版本。仓库不附第三方全文。
+
+## 十五订稿补记
+
+- 关于独立成字的形、形符、声符和衍生关系，参龚煌城，[《西夏文的意符与声符及其衍生过程》](https://www1.ihp.sinica.edu.tw/Publications/Bulletin/161/Article/722)，1985 年，719–758 页。按前版合编、韵表、古今文字集成、掌中珠与综合录文取例。幸字参韩小忙词典第八卷第 1 页文字预览，详上版说明。原版页面尚未核验，推音试验仅用于排查。
+- [《新集锦合辞》合校录文](https://wikisource.org/w/index.php?oldid=1021341) 取固定修订为 hand16pro.html。俄藏唐 35/1，旧号 765，另参英藏 Or.12380/1841。正文以 364 联为单位，合校补字不径系于刊年。原文未随项目重刊。
+- Andrew West，[山嘴沟材料及《缘起》偈对读](https://www.babelstone.co.uk/Blog/2020/07/shanzuigou.html) 表一、表二存源网页为 hand16shan.html。[山嘴沟清单释读](https://www.babelstone.co.uk/Bluesky/Tangut.html#Post_3lcvnccw5ss2i) 存网页为 hand16blue.html。依录文核查，无意替代原件的古文字学鉴定。
+- 新增的三个文件按 [hand16.py](scripts/hand16.py) 中 load 函数选择文字，各段以 LF 相接，不留尾换行。取 UTF-8 后的 SHA-256，详 [hand16_sources.tsv](data/hand16_sources.tsv)。附表提供字位、比对数据与必要短例。文字、网页、字典及原图的权利归各自权利人。

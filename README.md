@@ -10,6 +10,20 @@
 
 论文[《西夏文构形回推的证据与限度》](paper/tangut.pdf)以 90 条已有说解检验这一办法，另考察 409 个待考字。“浊”的解释已见龚煌城 1982 年论文第 174 页。值得追问的还有一个相反的例子，程序给“蜂”找到了另一个同样可以译成“虫”的字，字形和汉译都合，却引错了字。
 
+## 十五订稿 v1.15.0
+
+[33 字考按](https://mangooding.github.io/tangut-atlas/tables.html#sixteenth) · [幸的候选音](https://mangooding.github.io/tangut-atlas/tables.html#rare16_luck) · [355 个独见段](https://mangooding.github.io/tangut-atlas/tables.html#pieces16_unique) · [28 个单件字](https://mangooding.github.io/tangut-atlas/tables.html#role16_roots) · [按书证排次](https://mangooding.github.io/tangut-atlas/tables.html#gate16_order) · [草名换件](https://mangooding.github.io/tangut-atlas/tables.html#chain16)
+
+“配” <img src="assets/type/1823B.png" width="29" height="28" align="absmiddle" alt="U+1823B"> 有两组反切。乙上、甲上、甲下各取一段，所得笔码依次是 BAA、EAA、EABF。《文海》和《同音》释语中有三字，倒过来取，恰好在相同的两处分开。两路都能检验的 722 字中，按这个次序只有“配”字合形。换遍三切字的六种次序，另有一字在别的次序下相合。取法从例子中得来，尚待新材料检验。[两路取笔](https://mangooding.github.io/tangut-atlas/tables.html#other16_matches) · [六序对照](https://mangooding.github.io/tangut-atlas/tables.html#other16_orders)
+
+- **复核 33 字，新增 12 个宽取案，21 字待证。** 10 个疑难字余 5 个，内含少证字 3 个。409 字累计有 388 案。以“悟”取声、以“幸”的异末取韵，连“大幸”的“大”都能配入。“幸”仍缺确读。
+- **355 段中，85 段含有别字所无的单件。** 另 270 段只在连写时独见。若其余整字都可先用，60 字可由两个别字供形，201 字需三个，9 字需四个。[逐字分界](https://mangooding.github.io/tangut-atlas/tables.html#pieces16_local)
+- **撤去全部补案，单查字形。** 给定 28 个单件整字、632 个单件、14 个双件，允许两个或三个不同出处供形，四轮写足 5,989 字。十四组互不共用相邻双件，每组须另给一对。这套对照使用了全部 687 种构件，不能据此认定初创时只有 28 字。[给定材料](https://mangooding.github.io/tangut-atlas/tables.html#pieces16_supply) · [双件下限](https://mangooding.github.io/tangut-atlas/tables.html#pieces16_pairs) · [逐轮演算](https://mangooding.github.io/tangut-atlas/tables.html#pieces16_order)
+- **沿用原规则并纳入十二案，最少给 637 整字。** 固定其中一份名单再试换段，69 整字与 568 段可写全。允许多留一处，68 整字加 570 段也能写全。[撤案检验](https://mangooding.github.io/tangut-atlas/tables.html#return16) · [短段写回](https://mangooding.github.io/tangut-atlas/tables.html#return16_order)
+- 新增的四对逆见同经草名下字 <img src="assets/type/17EE0.png" width="29" height="28" align="absmiddle" alt="U+17EE0">。用凉州碑先见的同音同切字换去后见的“荑”字，四条路径可一同改排，代价是失去原来植物义的支持。另核《新集锦合辞》合校本与山嘴沟草书，区分原本年代和录文字位。[两案先后](https://mangooding.github.io/tangut-atlas/tables.html#chain16_order) · [写本](https://mangooding.github.io/tangut-atlas/tables.html#hand16)
+
+万彬《西夏文构形回推的证据与限度》十五订稿共 193 页，新增[第 173 至 185 页](https://mangooding.github.io/tangut-atlas/paper/tangut.pdf#page=173)。查字谱新增“十六考”“独见段”“单件字”“纯形”“今谱”。[55 张新表及复算步骤](data/README.md#第十六轮)。以下为历次修订记录。
+
 ## 十四订稿 v1.14.0
 
 [46 字逐案](https://mangooding.github.io/tangut-atlas/tables.html#fifteenth) · [幸的读音](https://mangooding.github.io/tangut-atlas/tables.html#rare15_luck) · [《碎金》残页](https://mangooding.github.io/tangut-atlas/tables.html#hand15_pieces) · [整字与形段](https://mangooding.github.io/tangut-atlas/tables.html#reduce15_seed) · [逐字取件](https://mangooding.github.io/tangut-atlas/tables.html#reduce15_order) · [四组先见](https://mangooding.github.io/tangut-atlas/tables.html#gate15_order)
@@ -405,7 +419,7 @@ python scripts/viewer.py
 
 [历史程序](legacy/README.md)保存字形分析、文献配准、校读与旧版字谱的生成过程。含私人校读底稿、受限影印件、整部第三方转录和释义的本地合订网页不随库发布。部分早期人工底表只有字段说明及指纹，完整复刻旧网页仍需自备。公开版字谱、论文和上述主分析不依赖这些底表。
 
-> 万彬，2026，《西夏文构形回推的证据与限度——以〈文海〉九十条拆字说解与四百零九个待考字为中心》，《西夏文造字谱》十四订稿，v1.14.0。
+> 万彬，2026，《西夏文构形回推的证据与限度——以〈文海〉九十条拆字说解与四百零九个待考字为中心》，《西夏文造字谱》十五订稿，v1.15.0。
 
 [引用元数据](CITATION.cff) · [代码 MIT](LICENSE) · [论文、原创图表及研究编排 CC BY 4.0，第三方材料另见说明](NOTICE.md)
 

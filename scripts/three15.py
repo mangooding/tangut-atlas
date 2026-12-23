@@ -17,7 +17,7 @@ def pieces(z,y):
     t=z[y]
     return [t[:1],t[1:-1],t[-1:]]
 
-def chronological(z,seed,ten,tri,reverse):
+def chronological(z,seed,ten,tri,reverse,*,rules=O):
     m=phases()
     got={}
     out=[]
@@ -42,7 +42,7 @@ def chronological(z,seed,ten,tri,reverse):
                         else:assert got[v]<(i,k) and q in z[v]
                 elif kind=='试省':
                     assert z[x] in z[src]and got[src]<(i,k)
-                elif kind=='补案':assert src in O[x]and all(got[c]<(i,k)for c in src)
+                elif kind=='补案':assert src in rules[x]and all(got[c]<(i,k)for c in src)
                 else:assert x in seed
                 got[x]=(i,k)
                 add(x,z[x],'字')
@@ -62,7 +62,7 @@ def chronological(z,seed,ten,tri,reverse):
                         front[x]=('连续',u+v,t[:j]+' '+t[j:],a[u]+b[v])
                         break
                 else:
-                    v=next((q for q in O.get(x,())if set(q)<=got.keys()),None)
+                    v=next((q for q in rules.get(x,())if set(q)<=got.keys()),None)
                     if v:front[x]=('补案',v,'','')
                     elif x in tri and set(tri[x])<=got.keys():
                         front[x]=('试三取',tri[x],' '.join(pieces(z,x)),'字字字')
