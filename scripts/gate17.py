@@ -12,7 +12,7 @@ S={x for x in U if G[x]['例一起字']}
 P={(t['甲'],t['乙'])for t in read('gate16_pairs') if t['十五订']=='1'}
 B={x for x in U if G[x]['今有牵连无式']=='1'}
 
-def again(z,ops):
+def again(z,ops,*,basis=False):
     blocks,extra,starts=oldbasis(z,O,basis=True)
     ix=index(z)
     ok=closed_inputs(z,ops,ix)
@@ -22,6 +22,7 @@ def again(z,ops):
     extra=[b for b in extra if all(not ok(x,b)for x in b)]
     for b in [*blocks.values(),*extra]:lower(b,z,ix,ops)
     starts=list(map(set,dict.fromkeys(frozenset(w-removed)for w in starts)))
+    if basis:return blocks,extra,starts
     state=positions(blocks,extra,starts)
     run=[]
     parts={x:segments(s) for x,s in z.items()}

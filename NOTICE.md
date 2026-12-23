@@ -111,3 +111,10 @@
 ### 论文导出
 
 论文的 HTML 和随库字体是排印底稿。用 Chromium 依 CSS 纸张尺寸打印，保留背景，关闭浏览器页眉页脚。若需复核本版 PDF，可安装 pypdf 后运行 `python scripts/pdf17.py print.pdf checked.pdf`，两个路径须不同。脚本仅在西夏字体的两字连续映射跨越 UTF-16 低代理项末端时拆分映射，修复本版 U+17400 的复制与检索，并按页核对字形所对应的码位。
+
+## 十七订稿补记
+
+- 按 Andrew West, [An introduction to the Tangut Homonyms](https://www.babelstone.co.uk/Publications/JCWS_2018_3.pdf), Journal of Chinese Writing Systems 2(3), 2018, pp. 198–199 表二与 [WG2 N4957 表一](https://www.unicode.org/wg2/docs/n4957-TangutComponents.pdf)核对《择要常传同名杂字》第四、五叶。两者同据一书，合为一证。230 目包括头、左、中、右、整字为旁以及末附四件。西夏文原书没有逐一指示创字来源。年代讨论见 West 2018, p. 196。字头 0556 与 1334 另核 [Radical Index to Li Fanwen’s Tangut Dictionary，第 157 面](https://www.babelstone.co.uk/Tangut/XHZD_Index.pdf#page=157)，仅据书号查音栏。
+- 俄藏唐 22／1 末叶据 Andrew West, [One to Ten in Tangut and Flute](https://www.babelstone.co.uk/Blog/2012/12/one-to-ten-in-tangut-and-flute.html)。1173 年只系第 39a 叶年款首五字，谱侧十格另列，不据此给全书定年。
+- 异写据魏安 [Tangut Character Variants](https://www.babelstone.co.uk/Fonts/Tangut_Variants.html)。F0556 所引英藏 Or.12380/3875 的写本背景参崔紅芬著、松森秀幸訳 [イギリス所蔵の西夏語『佛頂心大陀羅尼経』の翻訳・解釈と関連する諸問題](https://toyo.repo.nii.ac.jp/record/12987/files/higashiasiabukkyou8_211-265.pdf#page=8)，页 217–218。本文未将该异写系于特定写手。F04DA、F04FA 的 Homonyms 位置与《同音》新旧索引须分开。
+- 字头、声韵及汉释检字沿用前述 tinbreaker 数据，取原始条目中与论证有关的字位、释义片段及本文统计。词序、各切字、《和坛记》分格等沿用原项目。字形对照继续用 [N4522](https://www.unicode.org/wg2/docs/n4522.pdf) 及 Unicode 字表，分辨拟编位与今码。未将第三方原件、整书转录或本地资料缓存纳入项目许可。

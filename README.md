@@ -10,6 +10,22 @@
 
 论文[《西夏文构形回推的证据与限度》](paper/tangut.pdf)以 90 条已有说解检验这一办法，另考察 409 个待考字。“浊”的解释已见龚煌城 1982 年论文第 174 页。值得追问的还有一个相反的例子，程序给“蜂”找到了另一个同样可以译成“虫”的字，字形和汉译都合，却引错了字。
 
+## 十七订稿 v1.17.0
+
+万彬《西夏文构形回推的证据与限度》共 218 页，新增[第 199 至 210 页](https://mangooding.github.io/tangut-atlas/paper/tangut.pdf#page=199)。[查八字](https://mangooding.github.io/tangut-atlas/tables.html#eighteenth) · [幸的读音](https://mangooding.github.io/tangut-atlas/tables.html#hard18_front) · [同切与换件](https://mangooding.github.io/tangut-atlas/tables.html#family18_full) · [二十八个单件字](https://mangooding.github.io/tangut-atlas/tables.html#root18) · [瓜州残款](https://mangooding.github.io/tangut-atlas/tables.html#root18_path)
+
+**<img src="assets/type/17026.png" width="29" height="28" align="absmiddle" alt="U+17026"> 的下三列能各找一处原位例字。** 《择要常传同名杂字》分别以“冷”“知”“草”示件。取左、中、右，再覆一横，得 <img src="assets/type/17026.png" width="29" height="28" align="absmiddle" alt="U+17026">。撤掉专给的双件后，其余 5,988 字照旧写成，另试三案均可补回本字。[逐案复演](https://mangooding.github.io/tangut-atlas/tables.html#hard18_hold)与[撤去例字的义证](https://mangooding.github.io/tangut-atlas/tables.html#family18_position)分列。仍缺直接释读。“幸”也不能据“悟”补音。
+
+**409 字都有取件试案。** 最后 8 字均列宽取。只依各条指定的供字，393 字可依次写成，16 字互待，另给 7 字可通，有 64 种最少给法。[专用谱](https://mangooding.github.io/tangut-atlas/tables.html#eighteenth_order)保留这批未决的循环。
+
+**同一批字，三种问题。**
+
+- [整字起步](https://mangooding.github.io/tangut-atlas/tables.html#gate18)兼许一般分取和全部试案。最少 629 字，其中 357 字在每份最少名单中都要给。全谱共有 2,071 对须经关系。
+- [先见次序](https://mangooding.github.io/tangut-atlas/tables.html#date18)按瓜州、凉州碑、木牌和《掌中珠》分组，至少 647 字。可比的 69 对里，40 对顺见，29 对逆见。残款中的“乐”可换八种起法。依纪年和月诗正文细分，需 668 字。
+- [只论形体](https://mangooding.github.io/tangut-atlas/tables.html#small18_order)停用补案，选取 200 个异写，给 28 个整字、602 个单件和 9 个双件，四轮及于全表。异写来自不同传本，这份演算不能充作造字年表。
+
+[在线查字谱](https://mangooding.github.io/tangut-atlas/)新增“十八考”“两端换件”“整作旁”“选形”“今谱”。前各轮保留该轮的数字。表格、原书位置和[复算命令](data/README.md#第十八轮)随文公布。
+
 ## 十六订稿 v1.16.0
 
 [21 字逐案考按](https://mangooding.github.io/tangut-atlas/tables.html#seventeenth) · [“幸”字音证](https://mangooding.github.io/tangut-atlas/tables.html#hard17_luck) · [同切的四组字](https://mangooding.github.io/tangut-atlas/tables.html#family17_heads) · [分层取形](https://mangooding.github.io/tangut-atlas/tables.html#frames17_order) · [碑与月诗](https://mangooding.github.io/tangut-atlas/tables.html#roots17_insect) · [取件次序](https://mangooding.github.io/tangut-atlas/tables.html#gate17_order)
@@ -432,7 +448,7 @@ python scripts/viewer.py
 
 [历史程序](legacy/README.md)保存字形分析、文献配准、校读与旧版字谱的生成过程。含私人校读底稿、受限影印件、整部第三方转录和释义的本地合订网页不随库发布。部分早期人工底表只有字段说明及指纹，完整复刻旧网页仍需自备。公开版字谱、论文和上述主分析不依赖这些底表。
 
-> 万彬，2026，《西夏文构形回推的证据与限度——以〈文海〉九十条拆字说解与四百零九个待考字为中心》，《西夏文造字谱》十六订稿，v1.16.0。
+> 万彬，2026，《西夏文构形回推的证据与限度——以〈文海〉九十条拆字说解与四百零九个待考字为中心》，《西夏文造字谱》十七订稿，v1.17.0。
 
 [引用元数据](CITATION.cff) · [代码 MIT](LICENSE) · [论文、原创图表及研究编排 CC BY 4.0，第三方材料另见说明](NOTICE.md)
 

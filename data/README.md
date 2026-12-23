@@ -4,6 +4,101 @@
 
 所有 TSV 文件为 UTF-8，首行列名。西夏字为补充平面字符。按 Unicode 码点读，不可把 UTF-16 的代理项拆开。行数均不含表头。
 
+## 第十八轮
+
+[八字考按](https://mangooding.github.io/tangut-atlas/tables.html#eighteenth) · [取形复验](https://mangooding.github.io/tangut-atlas/tables.html#hard18_hold) · [七组同切](https://mangooding.github.io/tangut-atlas/tables.html#family18_full) · [杂字列件](https://mangooding.github.io/tangut-atlas/tables.html#hand18_parts) · [异形下限](https://mangooding.github.io/tangut-atlas/tables.html#small18) · [起字先后](https://mangooding.github.io/tangut-atlas/tables.html#gate18_pairs)
+
+- **个案。** 八字都是事后拟出的宽取。词号沿用原表次序。<img src="../assets/type/17026.png" width="29" height="28" align="absmiddle" alt="U+17026"> 甲丙按笔段并调整横画所盖范围，乙依今形三列补一横。hard18_hold 将标以本字的双件分为两个单件，再分别开放一条取法。三案共享证据。<img src="../assets/type/184E7.png" width="29" height="28" align="absmiddle" alt="U+184E7"> 的调值 0、问号和空值均不当作读音。
+- **切语。** 前两栏依次为李、龚，后两栏同前稿。直拼用 bridges.partition，不把异写或记号差别擅改为同音。上字取声母，下字取余音，未写声母的 er4 在另表单列。family18_hits 要求框内至少三字共切、四栏各同，不要求同框各字全同。family18_full 要求全同。框保留构形运算符，换位按末端件在构形描述中的次序。旧同类按旧版声母和小类，新同类按新版同音编号。李号见原字表。表中异号是字形资料内号。
+- **释文。** family18_gloss 只检汉释所含字样，含件和其余分开。family18_position 去掉本字和四个例字，另去成对【】内文，按任位、相同列位、末层三列、无顶三列复查。较宽的同列一项只识别描述中可直接定位的连续终端件。检得字样不等于属于同一义类。例字据魏安所排次序，杂字部类和例字的实际列位分别记载。
+- **异形。** small18 的最小值先求单件种数，固定通行的二十八个单件字，不许其余字降成一件。给段限单件或相邻双件，整字成后可以提供任一连续段。选用至少两处、至多三处不同来源。九双件下限以 648 种件为条件。639 是一例的给项数。small18_order 的出处逐字对应方法栏的字或段，双件以所涉字标记。此例不调用任何宽取。
+- **先后。** gate18 仍用通行构件序，补案作为供字条件整条纳入，含仅适于异写者。例一等 186 例用来证明可换范围。另有不交组下限和逐字禁用检验。须经仅指不限制书证时从最少名单出发的必要次序。date18 允许末组未见者提前使用。四组之外依次加入 1173 笛谱款、1185 月诗、1188《同义》题记。1175 印背未再添字。合校假设及十段等为对照。root18_swap 只换固定名单内的一处，首阻组空白表示全通。瓜州阶段生成的字未必见于瓜州原件。
+
+表 | 行数 | 内容
+---|---:|---
+[eighteenth](eighteenth.tsv) | 8 | 本轮八字的字形、音证、供字和考按。
+[eighteenth_cycles](eighteenth_cycles.tsv) | 3 | 专用试案中互待的十六字和共同次序。
+[eighteenth_keys](eighteenth_keys.tsv) | 192 | 从互待组另给七字的选法。
+[eighteenth_order](eighteenth_order.tsv) | 409 | 原四百零九字在三种取舍下的轮次。
+[hard18_cases](hard18_cases.tsv) | 1 | <img src="../assets/type/17026.png" width="29" height="28" align="absmiddle" alt="U+17026"> 的三案及所缺。
+[hard18_notes](hard18_notes.tsv) | 1 | <img src="../assets/type/17026.png" width="29" height="28" align="absmiddle" alt="U+17026"> 前稿与本稿差别。
+[hard18_source](hard18_source.tsv) | 5 | 核对 N4522 拟位、书号及今码。
+[hard18_trial](hard18_trial.tsv) | 3 | 三条取笔或取件路径。
+[hard18_test](hard18_test.tsv) | 16 | 二字词、笔序和末对倒置的分母。
+[hard18_hold](hard18_hold.tsv) | 4 | 单撤双件及逐案复得原字。
+[hard18_front](hard18_front.tsv) | 7 | 罕见共首两列、三列的七对。
+[hard18_pair](hard18_pair.tsv) | 2 | 放宽首件范围的音类对照。
+[hard18_luck](hard18_luck.tsv) | 194 | 幸与悟及各对照字的形音。
+[hard18_filter](hard18_filter.tsv) | 9 | 末件分法、声韵调可核数。
+[lex18_cases](lex18_cases.tsv) | 7 | 其余七字各案及限制。
+[lex18_notes](lex18_notes.tsv) | 7 | 七字按语。
+[lex18_hits](lex18_hits.tsv) | 61 | 对照命中及取件出处。
+[lex18_readings](lex18_readings.tsv) | 29 | 字头、同词字与切字的音义比对。
+[lex18_test](lex18_test.tsv) | 16 | 七案的十六项事后检验。
+[hand18_count](hand18_count.tsv) | 4 | 杂字各部列件对读。
+[hand18_compare](hand18_compare.tsv) | 4 | 各形逐层筛例。
+[hand18_heads](hand18_heads.tsv) | 72 | 所考各形和异写的逐件照应。
+[hand18_parts](hand18_parts.tsv) | 56 | 直接相关的列件、例字、格号和分歧。
+[hand18_whole](hand18_whole.tsv) | 49 | 整字作旁三十八字与二十八个单件字的并集。
+[hand18_trials](hand18_trials.tsv) | 16 | 一顶三列字和重点字的逐件对读。
+[hand18_flute](hand18_flute.tsv) | 15 | 笛谱年款与谱侧数字分列。
+[hand18_sources](hand18_sources.tsv) | 3 | 魏安两种整理、末叶与取段校验。
+[family18_heads](family18_heads.tsv) | 14 | 四组十四字新旧同音及韵类。
+[family18_join](family18_join.tsv) | 32 | 四组共同的切语，每条分四栏拼读。
+[family18_zero](family18_zero.tsv) | 2 | 三宅栏元音起首的下字另试。
+[family18_forms](family18_forms.tsv) | 6 | 原四组另写及其出处。
+[family18_more](family18_more.tsv) | 4 | 改用异写所见同框字，按对应写法列行。
+[family18_slots](family18_slots.tsv) | 3 | 三种换件位置的样本与命中数。
+[family18_hits](family18_hits.tsv) | 33 | 每框内至少三字共切且四栏同音，保留同框余字数。
+[family18_full](family18_full.tsv) | 24 | 全框皆同切同音的七组二十四字。
+[family18_swap](family18_swap.tsv) | 3 | 三种替换在其余各件不变时有多少异写。
+[family18_gloss](family18_gloss.tsv) | 32 | 按汉释字样查含件与不含件两组。
+[family18_grass](family18_grass.tsv) | 70 | 从草件且释文有草的字。
+[family18_position](family18_position.tsv) | 12 | 撤去五字，分位置检释义和新同音小类。
+[small18](small18.tsv) | 3 | 三种异写范围下构件种数的最小值。
+[small18_blocks](small18_blocks.tsv) | 10 | 至少须给一段的九组与异写分支。
+[small18_choices](small18_choices.tsv) | 128 | 达到形种下限的全部选集相对必用部分所添八件。
+[small18_forms](small18_forms.tsv) | 200 | 一例选取的二百个异写、编号及出处。
+[small18_must](small18_must.tsv) | 640 | 必用单件与迫使它入选的字。
+[small18_need](small18_need.tsv) | 22 | 尚不能用必用件拼全的二十二字。
+[small18_order](small18_order.tsv) | 5,989 | 四轮选形、出处和所取各段。
+[small18_supply](small18_supply.tsv) | 639 | 二十八整字、六百零二单件、九双件。
+[gate18](gate18.tsv) | 5,989 | 全谱取件依赖、最少起字地位和试演层次。
+[gate18_all](gate18_all.tsv) | 4,445 | 同禁一字的上下限及排除见证。
+[gate18_all_steps](gate18_all_steps.tsv) | 186 | 随名单逐次缩小的须经关系范围。
+[gate18_blocks](gate18_blocks.tsv) | 629 | 互不相交的六百二十九组。
+[gate18_proof](gate18_proof.tsv) | 186 | 达到下限的各份举例相对于旧例一的改动。
+[gate18_joint](gate18_joint.tsv) | 60 | 六十组合禁关系再核。
+[gate18_dated](gate18_dated.tsv) | 647 | 依四组先见的六百四十七个不交组。
+[gate18_order](gate18_order.tsv) | 5,989 | 依四组先见的一份完整顺序。
+[gate18_pairs](gate18_pairs.tsv) | 2,071 | 十六订与十七订的须经关系和先见顺逆。
+[date18](date18.tsv) | 9 | 九项先见条件及上、下限。
+[date18_links](date18_links.tsv) | 914 | 各次可辨先后的依赖。
+[date18_proof](date18_proof.tsv) | 28,249 | 四十三次复算的不交组及起字证书。
+[date18_sensitivity](date18_sensitivity.tsv) | 16 | 四组和加月诗下单纳、单撤各案。
+[root18](root18.tsv) | 28 | 二十八字的整旁证据和八对同切同音。
+[root18_path](root18_path.tsv) | 72 | 乐字换起点后四组逐轮所取，节录相关九字。
+[root18_swap](root18_swap.tsv) | 16 | 四组和加月诗各换八种起法的结果。
+
+### 复算第十八轮
+
+沿用上轮本地输入。新增三份资料的文件名、取段和散列见 [hand18_sources](hand18_sources.tsv)，两份 PDF 用 pypdf 6.21.4。来源及授权范围见[十七订稿补记](../NOTICE.md#十七订稿补记)。仓库根目录运行下列命令。研究脚本默认复核已有表，另加 `--write` 才写表。仅复核 409 字专用谱可直接运行 eighteenth.py。viewer.py 按表重建两个页面。
+
+```shell
+python scripts/hand18.py --inputs ../tangut-inputs
+python scripts/small18.py --inputs ../tangut-inputs
+python scripts/hard18.py --inputs ../tangut-inputs
+python scripts/lex18.py --inputs ../tangut-inputs
+python scripts/eighteenth.py
+python scripts/family18.py --inputs ../tangut-inputs
+python scripts/gate18.py --inputs ../tangut-inputs
+python scripts/date18.py --inputs ../tangut-inputs
+python scripts/root18.py --inputs ../tangut-inputs
+python scripts/viewer.py
+```
+
+论文按仓内 HTML 打印，待内嵌字体就绪后采用打印样式、背景和 CSS 纸张。用 `python scripts/pdf18.py 原始打印件.pdf 输出.pdf` 补署名、校正跨代理项边界的字符映射并逐页检查。
+
 ## 第十七轮
 
 [待考字](https://mangooding.github.io/tangut-atlas/tables.html#seventeenth) · [独件](https://mangooding.github.io/tangut-atlas/tables.html#solo17) · [同切字](https://mangooding.github.io/tangut-atlas/tables.html#family17_heads) · [声义对读](https://mangooding.github.io/tangut-atlas/tables.html#swap17_mean) · [书证](https://mangooding.github.io/tangut-atlas/tables.html#hand17_hits) · [先后](https://mangooding.github.io/tangut-atlas/tables.html#gate17_pairs)
