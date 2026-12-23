@@ -5,7 +5,7 @@ type: software
 authors:
   - family-names: 万
     given-names: 彬
-version: "1.15.0"
+version: "1.16.0"
 repository-code: "https://github.com/mangooding/tangut-atlas"
 license: MIT
 preferred-citation:
@@ -15,4 +15,4 @@ preferred-citation:
     - family-names: 万
       given-names: 彬
   year: 2026
-  url: "https://github.com/mangooding/tangut-atlas/blob/v1.15.0/paper/tangut.pdf"
+  url: "https://github.com/mangooding/tangut-atlas/blob/v1.16.0/paper/tangut.pdf"

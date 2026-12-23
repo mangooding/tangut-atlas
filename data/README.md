@@ -4,6 +4,103 @@
 
 所有 TSV 文件为 UTF-8，首行列名。西夏字为补充平面字符。按 Unicode 码点读，不可把 UTF-16 的代理项拆开。行数均不含表头。
 
+## 第十七轮
+
+[待考字](https://mangooding.github.io/tangut-atlas/tables.html#seventeenth) · [独件](https://mangooding.github.io/tangut-atlas/tables.html#solo17) · [同切字](https://mangooding.github.io/tangut-atlas/tables.html#family17_heads) · [声义对读](https://mangooding.github.io/tangut-atlas/tables.html#swap17_mean) · [书证](https://mangooding.github.io/tangut-atlas/tables.html#hand17_hits) · [先后](https://mangooding.github.io/tangut-atlas/tables.html#gate17_pairs)
+
+### 三种问题
+
+1. **何以取形。** 旧表 sixteenth 中待证的 21 字都列在 seventeenth。“少”是疑难字中旁证最少的三字，“难”是另外两字。“宽取”保留供字的暂拟理由和反例。加入这 13 项后，专用供字谱有 401 案，其中 385 字可从组外起步，16 字互待。再给 7 字可解，有 64 种最少给法。此数不含 8 个待证字。
+2. **何以成形。** frames17 沿用 5,989 字和校过四字的构件序。只取完整分枝，另准从三支并列结构中合取相邻两支。每次用两个或三个不同出处，上轮所成供下轮用。先给 28 个单件字与其余 659 个单件，余 116 字，按未可取的多件形段相联成 83 组。各组即使先给组外所有字仍须补段。给定形段须出自表中一字的可取局部，一段最多补一组。“+”开头的标识是独立给定的段，可以再从中取合规局部。219 项局部试验成功的段中各组选一个，撤去被覆盖的单件再演算，实得 566 单件及 83 段，六轮写全。这只证明补段数的下限。swap17 则按前稿 pieces16 的连续取形法。替换 20 字时，逐字采用 swap17_forms 中首个无新增件且供者成段的异写。覆盖的是同一批字头，原形不必都能重现。
+3. **何者须先有。** gate17 沿用两字连续取件及逐条列明的补案。632 个不交组给出下限，186 份达到该下限的名单用来检验可换性，不代表全部解。1,976 对依赖含传递关系，去传递后 1,437 对。return17 固定一份名单逐个尝试改给局部，所留 69 整字与无生成式而牵连别字的 69 字只重合 14 字。roots17 分别列明两个集合。
+
+### 读表限制
+
+- **独件。** 独见按一个字头计算。85 种是前稿先给形段内的子集，独件全表有 107 种。solo17_other 的“结构可读”为 0 时仅据字串检出，不认定上下左右。solo17_code 只取整字总笔数相等的记录，供段中每件须有两个字以上同码且无异码。笔码相合仍可能异形。异写按魏安表，未据此合并字头。
+- **共切。** family17 保留同一构形描述中除末件外的所有位置和结构符号，至少三字方成组。“并查”合用《文海》与《合编》两栏有效反切，剔去含本字或上下字相同的组合。family17_hold 将一字遮住，对其余字求交，按可核的留出字计次数，组内试验相互有关。swap17_mean 只检索指定汉字，排除四组十四字及无可读释义者，保留词义、专名和括注混在一起的局限。
+- **纪年。** date17 各行组数不同，末组恒为未见者，可先写。加月诗一例从 1 到 8 依次是瓜州、碑、木牌、印背、月诗正文及款、同义题记、掌中珠、未见。只加款一例不含月诗正文。“合校假设”另将《锦合辞》合校正文系于 1187 年，只作对照。roots17_ban 依 670 字名单试禁，阶段 2、5、8 各自与该阶段的原得数比较。族中失包括被禁字。碑上同现只说明各字至迟已见，不能排列同碑造字先后。
+
+表 | 行数 | 内容
+---|---:|---
+[seventeenth](seventeenth.tsv) | 21 | 二十一字复核、分组、供字、取法和限制。
+[seventeenth_order](seventeenth_order.tsv) | 409 | 四百零九字三种取舍下的逐字轮次。
+[seventeenth_cycles](seventeenth_cycles.tsv) | 3 | 互待字、另给数与共有的先后关系。
+[seventeenth_keys](seventeenth_keys.tsv) | 128 | 另给七字的六十四种选择及旧案对照。
+[hard17_cases](hard17_cases.tsv) | 4 | 四个疑难字的宽取案。
+[hard17_notes](hard17_notes.tsv) | 5 | 五个疑难字逐字审案。
+[hard17_search](hard17_search.tsv) | 8 | 五字笔形与反切试验的分母和命中。
+[hard17_sound](hard17_sound.tsv) | 12 | 两个字四栏分取读音的逐栏核对。
+[hard17_trial](hard17_trial.tsv) | 4 | 律令三处冬草及同段可供中部笔码的字。
+[hard17_reduce](hard17_reduce.tsv) | 25 | 省左后余码合于短字的对照。
+[hard17_luck](hard17_luck.tsv) | 31 | 幸和悟的反切、同中件及调类。
+[lex17_cases](lex17_cases.tsv) | 9 | 其余十六字的九项宽取。
+[lex17_notes](lex17_notes.tsv) | 16 | 十六字的理由与反例。
+[lex17_test](lex17_test.tsv) | 5 | 取词与取切的五项全表比较。
+[lex17_words](lex17_words.tsv) | 6 | 四字按词分取的全部相合词条。
+[hand17_counts](hand17_counts.tsv) | 3 | 刻本、款文和残卷核对范围。
+[hand17_hits](hand17_hits.tsv) | 106 | 两种文献中有关字的段内位置及总格次。
+[hand17_months](hand17_months.tsv) | 12 | 十二月两种语式的月名及合编词号。
+[hand17_sources](hand17_sources.tsv) | 2 | 来源、取段及文字散列。
+[frames17_control](frames17_control.tsv) | 90 | 给定九十条原对，比较三种取段条件。
+[frames17_groups](frames17_groups.tsv) | 219 | 八十三组及每种能让全组写出的单一补段。
+[frames17_supply](frames17_supply.tsv) | 677 | 只依分层取形所给的整字、单件与形段。
+[frames17_order](frames17_order.tsv) | 5,989 | 分层取形的逐字构形、轮次和出处。
+[solo17](solo17.tsv) | 107 | 一百零七个独见构件及其异写和同码线索。
+[solo17_other](solo17_other.tsv) | 54 | 表外字头与别字异写的复现。
+[solo17_code](solo17_code.tsv) | 31 | 整字笔码与构件笔数合计相等时所得的同码段。
+[swap17_forms](swap17_forms.tsv) | 31 | 二十六字的三十一项异写与成段检查。
+[swap17](swap17.tsv) | 3 | 以两字、二十字的异写同时替换后的全谱复算。
+[swap17_mean](swap17_mean.tsv) | 11 | 去掉同切四组后另查末件与汉释。
+[family17](family17.tsv) | 410 | 四百一十个只换末件的完整组。
+[family17_sub](family17_sub.tsv) | 38 | 同切达到三字的子集与全组标记。
+[family17_heads](family17_heads.tsv) | 14 | 共切四组的十四字及拟音、词号和书证。
+[family17_check](family17_check.tsv) | 12 | 四组共形及单件的组外同切、同音反查。
+[family17_hold](family17_hold.tsv) | 98 | 遮去一个字再核共切和四栏同音。
+[family17_parts](family17_parts.tsv) | 9 | 同切三字的相邻部分能否整取。
+[family17_start](family17_start.tsv) | 9 | 三字补一段后可从哪一字起步。
+[family17_trio](family17_trio.tsv) | 3 | 坟墓、第四、捣三字的音形和异写。
+[gate17](gate17.tsv) | 5,989 | 十六订谱全表的起字地位与依赖。
+[gate17_blocks](gate17_blocks.tsv) | 632 | 六百三十二个不交组与例一所取。
+[gate17_proof](gate17_proof.tsv) | 186 | 达到下限的整字起步例。
+[gate17_all](gate17_all.tsv) | 4,404 | 逐项核查依赖与可免的实例。
+[gate17_all_steps](gate17_all_steps.tsv) | 186 | 排除非必要关系的上下界。
+[gate17_pairs](gate17_pairs.tsv) | 1,979 | 两版共有及新增、撤去的依赖与先见次序。
+[gate17_joint](gate17_joint.tsv) | 60 | 早先六十项合禁的复核。
+[gate17_dated](gate17_dated.tsv) | 649 | 依原四组先见的起字下限与所取。
+[gate17_order](gate17_order.tsv) | 5,989 | 按原四组先见推演的逐字取形。
+[return17](return17.tsv) | 21 | 固定六百三十二个出处改给局部，逐案试撤。
+[return17_seed](return17_seed.tsv) | 632 | 固定名单下的单试、实取和写回轮次。
+[return17_order](return17_order.tsv) | 5,989 | 六十九整字和五百六十三段的逐轮写回。
+[date17](date17.tsv) | 9 | 九种先见分组和取件规则的对照。
+[date17_links](date17_links.tsv) | 892 | 逐个方案按先见次序可分顺逆的依赖。
+[date17_poem](date17_poem.tsv) | 501 | 月诗新入本组及起字选择变化所涉字。
+[date17_proof](date17_proof.tsv) | 5,876 | 分组推演的下限证据和达到下限的例证。
+[roots17](roots17.tsv) | 124 | 两组各六十九字的交并及二十八单件字。
+[roots17_sound](roots17_sound.tsv) | 8 | 六个单件字与别字同切又同音的八对。
+[roots17_insect](roots17_insect.tsv) | 14 | 虫字一族十四字的读音、近前及先见。
+[roots17_ban](roots17_ban.tsv) | 12 | 依加诗例分阶段禁去虫、类或两字同禁。
+[roots17_stele](roots17_stele.tsv) | 6 | 类字供中件时可同取的六个碑字。
+
+### 复算第十七轮
+
+旧输入与公开表继续沿用。新增两份转录网页的文件名、取段和出处见 [来源说明](../NOTICE.md#十六订稿补记) 和 [散列](hand17_sources.tsv)。从仓库根目录依次运行下列命令，默认比对已有结果。要重新写表，在相应研究脚本后加 `--write`。seventeenth.py 可以只据公开表复算 409 字专用供字谱。viewer.py 会直接写回检索页和附表页。
+
+```shell
+python scripts/hard17.py --inputs ../tangut-inputs
+python scripts/lex17.py --inputs ../tangut-inputs
+python scripts/seventeenth.py
+python scripts/hand17.py --inputs ../tangut-inputs
+python scripts/frames17.py --inputs ../tangut-inputs
+python scripts/solo17.py --inputs ../tangut-inputs
+python scripts/family17.py --inputs ../tangut-inputs
+python scripts/swap17.py --inputs ../tangut-inputs
+python scripts/gate17.py --inputs ../tangut-inputs
+python scripts/return17.py --inputs ../tangut-inputs
+python scripts/date17.py --inputs ../tangut-inputs
+python scripts/roots17.py --inputs ../tangut-inputs
+python scripts/viewer.py
+```
+
 ## 第十六轮
 
 [33 字考按](https://mangooding.github.io/tangut-atlas/tables.html#sixteenth) · [纯形逐轮](https://mangooding.github.io/tangut-atlas/tables.html#pieces16_order) · [单件字](https://mangooding.github.io/tangut-atlas/tables.html#role16_roots) · [原法逐轮](https://mangooding.github.io/tangut-atlas/tables.html#return16_order) · [合校字位](https://mangooding.github.io/tangut-atlas/tables.html#hand16_solo) · [草名两案](https://mangooding.github.io/tangut-atlas/tables.html#chain16)

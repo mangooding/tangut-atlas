@@ -1,0 +1,99 @@
+试法	固定部	留字	余字	所推	所见	结果
+文海	⿰𘤝	𘁸	𘁷𘁹	𗨜𗇂		缺
+文海	⿰𘥟	𘈞	𘈛𘈜	𗠰𗸁	𘇚𗧡	异
+文海	⿰𘥺	𘉢	𘉡𘉣	𘎮𘄩	𗆕𘂭	异
+文海	⿰𘦑	𘋋	𘋉𘋊	𗃲𗬎		缺
+文海	⿰𘧏	𘒷	𘒶𘒸	𗦑𘈘		缺
+文海	⿰𘪦	𘝑	𘝒𘝓𘝔	𗮙𘘏	𗸍𗂉	异
+文海	⿱𘡊⿲𘠁𘠮	𗑵	𗐴𗒩	𗫌𗚦	𘉹𗝚	异
+文海	⿱𘢸⿲𘠨𘢐	𗲚	𗲛𗲰	𗾂𗑸	𗾂𗑸	合
+文海	⿱𘢸⿲𘠨𘢐	𗲛	𗲚𗲰	𗾂𗑸	𗾂𗑸	合
+文海	⿱𘢸⿲𘠨𘢐	𗲰	𗲚𗲛	𗾂𗑸	𗾂𗑸	合
+文海	⿱𘤇	𗾀	𗽽𗾂	𗃞𘅰	𗱽𗥣	异
+文海	⿱𘨝⿰𘠁	𘖝	𘖞𘖪	𗠭𗱘		缺
+文海	⿲𘢌𘤧	𗫆	𗩣𗪧𗫇	𗛐𗤧		缺
+文海	⿲𘢌𘦈	𗫮	𗩚𗪚	𗆕𗪟		缺
+文海	⿲𘤊𘤏	𗿹	𗿤𗿼	𗌓𗘌		缺
+文海	⿲𘤊𘤘	𗿥	𗿦𗿽	𗓁𗫂	𘂶𗎰	异
+文海	⿲𘦳𘢔	𘐡	𘐅𘐢	𘃧𘎛	𗮦𘞒	异
+文海	⿲𘫺𘢡	𗏭	𗏵𗏸	𗓁𗫂	𗓁𗫂	合
+文海	⿲𘫺𘢡	𗏵	𗏭𗏸	𗓁𗫂	𗓁𗫂	合
+文海	⿲𘫺𘢡	𗏸	𗏭𗏵	𗓁𗫂	𗓁𗫂	合
+文海	⿺𘧄	𘑿	𘑾𘒀𘒁	𘑻𘄩		缺
+并查	⿰𘣨	𗸸	𗸶𗸷	𗟨𘉢	𘑵𘞩	异
+并查	⿰𘤝	𘁸	𘁷𘁹	𗨜𗇂		缺
+并查	⿰𘤟	𘁾	𘁻𘁼	𗹤𘏗 𘞐𘏗	𗥊𗟌 𗳘𗸁	异
+并查	⿰𘥟	𘈞	𘈛𘈜	𗟌𘀁 𗠰𗸁	𘇚𗧡	异
+并查	⿰𘥺	𘉢	𘉡𘉣	𘎮𘄩	𗆕𘂭	异
+并查	⿰𘦑	𘋋	𘋉𘋊	𗃲𗬎		缺
+并查	⿰𘧏	𘒶	𘒷𘒸	𗦑𘈘 𘋇𘎻	𗦑𘈘 𘋇𘎻	合
+并查	⿰𘧏	𘒷	𘒶𘒸	𗦑𘈘 𘋇𘎻	𗦑𘈘 𘋇𘎻	合
+并查	⿰𘧏	𘒸	𘒶𘒷	𗦑𘈘 𘋇𘎻	𗦑𘈘 𘋇𘎻	合
+并查	⿰𘪦	𘝑	𘝒𘝓𘝔	𗮙𘘏	𗸍𗂉	异
+并查	⿱𘡊⿲𘠁𘠮	𗑵	𗐴𗒩	𗫌𗚦	𘉹𗝚	异
+并查	⿱𘢸⿲𘠨𘢐	𗲚	𗲛𗲰	𗪂𗃰 𗾂𗑸	𗪂𗃰 𗾂𗑸	合
+并查	⿱𘢸⿲𘠨𘢐	𗲛	𗲚𗲰	𗪂𗃰 𗾂𗑸	𗪂𗃰 𗾂𗑸	合
+并查	⿱𘢸⿲𘠨𘢐	𗲰	𗲚𗲛	𗪂𗃰 𗾂𗑸	𗪂𗃰 𗾂𗑸	合
+并查	⿱𘣍⿰𘫺	𘟃	𗴲𗵪	𗌓𗩡		缺
+并查	⿱𘤇	𗾀	𗽽𗾂	𗃞𘅰	𗱽𗥣	异
+并查	⿱𘦯	𘎅	𘎌𘎒	𗞇𗺶 𘋃𗆼		缺
+并查	⿱𘨝⿰𘠁	𘖝	𘖞𘖪	𗠭𗱘		缺
+并查	⿲𘠈𘢌	𗃩	𗃣𗃪	𗞵𗧥 𘚶𘊝		缺
+并查	⿲𘠣𘡀	𗊱	𗋙𗋚	𗉵𗮫 𗵃𗶽	𘚪𗬘	异
+并查	⿲𘡃𘤱	𗏖	𗏣𗏺𗏽𗐀	𗱕𗳭 𘚶𗳭	𗱕𗳭 𘚶𗳭	合
+并查	⿲𘡃𘤱	𗏣	𗏖𗏺𗏽𗐀	𗱕𗳭 𘚶𗳭	𗱕𗳭 𘚶𗳭	合
+并查	⿲𘡃𘤱	𗏺	𗏖𗏣𗏽𗐀	𗱕𗳭 𘚶𗳭	𗱕𗳭 𘚶𗳭	合
+并查	⿲𘡃𘤱	𗏽	𗏖𗏣𗏺𗐀	𗱕𗳭 𘚶𗳭	𗱕𗳭 𘚶𗳭	合
+并查	⿲𘡃𘤱	𗐀	𗏖𗏣𗏺𗏽	𗱕𗳭 𘚶𗳭	𗱕𗳭 𘚶𗳭	合
+并查	⿲𘢌𘤧	𗫆	𗩣𗪧𗫇	𗛐𗤧		缺
+并查	⿲𘢌𘦈	𗫮	𗩚𗪚	𗆕𗪟 𘅜𘙼		缺
+并查	⿲𘤊𘤏	𗿹	𗿤𗿼	𗌓𗘌		缺
+并查	⿲𘤊𘤘	𗿥	𗿦𗿽	𗓁𗫂	𗵃𗥇 𘂶𗎰	异
+并查	⿲𘦳𘢔	𘐡	𘐅𘐢	𘃧𘎛	𗮦𘞒	异
+并查	⿲𘫺𘢡	𗏭	𗏵𗏸	𗓁𗫂	𗓁𗫂	合
+并查	⿲𘫺𘢡	𗏵	𗏭𗏸	𗓁𗫂	𗓁𗫂	合
+并查	⿲𘫺𘢡	𗏸	𗏭𗏵	𗓁𗫂	𗓁𗫂	合
+并查	⿺𘧄	𘑿	𘑾𘒀𘒁	𘑻𘄩		缺
+全音	⿰𘣨	𗸸	𗸶𗸷	lhjwịj2/lhjwịj2/lhweq4/lhi̯ẹ2	thju̱1/thju̱1/thu'4/thi̯u1	异
+全音	⿰𘤝	𘁸	𘁷𘁹	dzar1/dzar1/dzar1/ndzạ1	thə̣1/thə̣1/thyq1/thə̣1	异
+全音	⿰𘤹	𘄪	𘄨𘄩𘄫𘄭	tsjụ1/tsjụ1/tsuq4/tsi̯wụ1	rjijr2/rjijr2/rer4/ri̯ẹ2	异
+全音	⿰𘥊	𘇘	𘇖𘇗	lu2/lu2/lu1/lu2	rjɨj2/rjɨj2/len4/ldi̯e2	异
+全音	⿰𘥟	𘈞	𘈛𘈜	thwo1/thwo1/thwo1/thwo1	mji̱j1/mji̱j1/me'4/mi̯e1	异
+全音	⿰𘥪	𘈬	𘈫𘈭	ꞏu2/ˑu2/u1/ꞏu2	dji̱j2/dji̱j2/de'4/ndi̯e2	异
+全音	⿰𘥺	𘉢	𘉡𘉣	pjụ1/pjụ1/puq4/pi̯ụ1	djwịj1/djwịj1/dweq4/ndi̯wẹ1	异
+全音	⿰𘦑	𘋋	𘋉𘋊	dźjow1/dźjow1/jon3/ndźi̯on1	djwu2/djwu2/dwu4/ndi̯wu2	异
+全音	⿰𘨻	𘙯	𘙭𘙮𘙰	lew2/lew2/lew1/leɯ2	pie̱j1/bie̱j1/be'2/mbai1	异
+全音	⿰𘩂	𘚇	𘚆𘚈	tjụ2/tjụ2/tuq4/ti̯ụ2	wjọ1/wjọ1/voq3/vi̯ọn1	异
+全音	⿰𘩟	𘛀	𘛁𘛂	bji̱j2/bji̱j2/be'4/mbi̯e2	bji̱j2/bji̱j2/be'4/mbi̯e2	合
+全音	⿰𘩟	𘛁	𘛀𘛂	bji̱j2/bji̱j2/be'4/mbi̯e2	bji̱j2/bji̱j2/be'4/mbi̯e2	合
+全音	⿰𘩟	𘛂	𘛀𘛁	bji̱j2/bji̱j2/be'4/mbi̯e2	bji̱j2/bji̱j2/be'4/mbi̯e2	合
+全音	⿰𘪦	𘝑	𘝒𘝓𘝔	śjwu1/śjwu1/shwu3/śi̯wu1	tswe̱1/tswe̱1/tswi'1/tswe1	异
+全音	⿰𘪹	𘞀	𘝿𘞁	lji2/lji2/li3/li̯e2		缺
+全音	⿰𘫽⿱𘣍	𗾜	𗿐𗿠	tśjwiw2/tśjwiw2/chwew3/tśi̯weɯ2	tśjwiw2/tśjwiw2/chwew3/tśi̯weɯ2	合
+全音	⿰𘫽⿱𘣍	𗿐	𗾜𗿠	tśjwiw2/tśjwiw2/chwew3/tśi̯weɯ2	tśjwiw2/tśjwiw2/chwew3/tśi̯weɯ2	合
+全音	⿰𘫽⿱𘣍	𗿠	𗾜𗿐	tśjwiw2/tśjwiw2/chwew3/tśi̯weɯ2	tśjwiw2/tśjwiw2/chwew3/tśi̯weɯ2	合
+全音	⿱𘡊⿰𘤮	𗓭	𗒿𗓀	lu1/lu1/lu1/lu1	lwej1/lwej1/lwe1/lwei1	异
+全音	⿱𘡊⿰𘥔	𗒗	𗒘𗒙𗓋𗔎	ɣiej1/ɣiej1/ghe2/ꞏêi1	khjij1/khjij1/khe4/khɪn1	异
+全音	⿱𘡊⿲𘠁𘠮	𗑵	𗐴𗒩	nju1/nju1/nu4/ni̯u1	tsjɨ1/tsjɨ1/tsy4/tsɪ1	异
+全音	⿱𘣍⿰𘫽	𗴻	𗵝𗵩	low2/low2/lon1/ldwon2	mej1/mej1/me1/mai1	异
+全音	⿱𘣘⿰𘫺	𗶽	𗶶𗶷𗶼	śjɨ1/śjɨ1/shy3/śi̯ə1	śjɨ2/śjɨ2/shy3/śi̯ə2	异
+全音	⿱𘤇	𗾀	𗽽𗾂	ku1/ku1/ku2/ku1	dzu2/dzu2/dzu1/ndzu2	异
+全音	⿱𘤛⿰𘠮	𘁒	𘁏𘁖	bə2/bə2/by1/mbə2	rjor2/rjor2/ror4/ri̯ụo2	异
+全音	⿱𘦯	𘎅	𘎌𘎒	tśhjwiw2/tśhjwiw2/chhwew3/tśhi̯weɯ2		缺
+全音	⿲𘠈𘢌	𗃩	𗃣𗃪	rjir2/rjir2/rir4/ri̯ẹ2	gjij2/gjij2/ge4/gɪn2	异
+全音	⿲𘠣𘠌	𗊄	𗉸𗊩	xow2/xow2/hon1/xon2	tjɨj1/tjɨj1/ten4/ti̯e1	异
+全音	⿲𘠨𘫽	𗍙	𗍊𗍏	sju2/sju2/su4/si̯u2	we2/we2/vi1/we2	异
+全音	⿲𘡃𘤱	𗏖	𗏣𗏺𗏽𗐀	rjijr2/rjijr2/rer4/ri̯ẹ2	rjijr2/rjijr2/rer4/ri̯ẹ2	合
+全音	⿲𘡃𘤱	𗏣	𗏖𗏺𗏽𗐀	rjijr2/rjijr2/rer4/ri̯ẹ2	rjijr2/rjijr2/rer4/ri̯ẹ2	合
+全音	⿲𘡃𘤱	𗏺	𗏖𗏣𗏽𗐀	rjijr2/rjijr2/rer4/ri̯ẹ2	rjijr2/rjijr2/rer4/ri̯ẹ2	合
+全音	⿲𘡃𘤱	𗏽	𗏖𗏣𗏺𗐀	rjijr2/rjijr2/rer4/ri̯ẹ2	rjijr2/rjijr2/rer4/ri̯ẹ2	合
+全音	⿲𘡃𘤱	𗐀	𗏖𗏣𗏺𗏽	rjijr2/rjijr2/rer4/ri̯ẹ2	rjijr2/rjijr2/rer4/ri̯ẹ2	合
+全音	⿲𘡒𘢰	𗖻	𗖙𗖚	sa2/sa2/sa1/sa2	pjụ1/pjụ1/puq4/pi̯ụ1	异
+全音	⿲𘢌𘦈	𗫮	𗩚𗪚	du1/du1/du2/ndu1	dã1/dã1/dan1/ndan1	异
+全音	⿲𘤊𘤏	𗿹	𗿤𗿼	dźjwow1/dźjwow1/jwon3/ndźi̯won1		缺
+全音	⿲𘤊𘤘	𗿥	𗿦𗿽	mja1/mja1/ma4/ma1	wjɨ̣1/wjɨ̣1/vyq3/vi̯ə̣1	异
+全音	⿲𘫺𘢡	𗏭	𗏵𗏸	mja1/mja1/ma4/ma1	mja1/mja1/ma4/ma1	合
+全音	⿲𘫺𘢡	𗏵	𗏭𗏸	mja1/mja1/ma4/ma1	mja1/mja1/ma4/ma1	合
+全音	⿲𘫺𘢡	𗏸	𗏭𗏵	mja1/mja1/ma4/ma1	mja1/mja1/ma4/ma1	合
+全音	⿲𘫾𘠣	𘴏	𘀳𘀹𘀺	khja2/khja2/kha4/kha2		缺
+全音	⿺𘧄	𘑿	𘑾𘒀𘒁	djụ1/djụ1/duq4/ndi̯ụ1	ljow2/ljow2/lon3/li̯on2	异

@@ -100,3 +100,14 @@
 - [《新集锦合辞》合校录文](https://wikisource.org/w/index.php?oldid=1021341) 取固定修订为 hand16pro.html。俄藏唐 35/1，旧号 765，另参英藏 Or.12380/1841。正文以 364 联为单位，合校补字不径系于刊年。原文未随项目重刊。
 - Andrew West，[山嘴沟材料及《缘起》偈对读](https://www.babelstone.co.uk/Blog/2020/07/shanzuigou.html) 表一、表二存源网页为 hand16shan.html。[山嘴沟清单释读](https://www.babelstone.co.uk/Bluesky/Tangut.html#Post_3lcvnccw5ss2i) 存网页为 hand16blue.html。依录文核查，无意替代原件的古文字学鉴定。
 - 新增的三个文件按 [hand16.py](scripts/hand16.py) 中 load 函数选择文字，各段以 LF 相接，不留尾换行。取 UTF-8 后的 SHA-256，详 [hand16_sources.tsv](data/hand16_sources.tsv)。附表提供字位、比对数据与必要短例。文字、网页、字典及原图的权利归各自权利人。
+
+## 十六订稿补记
+
+- 沿用此前的 Unicode、字典释义、韵表、词例及原文位置。分层取形和异写比较据 Andrew West 的 [Tangut IDS](https://www.babelstone.co.uk/Tangut/TangutIDS.txt) 与 [Tangut Character Variants](https://www.babelstone.co.uk/Fonts/Tangut_Variants.html)。笔数边界和末尾追加各件依 [Unicode 18 NamesList](https://www.unicode.org/Public/18.0.0/ucd/NamesList.txt) 的 U+18800 至 U+18AFF，笔序参 [WG2 N4522](https://www.unicode.org/wg2/docs/n4522.pdf)。旧拟编位置与今码分列。构件拆法、位置约束和依赖试验由本文提出。
+- 俄藏黑水城刻本 IOM Tang.25，Inv. No. 121，第三颂《月月乐诗》。用[固定修订录文](https://wikisource.org/w/index.php?oldid=1186555)，文件 hand17o3.html。依起首四句、十二月甲乙两式取正文二十八段，另取尾款。参西田龍雄《西夏語「月々楽詩」の研究》，京都大学文学部紀要 25，1986 年，以及 Andrew West，[The Ode on Monthly Pleasures](https://www.babelstone.co.uk/Publications/The_Ode_on_Monthly_Pleasures_SOAS_2013.pdf#page=6)，2013 年讲稿第 2、3、6、10 页。刻款读作乾祐十六年四月。尾题行与款首重出的首字仅计一次。
+- 英藏黑水城半草书残卷 Or.12380/226，K.K.II.0284.l，采用 Andrew West [The Hundred Dharmas of the Mahayana](https://www.babelstone.co.uk/Blog/2015/04/hundred-dharmas-of-mahayana.html) 的录文，文件 hand17bl4.html。首表以表头作第 0 行，取第 81 至 107 行首栏，保留两处空行。此件无可靠年款。研究据录文和已刊图版，未亲验实物。
+- 两网页按 [hand17.py](scripts/hand17.py) 所列段落取 UTF-8 文本，LF 相接，不附尾换行，核对 [SHA-256](data/hand17_sources.tsv)。只发布核对结果、字位和必要的短例。第三方辞书、字形、转录、原图及底本的权利归各自权利人。
+
+### 论文导出
+
+论文的 HTML 和随库字体是排印底稿。用 Chromium 依 CSS 纸张尺寸打印，保留背景，关闭浏览器页眉页脚。若需复核本版 PDF，可安装 pypdf 后运行 `python scripts/pdf17.py print.pdf checked.pdf`，两个路径须不同。脚本仅在西夏字体的两字连续映射跨越 UTF-16 低代理项末端时拆分映射，修复本版 U+17400 的复制与检索，并按页核对字形所对应的码位。
