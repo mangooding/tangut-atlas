@@ -125,3 +125,9 @@
 - 大安宝钱据 Andrew West, [Tangut Coins](https://www.babelstone.co.uk/Blog/2007/01/tangut-coins.html)，仅从年号定范围。正德三年首领印据其[吉美博物馆印背录文](https://www.babelstone.co.uk/Twitter/Archive_2020.html#Status_1262822773770117121)。钱与印列作纪年旁证，与纸本分记。
 - 俄藏 5949-29 内文姓名据 [Andrew West, Tangut Huaya](https://www.babelstone.co.uk/Tangut/Huaya.html#IOM_5949_29)。参校史金波[《黑水城出土西夏文卖人口契研究》](https://xbbjb.ucass.edu.cn/__local/0/95/8C/F51FE0BE342023A060035AAEF20_AFB484EE_1AC283.pdf#page=4)，2014，页 122、124、127。甲辰与纪年相违，分别试排。另参彭向前、李晓玉[黑水城夏汉合璧历日考证](https://www.sinoss.net/uploadfile/2010/1130/10734.pdf#page=3)，2009，页 52–56，不据旧拟年份收入早期字例。
 - 所列文件散列供复核本次取段。书影、外部字典、全文转录及本地缓存不随本版分发。仓库许可不延及第三方原件。
+
+## 十九订稿补记
+
+- 词号、夏汉平行转录、字书定位与四栏拟音沿用前述材料。分形核 Andrew West [Tangut Variants](https://www.babelstone.co.uk/Fonts/Tangut_Variants.html)，尤其 F0445、F002D、F039A、F05F7。笔码据 [N4522](https://www.unicode.org/wg2/docs/n4522.pdf)。字书部位依[数字文海](https://doi.org/10.5281/zenodo.23956653)所记，检字另参《同音》[甲本 51B](https://www.babelstone.co.uk/Tangut/TongyinA/Tongyin_A_51B.jpg)和[乙本 52A](https://www.babelstone.co.uk/Tangut/TongyinB/Tongyin_B_52A.jpg)。夏译《孟子》人名参彭向前[对音字研究](https://www.sinoss.net/uploadfile/2012/0528/20120528024657838.pdf)。
+- 俄藏 Tang.109 刊本，据 [Saya Hamanaka 与 Alla A. Sizova，2020](https://www.orientalstudies.ru/rus/images/pdf/journals/WMO_12_2_v.6_2020_04_hamanaka_sizova.pdf#page=12)，页67–68、74–82、83–84。英藏 [Or.12380/2349](https://www.babelstone.co.uk/Tangut/Huaya.html#Or_12380_2349) 据魏安所录纸契红印。黑水城 5949-29、4597 据史金波[《黑水城出土西夏文卖人口契研究》](https://xbbjb.ucass.edu.cn/__local/0/95/8C/F51FE0BE342023A060035AAEF20_AFB484EE_1AC283.pdf#page=2)，页122–123。另参[敦煌“西夏石窟”的年代问题](https://www.dpm.org.cn/Uploads/File/2020/04/07/u5e8bf25fd6df0.pdf#page=10)，页13，未据汉译补夏字。
+- 页码、字位与核读范围见本轮来源表。本次不分发第三方书影、词典和全文转录。仓库许可不延及第三方资料。

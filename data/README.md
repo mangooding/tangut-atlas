@@ -4,6 +4,98 @@
 
 所有 TSV 文件为 UTF-8，首行列名。西夏字为补充平面字符。按 Unicode 码点读，不可把 UTF-16 的代理项拆开。行数均不含表头。
 
+## 第二十轮
+
+[十四字](https://mangooding.github.io/tangut-atlas/tables.html#ways20) · [三十二法](https://mangooding.github.io/tangut-atlas/tables.html#cycle20) · [试排](https://mangooding.github.io/tangut-atlas/tables.html#route20) · [原四组逆见](https://mangooding.github.io/tangut-atlas/tables.html#reverse20) · [联合阻断](https://mangooding.github.io/tangut-atlas/tables.html#joint20) · [文献先见](https://mangooding.github.io/tangut-atlas/tables.html#date20_heads)
+
+### 读表
+
+- cycle20 的底案沿用“烧糊”及“静”。正文“说、迫、压、岭、刺、斜、高”分别增列直与快、迫、平定、脊梁与山陵、穿刺、歪斜、高。试案只扩大供字选择。异写及切入笔画的细节须查 ways20。“斜”的入、出采用两种形体。旧案和新案不在运算中强制形体一致。
+- 局部先把批外字作已知。十四、四百九两种全表核价都计实际给的整字，固定选中的圈内名单，禁止其余指定字另作起字。四百九另给 <img src="../assets/type/17DCA.png" width="29" height="28" align="absmiddle" alt="U+17DCA"> 以补表外 <img src="../assets/type/18225.png" width="29" height="28" align="absmiddle" alt="U+18225">。通取允许所有字另走一般分取。下限表每行必须给至少一字，可选部分互不相交。统计选法只数局部名单，不数全表最优解的总数。route20_cases 按脚本 ADD 顺序从低位编号，每个比特决定一条替代途径。
+- route20 各有 5,989 行。无年代从例一去 <img src="../assets/type/17466.png" width="29" height="28" align="absmiddle" alt="U+17466">、<img src="../assets/type/181CF.png" width="29" height="28" align="absmiddle" alt="U+181CF"> 加 <img src="../assets/type/17932.png" width="29" height="28" align="absmiddle" alt="U+17932">。后序纸券另求最少起字，亦只限十四字依案取形。阶段内从已有字同步分轮，跨阶段先看阶段号。切位“给”为整字起点，“案”用所列专案，数字为通行构件序上前一段的长度。未求最短总轮数。date20_order 是兼静、通取且不加七组新案的另例。批外未见字可提前，实见只读 date20_heads 的最早见栏。瓜、钱、碑、牌、印、愿、券、诗、题、珠等简记依 time19、early20，详脚本 plans。
+- ways20 以既有词表的两个不同表内字成词。迫案从前邻、后邻各留至少二笔尾段。压案两前邻各留至少三、五笔首段，后段末笔移首而形变。三供法从三前邻分别取至少三笔首段、第二笔、至少六笔首段。四个兼可移的字所借中笔又恰合末段下一笔。统计是依例定条件后的对照。各法均据笔码，不保证实际笔位、传本差异和书写方向。<img src="../assets/type/186D0.png" width="29" height="28" align="absmiddle" alt="U+186D0"> 与 <img src="../assets/type/186D1.png" width="29" height="28" align="absmiddle" alt="U+186D1"> 左件今分形同，N4522 旧码不能逐笔照搬。供字身份与旧笔码两项分验。
+- 反切比对沿用前稿四套读音。phon20 依表列方位加一件，区分独立子树与三列中相邻两件。共切须再分明载、承前及以今读直拼三项。hard20 取今旧末件的两组字作笛卡尔积，不将两个字书版本作为两个独立样本。hard20_hold 对每个已知字在两组中同时遮去它本身。“幸”与 <img src="../assets/type/17026.png" width="29" height="28" align="absmiddle" alt="U+17026"> 不补音。
+- date20 的先后计数固定用兼静后 2,059 对。七案并试只另算约束下的整字数。joint20 以旧谱容许为最少起字的 1,455 字并集为出发点，按各早见字遍查各晚见组的极小阻断。每一组阻断附闭组或对应单字依赖。再列与每个已知阻断都相交的极小放行集，逐一验证可成字。由放行的单调性排除漏项。该并集不是一份最少解。例一可行列单独检验具体名单。
+- reverse20 限原四组二十八个乙各先于甲，再任选四字迟于副。对每个涉及的甲，所选该组非空子集均增一字，另见 <img src="../assets/type/1738A.png" width="29" height="28" align="absmiddle" alt="U+1738A">、<img src="../assets/type/18621.png" width="29" height="28" align="absmiddle" alt="U+18621"> 与 <img src="../assets/type/18534.png" width="29" height="28" align="absmiddle" alt="U+18534"> 或 <img src="../assets/type/1853A.png" width="29" height="28" align="absmiddle" alt="U+1853A"> 同缓时再增一字。下限由两套不交闭组成证，上限为各组可同时实行的补字。若每个甲涉及 k 个乙，其计数因子为 1＋(2ᵏ−1)t，另乘 13＋3t，以 t 的次数计 629 之外的整字数。该式不推广到其余纪年材料。
+- 后序发愿文按刊本录文和图版计字，契书据整理者及印文录文定位。表内列字位、短释、检索统计和相互校读结果。题名计一次，未补残字。具体页码和文件散列见 early20_sources 与 hard20_sources。空栏表示不适用、未得或无该项。
+
+表 | 行数 | 内容
+---|---:|---
+[ways20](ways20.tsv) | 14 | 十四字的供字、分形、笔码、出处与限制。
+[ways20_test](ways20_test.tsv) | 4 | 两字取尾、移笔和三供法的全表对照。
+[ways20_matches](ways20_matches.tsv) | 230 | 取两尾和移末笔至段首的搭配字。
+[ways20_three](ways20_three.tsv) | 109 | 三个二字词的首字依次供笔。
+[cycle20](cycle20.tsv) | 150 | 按三种范围重验全部起法。
+[cycle20_summary](cycle20_summary.tsv) | 24 | 七组新案逐步加入与整字下限。
+[cycle20_options](cycle20_options.tsv) | 128 | 七组新案独立取舍一百二十八种。
+[cycle20_orders](cycle20_orders.tsv) | 3,272 | 每组选择下四百零九字的供字和入选次数。
+[cycle20_path](cycle20_path.tsv) | 4,950 | 各案十四字和供者在全表试排中的轮次。
+[cycle20_cert](cycle20_cert.tsv) | 21,411 | 证明所给整字数已最少的不交闭组。
+[cycle20_supply](cycle20_supply.tsv) | 34 | 各档相对旧例一的增减。
+[route20](route20.tsv) | 11,978 | 无年代与按后序纸券分组的全表逐轮试排。
+[route20_cases](route20_cases.tsv) | 512 | 九条替代取法的五百一十二个子集。
+[route20_min](route20_min.tsv) | 2 | 改七条可接通全组的两案。
+[route20_proof](route20_proof.tsv) | 674 | 十四字限用所列取法并兼年代分组的下限。
+[route20_swap](route20_swap.tsv) | 1,257 | 单取平定及独去平定的闭组与名单。
+[phon20](phon20.tsv) | 20 | 单边各添一件的对数及取舍。
+[phon20_axes](phon20_axes.tsv) | 30 | 按方位考查两种加件的三字组。
+[phon20_pairs](phon20_pairs.tsv) | 2,241 | 逐对全取、共切及须经。
+[phon20_gloss](phon20_gloss.tsv) | 16 | 含特定方位构件与余字的汉释比较。
+[phon20_hits](phon20_hits.tsv) | 26 | 三字四栏同音的全形加件例。
+[phon20_land](phon20_land.tsv) | 24 | 地与土地有关的词例及构件换位。
+[phon20_old](phon20_old.tsv) | 9 | 数字文海原有的取件部位逐处复原。
+[phon20_places](phon20_places.tsv) | 51 | 词表与平行转录的字位。
+[phon20_reads](phon20_reads.tsv) | 143 | 明切、承切与今音直拼。
+[hard20_chain](hard20_chain.tsv) | 5 | 全形上加再左加的三字例。
+[hard20_cold](hard20_cold.tsv) | 12 | 寒冷、草名与未释字。
+[hard20_coldtext](hard20_coldtext.tsv) | 3 | 寒冷、冬、冰在三段释语和诗文中的位置。
+[hard20_group](hard20_group.tsv) | 15 | 幸、悟与可比字的同音位置及四栏读音。
+[hard20_tests](hard20_tests.tsv) | 3 | 幸字今旧末件按位置逐档查音。
+[hard20_match](hard20_match.tsv) | 5 | 今旧两件的共切、同音或同类字对。
+[hard20_hold](hard20_hold.tsv) | 17 | 隐去本字的十七次换末对照。
+[hard20_sites](hard20_sites.tsv) | 5 | 孟子、论语的查字位置与未决处。
+[hard20_sources](hard20_sources.tsv) | 7 | 同音甲乙本原叶及夏译孟子等资料。
+[early20](early20.tsv) | 4 | 后序、粮契和契首各自在旧四组的分布。
+[early20_paper](early20_paper.tsv) | 33 | 契上实见、拟补与同式对读。
+[early20_plate](early20_plate.tsv) | 5 | 发愿文五个字位与图版对校。
+[early20_post](early20_post.tsv) | 329 | 后序逐字频次、字位和旧谱关系。
+[early20_ranges](early20_ranges.tsv) | 45 | 后序分段计数及录文散列。
+[early20_sources](early20_sources.tsv) | 5 | 本次校读的版本、页码和文件散列。
+[date20](date20.tsv) | 8 | 固定二千零五十九对的分组比较及起字。
+[date20_heads](date20_heads.tsv) | 5,989 | 各字的所录先见、须经与近邻。
+[date20_links](date20_links.tsv) | 1,374 | 不同分组可比较的先后。
+[date20_order](date20_order.tsv) | 5,989 | 旧法兼静、后序纸券分组的逐步实例。
+[date20_pairs](date20_pairs.tsv) | 2,059 | 兼静后原四组须经关系全表。
+[date20_proof](date20_proof.tsv) | 5,333 | 按各套分组选取的不交闭组。
+[reverse20](reverse20.tsv) | 28 | 二十八对逆见的最短路与提前取法。
+[reverse20_cases](reverse20_cases.tsv) | 16 | 碑字副与四字分别或同时改序。
+[reverse20_cert](reverse20_cert.tsv) | 1,294 | 两组三字各自与二十八对并验的下限。
+[reverse20_paths](reverse20_paths.tsv) | 100 | 各组取舍下先作副的逐字路径。
+[reverse20_poly](reverse20_poly.tsv) | 19 | 三十二项限制按最少起字数分档。
+[reverse20_upper](reverse20_upper.tsv) | 34 | 十七个迟见字各自添一字的上限。
+[joint20](joint20.tsv) | 334 | 各批的单字与联合极小阻断。
+[joint20_release](joint20_release.tsv) | 454 | 与极小阻断相交的最小放行名单。
+[joint20_summary](joint20_summary.tsv) | 4 | 各组单字、联合阻断与反向试验数。
+
+### 复算第二十轮
+
+沿用前轮本地输入及既有附表。补充材料的名称和散列见 [early20_sources](early20_sources.tsv)、[hard20_sources](hard20_sources.tsv) 及[十九订稿补记](../NOTICE.md#十九订稿补记)。外部资料须另备。默认逐表比对，增加 `--write` 可重建。下列末行只依赖公开附表与仓内模板。
+
+```shell
+python scripts/early20.py --inputs ../tangut-inputs
+python scripts/hard20.py --inputs ../tangut-inputs
+python scripts/phon20.py --inputs ../tangut-inputs
+python scripts/joint20.py --inputs ../tangut-inputs
+python scripts/reverse20.py --inputs ../tangut-inputs
+python scripts/cycle20.py --inputs ../tangut-inputs
+python scripts/date20.py --inputs ../tangut-inputs
+python scripts/route20.py --inputs ../tangut-inputs
+python scripts/ways20.py --inputs ../tangut-inputs
+python scripts/viewer.py
+```
+
+论文 HTML 待字体就绪后按 CSS 纸张、打印样式与背景生成 PDF，以 `python scripts/pdf20.py 原始打印件.pdf 输出.pdf` 补署名、校正映射并查各页西夏字。
+
 ## 第十九轮
 
 [七字六十四法](https://mangooding.github.io/tangut-atlas/tables.html#ring19) · [琴尾的焦痕](https://mangooding.github.io/tangut-atlas/tables.html#burn19_cases) · [圈外取形](https://mangooding.github.io/tangut-atlas/tables.html#unlock19_heads) · [先见与须经](https://mangooding.github.io/tangut-atlas/tables.html#reverse19) · [三字合禁](https://mangooding.github.io/tangut-atlas/tables.html#triple19_cases) · [纪年](https://mangooding.github.io/tangut-atlas/tables.html#time19)

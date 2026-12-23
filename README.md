@@ -10,6 +10,18 @@
 
 论文[《西夏文构形回推的证据与限度》](paper/tangut.pdf)以 90 条已有说解检验这一办法，另考察 409 个待考字。“浊”的解释已见龚煌城 1982 年论文第 174 页。值得追问的还有一个相反的例子，程序给“蜂”找到了另一个同样可以译成“虫”的字，字形和汉译都合，却引错了字。
 
+## 十九订稿 v1.19.0
+
+万彬《西夏文构形回推的证据与限度》共 248 页。[新论第 226 至 240 页](https://mangooding.github.io/tangut-atlas/paper/tangut.pdf#page=226) · [十四字考按](https://mangooding.github.io/tangut-atlas/tables.html#ways20) · [5,989 字逐轮表](https://mangooding.github.io/tangut-atlas/tables.html#route20) · [证据与复算](data/README.md#第二十轮)
+
+**十四字怎样解开。** 旧有 32 种给法，8 种最省者都给 <img src="assets/type/17466.png" width="29" height="28" align="absmiddle" alt="U+17466">、<img src="assets/type/181CF.png" width="29" height="28" align="absmiddle" alt="U+181CF">、<img src="assets/type/17CF2.png" width="29" height="28" align="absmiddle" alt="U+17CF2">。把新拟的 9 条取法逐条撤换，[512 种选择](https://mangooding.github.io/tangut-atlas/tables.html#route20_cases)中 6 种可以接通原来 409 字的全部专案。最少改 7 条，有两种选法。两案都可从 628 个整字起步，七轮遍及全表。“斜”须转用异写，“高”借字跨过诗句，尤其难以坐实。删去后一案，<img src="assets/type/17B8B.png" width="29" height="28" align="absmiddle" alt="U+17B8B"> 与 <img src="assets/type/18684.png" width="29" height="28" align="absmiddle" alt="U+18684"> 仍互待。
+
+**省下哪一字。** 允许一般分取时，单添 <img src="assets/type/181CF.png" width="29" height="28" align="absmiddle" alt="U+181CF">“平定”一案就可从原来的 629 字减到 628 字。只撤此案，另外六组齐备仍须 629 字。[搭配对照](https://mangooding.github.io/tangut-atlas/tables.html#ways20_three)列出免移笔的替代取法。这里数的是模型所需整字，创制期的初文数依然未知。
+
+**一处勘误。** <img src="assets/type/186E3.png" width="29" height="28" align="absmiddle" alt="U+186E3"> 是“香”在上、“辇”在下加件的共同底字。前稿记作左右，已改。真正左右各加一件的 <img src="assets/type/18008.png" width="29" height="28" align="absmiddle" alt="U+18008">“地”一组，另有[《文海》指明整取的说解](https://mangooding.github.io/tangut-atlas/tables.html#phon20_old)。[寒、冬、冰](https://mangooding.github.io/tangut-atlas/tables.html#hard20_cold)不足以确定 <img src="assets/type/17026.png" width="29" height="28" align="absmiddle" alt="U+17026"> 的音义。[幸的今旧末件](https://mangooding.github.io/tangut-atlas/tables.html#hard20_tests)都限在末位，1,216 对四栏俱全，无一对四栏皆同音。
+
+**书证能排到哪一步。** 兼取“静”后，原四组 2,059 对须经关系有 [28 对逆见](https://mangooding.github.io/tangut-atlas/tables.html#reverse20)，另得两组三字合禁。加入[天盛元年刊本后序](https://mangooding.github.io/tangut-atlas/tables.html#early20_plate)、纸契等材料后，按限定先见重排的一例需 674 字。各字[实见](https://mangooding.github.io/tangut-atlas/tables.html#date20_heads)与试排分列。[查字谱](https://mangooding.github.io/tangut-atlas/)新增四栏，附表新增 55 种。
+
 ## 十八订稿 v1.18.0
 
 万彬《西夏文构形回推的证据与限度》共 233 页。[新增第 211 至 225 页](https://mangooding.github.io/tangut-atlas/paper/tangut.pdf#page=211) · [十六字](https://mangooding.github.io/tangut-atlas/tables.html#ring19_heads) · [六字三十二法](https://mangooding.github.io/tangut-atlas/tables.html#burn19_keys) · [二十九对逆见](https://mangooding.github.io/tangut-atlas/tables.html#reverse19) · [三字合禁](https://mangooding.github.io/tangut-atlas/tables.html#triple19_cases)
@@ -460,7 +472,7 @@ python scripts/viewer.py
 
 [历史程序](legacy/README.md)保存字形分析、文献配准、校读与旧版字谱的生成过程。含私人校读底稿、受限影印件、整部第三方转录和释义的本地合订网页不随库发布。部分早期人工底表只有字段说明及指纹，完整复刻旧网页仍需自备。公开版字谱、论文和上述主分析不依赖这些底表。
 
-> 万彬，2026，《西夏文构形回推的证据与限度——以〈文海〉九十条拆字说解与四百零九个待考字为中心》，《西夏文造字谱》十八订稿，v1.18.0。
+> 万彬，2026，《西夏文构形回推的证据与限度——以〈文海〉九十条拆字说解与四百零九个待考字为中心》，《西夏文造字谱》十九订稿，v1.19.0。
 
 [引用元数据](CITATION.cff) · [代码 MIT](LICENSE) · [论文、原创图表及研究编排 CC BY 4.0，第三方材料另见说明](NOTICE.md)
 
